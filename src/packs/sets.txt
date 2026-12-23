@@ -1,26 +1,602 @@
-# title | artists (slugs, or a name) | place and date | length | YouTube id | uploader | who vouches for it | link to them | note
-Field Day, London|aphex-twin|3 June 2017|2:00:44|nzvLiwUK3R8|NTS|NTS broadcast it live|https://www.youtube.com/watch?v=nzvLiwUK3R8|The full two hours, from the broadcaster’s own stream.
-Day for Night, Houston|aphex-twin|December 2016|1:55:32|0YIT9JSMqIo|Audio Telepathy|Michaelangelo Matos, Mixmag|https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix|An audience phone recording. Speeds up for two hours and ends in gabber.
-Furthur, Wisconsin|aphex-twin|29 April 1994|1:09:32|6Ut-6tBPmLk|Unlimited Joy|Michaelangelo Matos, Mixmag|https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix|A campground rave tent, with plenty of his own tracks in the bag.
-Limelight, New York|aphex-twin|Early 1990s|1:03:03|zSDESm29VmE|Magic Window|Michaelangelo Matos, Mixmag|https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix|Murky audience tape. The upload says 1992, Mixmag guesses 1993.
-Printworks, London|aphex-twin|14 September 2019|2:07:30|5yQRp4j2RQM|Aphex Twin|His own channel|https://www.youtube.com/watch?v=5yQRp4j2RQM|Official upload of the whole show.
-Warehouse Project, Manchester|aphex-twin|20 September 2019|1:37:22|961uG4Ixg_Y|Aphex Twin|His own channel|https://www.youtube.com/watch?v=961uG4Ixg_Y|Official upload, six nights after Printworks.
-With Luke Vibert, Pukkelpop|aphex-twin|22 August 2002|1:09:05|Y6TBf1kEpo0|Holly Hotfoot|||Two friends playing records at a Belgian festival.
-Ebi, live at Love Parade|susumu-yokota|Berlin, 1994|29:08|POo_uSn-dLM|Cosmic Soup|||Yokota in his acid years, under another name.
-All known live sets|boards-of-canada|1999 to 2001|2:22:00|FhFFXYi3EFw|Punchy’s Music Hole|||Three shows from a band that barely played any.
-Disengage, Kiss FM|boards-of-canada|Dated 2000 by the uploader|55:08|Th1OMCKIAVg|MusicBrains|||A radio session, off air.
-Quirky, Brixton|Autechre|16 June 1994|46:47|pU7-yr70ntw|Riot in Lagos|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|A small south London night, the year Amber came out.
-Krakow|Autechre|20 September 2014|57:55|IXFAS6NbJs0|Autechre|Wikipedia on AE_LIVE|https://en.wikipedia.org/wiki/AE_LIVE|From the first run of official live recordings.
-OM, Liège|Autechre|24 September 2026|1:26:42|dDeeHcX8-F8|icari|||Three months old. Where they are now.
-Breezeblock, Radio 1|Autechre|31 March 2003|23:38|AifJuj-uGHY|Ivory Joe From Kokomo|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|A short radio mix of other people’s records.
-Blech, by DJ Food|Warp|December 1996|1:25:00|CfQh3kK9wcg|CoverCDs|||Strictly Kev and PC cut up the Warp catalogue for a magazine cover CD.
-Blech II: Blechsdöttir|Warp|1996|1:09:41|MSJY-wpoDYE|郭隗_kakukai|||The sequel, from the same catalogue.
-Test Transmission 1, Kiss FM|The Future Sound of London|September 1992|3:05:01|MWGEWYwVycY|imogenofa|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|Three hours of pirate-feeling radio collage.
-Test Transmission 2, Kiss FM|The Future Sound of London|26 December 1992|2:10:53|lM1BhV54zdU|imogenofa|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|The Boxing Day follow-up.
-Telepathic Fish, Brixton|Mixmaster Morris|1993|1:48:55|7rKfXC-_AKU|Magali Dickens|DJ Food, who hosted the party|https://www.djfood.org/?p=37621|An ambient party in early-nineties Brixton.
-God Bless the Chilled|Mixmaster Morris|2003|1:17:47|ZGY5lIMHgAM|maarjaleena|||His ambient mix CD.
-Warp 30|Squarepusher|2019|47:40|nlA7meCjmH8|Squarepusher Central|||A DJ set for the label’s thirtieth birthday.
-Boiler Room, Berlin|Clark|About 2012|31:40|OPlN6mUemow|Boiler Room|||Half an hour, live.
-Boiler Room, Vienna|µ-Ziq|About 2019|58:33|KVa_xXyJ3es|Boiler Room|||Mike Paradinas, who runs Planet Mu.
-Boiler Room, Amsterdam|Luke Vibert|About 2022|55:29|tfFnygroia4|Boiler Room|||Billed under his jungle name, Amen Andrews.
-Dekmantel, Amsterdam|Plaid|3 August 2014|56:36|MuejL14d0xI|Intrinsiq Films|||Plaid, playing with The Bee.
+# === title | who | artist slugs | when | length in seconds | yt:ID or sc:user/track | uploader | who vouches for it | link | note
+# then one line per track: m:ss Artist - Title   (or "- Artist - Title" when the time is not known)
+=== Societas x Tape | Boards of Canada | boards-of-canada | June 2019 | 7206 | sc:user-62184333/boards-of-canada-societas-x-tape-230619 | NTS Monday | Made for Warp’s thirtieth on NTS | https://www.mixesdb.com/w/2019-06-23_-_Boards_Of_Canada_-_Societas_X_Tape_(WXAXRXP,_NTS_Radio) | Two hours of what is in their heads: library music, cassette pop, jingles and a few unheard pieces of their own.
+0:34 Jasper Van't Hof - Associations
+3:33 Col - This Flat Earth
+6:22 Heldon - Une Drôle De Journée
+9:21 Killing Joke - Unspeakable
+11:50 Dolphins Into The Future - Untitled (A3)
+13:51 Victrola - Maritime Tatami
+18:12 George Duke - Vulcan Mind Probe
+20:56 Flayer - Wanna Get Back Your Love (Mix 1)
+24:32 My Bloody Valentine - To Here Knows When
+25:20 Doxa Sinistra - The Other Stranger
+28:46 Paul Hart - Prospect
+31:45 M.S. Subbulakshmi - Srimannarayana
+33:27 Esplendor Geometrico - Regeneración
+38:42 Boards of Canada - Aquarius (Edit)
+40:52 Jupiter Prophet - 35.000 Feet
+45:46 Devo - Shrivel-Up
+48:43 Stefan Zauner - Billy Miller
+54:27 These Trails - Garden Botanum
+57:05 Dreamers Cloth - Untitled (B2)
+59:20 Pauline Oliveros - Bye Bye Butterfly
+59:54 Alan Parker - The Free Life
+62:06 Egberto Gismonti - Jardim De Prazeres
+65:44 Les Maledictus Sound - L'étrange Monsieur Whinster
+66:42 Severed Heads - We Have Come To Bless The House
+70:11 Morgan Page - Heartbeat
+71:00 Filmmaker - Crow Mask
+74:03 Suraiya - Ek Tu Ho Ek Main Hoon
+76:15 YMO - Light In Darkness
+77:50 Hajime Tachibana - XP41
+78:40 Lena Platonos - Bloody Shadows From Afar
+82:41 Sinking Ships - Strangers
+85:33 The Creed Taylor Orchestra - Heartaches
+86:20 D.A.F. - Osten Währt Am Längsten
+89:26 Francis Rimbert & Frederick Rousseau - First Emotion
+97:30 Christian Chevallier - Strange Pop
+100:46 Colourbox - Tarantula
+104:01 33.10.3402 - Kanap
+108:10 Boards of Canada - Unidentified
+110:10 One Foundation - Dance With Us Lord
+111:56 Boards of Canada - Unidentified
+115:34 Bruce Haack - Angel Child
+116:34 Christian Chevallier - Sea Cathedral
+=== Artificial Intelligence, the 1992 context | Autechre | autechre | 30 December 2022 | 20161 | yt:bODYZ1wLt7s | Leisure Complex | Broadcast by Autechre themselves | https://www.mixesdb.com/w/2022-12-30_-_Autechre_-_Artificial_Intelligence_-_1992_Contextual_Mix | Five and a half hours of the records around them when Warp’s compilation came out. The best history of where this music came from.
+0:00 Baby Ford - 20, Park Drive
+3:55 LFO - New Age
+7:55 Coil - Windowpane
+10:15 Renegade Soundwave - Pocket Porn (Dub Mix)
+12:44 Holger Hiller - Passion
+15:35 GTO - Dub Killer
+18:39 LFO - Think A Moment
+20:44 Nightmares on Wax - Playtime
+27:35 F.U.S.E. - Infusion
+30:04 Holger Hiller - Hose
+32:57 Meat Beat Manifesto - Now (Paradise Found)
+42:35 Renegade Soundwave - Transworld Siren
+45:23 Neutron 9000 - Butterfly Holocaust
+47:43 808 State - Ancodia
+52:56 Is That It? - Take It Down
+55:28 Urban Tribe - Covert Action
+60:00 Depth Charge - Silver Dub
+61:55 LFO - Track 14
+65:05 Original Rockers - Sexy Selector
+68:34 Dtox - The Experiment
+74:06 Holger Hiller - Count
+76:27 Baby Ford - Normal
+82:30 808 State - Narcossa
+87:48 Orbital - Omen (The Chariot)
+90:50 Unique 3 - Code 0274
+93:24 Brian Eno - Fractal Zoom
+98:32 Earth Leakage Trip - No Idea
+104:25 Renegade Soundwave - Ozone Breakdown
+108:03 808 State - Nephatiti
+112:00 A Guy Called Gerald - Rhythm of Life
+116:30 Hi-Bias - Drive It Home
+120:58 Impedance - Tainted Love
+124:26 Unique 3 - The Theme
+130:47 The Unknown DJ - It's More Fun To Sample
+134:23 Coil - The Snow
+140:41 Energise - Report To The Dancefloor
+142:07 Epoch 90 - Last Night Of The World
+149:32 Fallout - The Morning After (Sunrise Remix)
+156:33 Inertia - Nowhere To Run
+163:47 Xon - Dissonance
+166:53 Baby Ford - Hi, Mr Logan
+169:09 Second Phase - Mind To Mind
+173:26 The Future Sound of London - Pulse State (831 AM Mix)
+180:38 Forgemasters - Stress
+183:50 Meat Beat Manifesto - Radio Babylon
+192:16 Rhythim Is Rhythim - Daymares, It Is What It Is
+199:02 Keith LeBlanc - Here's Looking At You
+202:12 Shades of Rhythm - Summer of '89
+205:53 The Future Sound of London - Calcium
+210:47 100Hz - Catching Spiders
+214:32 In Sync - Storm
+225:47 Nexus 21 - Self Hypnosis
+228:19 Forgemasters - Track With No Name (Unique 3 Remix)
+231:44 Coil - Further Back and Faster
+239:00 Epoch 90 - V.L.S.I Heaven
+243:03 Man Machine - Denkimi-Shakuhachi
+249:29 Baby Ford - Change Your Ways
+253:52 Cabaret Voltaire - Theme From Technacolour
+257:59 Holger Hiller - Egg
+261:29 LFO - We Are Back (Remix)
+265:57 Florence - A Touch Of Heaven
+273:52 Terrace - Bassi(N)C (Remix)
+279:04 The Scientist - For Those Who Know
+283:14 The Scientist - Spiral Symphony
+286:06 Model 500 - Infoworld
+289:24 Stasis - Questions for Vanmannan
+292:19 808 State - Deepville
+299:23 Unique 3 - No More
+303:15 Eon - Spice (Lo Power Mix)
+307:39 Link - Abraxas
+314:08 Sweet Exorcist - Popcone
+319:41 Yellow Magic Orchestra - Tong Poo (The Orb Remix)
+323:34 The Black Dog - It Felt Like It
+326:46 Keith LeBlanc - Men In Capsules
+327:20 Orbital - Belfast
+=== Dekmantel Podcast 035 | Autechre | autechre | September 2015 | 15501 | sc:dkmntl/dekmantelpodcastautechre | dekmantel | Commissioned by Dekmantel | https://www.mixesdb.com/w/2015-09-14_-_Autechre_-_Dekmantel_Podcast_035 | Four hours of the electro and early hip hop they grew up on. The skeleton key to their drums.
+0:00 Special Request - Salsa Smurph
+2:44 Just-Ice - Turbo Charged
+6:06 Marley Marl - Marley Marl Scratch
+7:50 Mantronix - Listen To The Bass
+10:58 Mantronix - Do You Like Mantronik?
+13:10 Mantronix - Who Is It?
+14:08 Captain Rock - Cosmic Blast
+19:41 T La Rock - Breaking Bells
+23:43 Malcolm X - No Sell Out
+27:00 T La Rock - Flow With The New Style
+31:30 The B-Boys - 2,3 Break
+33:59 Davy DMX - One For The Treble
+37:06 Kid Frost - Terminator
+39:12 The Packman - I'm The Packman
+43:04 Chris “The Glove” Taylor - Itchiban Scratch
+48:36 The Art of Noise - Beatbox
+53:50 Newcleus - Jam On Revenge
+56:00 Herbie Hancock - Rockit
+57:27 Man Parrish - Boogie Down Bronx
+63:13 Time Zone - The Wildstyle
+69:38 The B-Boys - Cuttin' Herbie
+74:22 Afrika Bambaataa & The Soul Sonic Force - Renegades Of Funk
+78:10 G.L.O.B.E. & Whiz Kid - Play That Beat Mr DJ
+84:08 Warp 9 - Nunk
+89:21 Man Parrish - Hip Hop Be Bop (Don't Stop)
+99:41 Newcleus - Jam On It
+108:14 Orange Lemon - Dreams Of Santa Ana
+115:42 Shannon - Let The Music Play
+122:29 Section 25 - Looking From A Hilltop
+130:02 Rockers Revenge - Battle Cry
+134:49 Richard H. Kirk - Black Jesus Voice
+138:41 The Jonzun Crew - Pack Jam (Look Out For The OVC)
+145:33 Imperial Brothers - We Come To Rock
+158:08 The Art of Noise - (Who's Afraid Of) The Art Of Noise
+172:12 The Knights Of The Turntables - Techno Scratch
+175:27 Kraftwerk - It's More Fun To Compute
+188:04 Cybotron - Clear
+198:29 The Jonzun Crew - Space Is The Place
+207:25 Afrika Bambaataa & The Soul Sonic Force - Planet Rock
+208:50 Cybotron - Alleys Of Your Mind
+212:06 Twilight 22 - Electric Kingdom
+215:48 Grandmaster Flash & The Furious Five - Scorpio
+228:53 Kraftwerk - Numbers / Computer World 2
+234:18 Kraftwerk - Tour De France
+240:43 Chris “The Glove” Taylor - Reckless
+246:46 Egyptian Lover - Egypt, Egypt
+253:01 Ryuichi Sakamoto - Riot In Lagos
+=== Blech II: Blechsdöttir | DJ Food | warp | 1996 | 4180 | yt:MSJY-wpoDYE | 郭隗_kakukai | Joe Clay, The Quietus | https://thequietus.com/?p=17840 | Strictly Kev and PC cut the Warp catalogue into one piece. If you only play one, play this.
+0:00 Autechre - Lost
+2:25 Autechre - Rotar
+4:25 LFO - Them
+6:19 Plaid - Abla Eedio
+10:04 Aphex Twin - Ventolin (Plain-An-Gwarry Mix)
+13:35 Autechre - Rsdio
+16:40 Jake Slazenger - Nautilus
+19:49 Aphex Twin - Cow Cud Is A Twin
+23:27 AFX - Laughable Butane Bob
+26:21 Freeform - Brieflei
+29:25 The Black Dog - Chase The Manhattan
+30:52 B12 - Infinite Lites (Primitives Mix)
+33:34 Elecktroids - Midnight Drive
+36:24 Jimi Tenor - Downtown
+40:06 Nightmares on Wax - What I'm Feelin
+44:16 LFO - Shove Piggy Shove
+47:40 Red Snapper - The Last One
+51:05 Aphex Twin - from Selected Ambient Works Volume II
+54:57 Nightmares on Wax - Gambia Via Vagator Beach
+56:32 Squarepusher - Problem Child
+59:57 Mike Ink - Paroles
+63:54 Aphex Twin - Ventolin (Wheeze Mix)
+66:39 Jake Slazenger - Slowdance
+=== Blech 20.1 | DJ Food | warp | 2009 | 3600 | sc:strictly/blech-20-1 | DJ Food | Made for Warp’s twentieth | https://soundcloud.com/strictly/blech-20-1 | The same trick thirteen years on, with Boards of Canada and later Aphex in the pot.
+- Clark - Herzog
+- Jamie Lidell - A Little Bit More (Luke Vibert Mix)
+- Aphex Twin - Ventolin (Deep Gong Mix)
+- Prefuse 73 - Robot Snares Got No Cadences Or Balances
+- Harmonic 313 - Dirtbox
+- Aphex Twin - #18 (Window Sill)
+- Nightmares on Wax - Night Interlude
+- Nightmares on Wax - What I'm Feelin
+- LFO - Shove Piggy Shove
+- Mira Calix - Ilanga
+- Boards of Canada - Happy Cycling
+- Autechre - Teartear
+- Aphex Twin - Ventolin (Plain-An-Gwarry Mix)
+- Plaid - Abla Eedio
+- Boards of Canada - Sixtyten
+- LFO - Tied Up
+- LFO - Them
+- Autechre - Cipater
+- Mike Ink - Paroles
+- LFO - Pathfinder
+- Link - Amazon Amenity (Chameleon Remix)
+- AFX - Children Talking
+- Aphex Twin & Squarepusher - Freeman Hardy & Willis Acid
+- Aphex Twin - Bucephalus Bouncing Ball
+- Aphex Twin - Cock/Ver10
+- Boards of Canada - Zoetrope
+- Broadcast & The Focus Group - Various cuts
+- Jimi Tenor - Backbone Of Night
+- John Callaghan - I'm Not Comfortable Inside My Mind
+=== Field Day, London | Aphex Twin | aphex-twin | 3 June 2017 | 7243 | yt:nzvLiwUK3R8 | NTS | Broadcast live by NTS | https://www.mixesdb.com/w/2017-06-03_-_Aphex_Twin_@_Field_Day_Festival,_Victoria_Park,_London | The full two hours from the broadcaster’s own stream.
+8:00 AFX - T23 441
+11:00 AFX - T03 Delta T
+15:00 Fis - Patupaiarehe
+17:00 Interstellar Funk - Caves Of Steel (Convextion Remix)
+20:00 Kamixlo - Splxcity
+22:00 Black Rain & Shapednoise - Autonomous Lethality
+23:00 NMS-89 - 4 (Dez)
+25:00 Chino Amobi - Warszawa
+27:00 Mark Fell & Gábor Lázár - Untitled (C2)
+31:00 Phonic Boy On Dope - Window Peeper
+34:00 Fantastic Man - Trance Sexual
+36:00 Hokus Pokus - Different World
+38:00 Duplex - P.O.M. (Heinrich Mueller Time Dilation Mix)
+39:00 Underground Resistance - Method Of Force
+42:00 Shapednoise - Witness Of A Heart Attack Death
+44:00 Elsewhere - Trippin'
+45:00 Roy Of The Ravers - Emotinium
+47:00 Caustic Window - Airflow
+49:00 Low Res - Amuck
+51:00 Daniel Andréasson - Aphotic Theatre
+53:00 EPROM - Brixton
+59:00 Polygon Window - Audax Powder
+63:00 Asagaoaudio - Ring And Portrait
+68:00 Minciisha Ieraksti - 3000000 (W3C Remix)
+71:00 Public Energy - Three O' Three
+74:00 Mescalinum United - We Have Arrived
+76:00 Plastician - Death By Stereo
+79:00 AFX - Lisbon Acid
+84:00 FLO - Turn Around
+86:00 Aphex Twin - 42DIMENSIT10
+88:00 Underground Resistance - Nannytown
+90:00 Lorenzo Senni - One Life, One Chance
+92:00 Caustic Window - The Garden Of Linmiri
+95:00 Squarepusher - Unreleased
+97:00 Aphex Twin - MT1 t29r2 (Early Version)
+101:00 Dextrous & Rude Boy Keith - Charge
+104:00 Squarepusher - Ceephax Mix
+107:00 Don Of Dons - Blood Babylon
+110:00 Equinox - Remember Jah
+112:00 Freethinker - 350
+113:00 DJ Freak - Industrial Annihilation
+115:00 Freethinker - 400.21
+116:00 Freethinker - 550
+=== Day For Night, Houston | Aphex Twin | aphex-twin | 17 December 2016 | 6756 | yt:s6erFwsRmpo | MARK ARMES | Michaelangelo Matos, Mixmag | https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix | Builds for two hours and ends in gabber. Four Jlin tracks along the way.
+0:00 Baudouin Oosterlynck - Refuge
+2:00 Andy Stott - Posers
+4:00 Sd Laika - Great God Plan
+6:00 EPROM - Samurai
+9:00 NRSB-11 - 685 471 2
+10:00 Fis - DMT Usher
+11:00 Jlin - Hatshepsut
+13:00 Qebrus - Hmn Fshn
+16:00 Leila - Booomm
+17:00 Der Zyklus - Krypton 84
+19:00 Ólafur Arnalds & Nils Frahm - 00:26 (Ryan Davis Rethink)
+21:00 Jlin - Guantanamo
+22:00 user18081971 - Tamclap2
+24:00 Jlin - Infrared (Bagua)
+25:00 Powell - Rider
+27:00 Jlin - Erotic Heat
+29:00 Concrete Fence - Industrial Disease
+30:00 Aphex Twin - Hedphelym
+33:00 Golden Teacher - Shatter
+37:00 Bloom - Quartz
+41:00 Edge Of Motion - Set Up 707
+43:00 HVAD - ANGST
+44:00 Current Value - Gear Up
+46:00 Aphex Twin - Polynomial-C (Acid Version)
+51:00 Edge Of Motion - PG. 300
+52:00 Tango & Ratty - Tales From The Darkside
+55:00 Aphex Twin - no stillson 6 cirk mix2
+57:00 µ-Ziq - Brace Yourself Jason
+61:00 X-103 - Eruption
+64:00 user18081971 - Nightmail 1
+67:00 The Tuss - Rushup I Bank 12
+70:00 Aphex Twin - 73-Yips
+74:00 Rolando Simmons - Yuo're Life You'r Tsois
+78:00 Aphex Twin - T69 Collapse
+85:00 Qebrus - Vlcnmtr
+89:00 Squarepusher - Unreleased
+93:00 Paradox - Dirty City
+102:00 Dom & Roland - Deckard's Theme
+104:00 Freethinker - 1501
+109:00 DJ Freak - Romper Stomper
+=== Furthur, Wisconsin | Aphex Twin | aphex-twin | 29 April 1994 | 4171 | yt:6Ut-6tBPmLk | Unlimited Joy | Michaelangelo Matos, Mixmag | https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix | A rave in a campground tent. The first half is timed, the second half is only listed.
+0:00 Cylob - Thal
+5:00 The Octagon Man - Free-er Than Free
+7:00 The Octagon Man - Spiritos Demento
+12:00 Virginia - Blue Pyramid
+16:00 LFO - Probe (The Cuba Edit)
+19:00 Mainx - 88 To Piano
+24:00 Fade To Black - In Synch
+27:00 Gherkin Jerks - Tar-Disc
+31:00 Gherkin Jerks - Acid Indigestion
+33:00 The MD Connection - The M Rules
+41:00 L.A.M. - Nuclear Facelift
+- Pulse - Powerhouse
+- Universal Indicator - SH-101
+- Polygon Window - Quoth
+- Kinesthesia - Meltdown Man
+- Cylob - Skraip
+- Kinesthesia - Quadrephlex
+- Mescalinum United - We Have Arrived (Aphex Twin QQT Mix)
+- Caustic Window - The Garden Of Linmiri
+=== Printworks, London | Aphex Twin | aphex-twin | 14 September 2019 | 7650 | yt:5yQRp4j2RQM | Aphex Twin | Released by him | https://www.mixesdb.com/w/2019-09-14_-_Aphex_Twin_@_Red_Bull_Music_Festival,_Printworks,_London | The best-sounding full set there is, on his own channel.
+3:00 user18081971 - prememory100N pt2
+8:00 Leo Anibaldi - Muta (B2)
+11:00 Renegade Soundwave - Ozone Breakdown 90
+12:00 Quartz - Meltdown
+14:00 Equation - The Answer
+16:00 Bang The Party - Rubba Dubb
+17:00 Renegade Soundwave - The Phantom (It's In There)
+20:00 Caped Crusaders - There's A Bat In My House!
+21:00 The Octagon Man - Free-er Than Free
+24:00 Shadows J - Hip This House
+27:00 Exocet - Lethal Weapon
+28:00 D-Shake - Techno Trance (Paradise Is Now)
+32:00 John + Julie - Circles
+33:00 The Unknown - Put Your Fuckin Hands In The Air
+35:00 Trigger - Stratosphere
+38:00 The Future Sound of London - Pulse State
+41:00 2 Kilos ? - The Dream
+43:00 Gescom - D1
+47:00 Psychic TV - Joy
+48:00 The Holy Ghost Inc - Mad Monks On Zinc
+50:00 Underground Resistance - UR My People
+53:00 Bizarre Inc - Plutonic
+57:00 Ye Gods - Becoming
+59:00 Hound Scales - A Clique Of Tough Women (Yuji Kondo Remix)
+60:00 Yuji Kondo - Chambara
+63:00 HVL - Sallow Myth
+67:00 Martyn Hare - Is This Happening?
+70:00 user18081971 - Fork Rave
+73:00 Aphex Twin - T16.5 MADMA with nastya
+75:00 The Octagon Man - Vidd
+76:00 ZULI - Trigger Finger
+79:00 Stanislav Tolkachev - Disposable Killer
+80:00 Katsunori Sawa - Pluralism
+82:00 AFX - umil 25-01
+91:00 Aphex Twin - rfc pt8 (Live Version)
+94:00 AQXDM - Infrared
+101:00 Squarepusher - Unidentified
+104:00 Aphex Twin - Stone in Focus
+106:00 DJ SS - Black
+109:00 Torn - Dance On The Bones
+112:00 The Higher - Stick 3
+115:00 Fusion - Truth Over Falsehood
+116:00 Chatta B - Bad Man Tune
+118:00 Current Value - Dead Communication
+=== Temple Bar, Dublin | Aphex Twin | aphex-twin | 11 June 2001 | 2225 | yt:KvpBA-oFClU | NORRSKEN79 | Listed on MixesDB | https://www.mixesdb.com/w/2001-06-11_-_Aphex_Twin_@_Rephlex_Disco_Assault_Systems_Inc,_Temple_Bar,_Dublin | The home fixture. Four months before Drukqs came out, and he plays two tracks from it.
+0:00 Reese - Just Want Another Chance
+1:00 Ovuca - Mickey Blixton
+2:00 Ovuca - Noquse Form
+5:00 Aphex Twin - Phlange Phace
+6:45 Aphex Twin - Afx237 v.7
+11:00 Squarepusher - Eviscerate
+13:00 Marvellous Cain - Hitman (Dream Team Remix)
+15:00 Amazon II - Beat Booyaa! (Remix)
+19:00 DJ SS - Black
+21:00 Squarepusher - Unreleased
+24:00 Aphex Twin - Mt Saint Michel + Saint Michaels Mount
+25:00 Aphex Twin - Pancake Lizard
+28:00 DJ Pierre - Box Energy (AFX Remix)
+34:00 Hellfish - Turntable Savage
+=== Best of the SoundCloud dump | EOD | aphex-twin | November 2018 | 3520 | sc:crackmagazine/best-of-aphex-twins-soundcloud-dump-mixed-by-eod | Crack Magazine | Michaelangelo Matos, Mixmag | https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix | A Rephlex producer digs through 269 unreleased tracks so you don’t have to.
+- AFX - (throatie)
+- AFX - @FX Chatterwaves TRIXT2
+- AFX - scorrier
+- AFX - bpjdrop forge
+- AFX - high hats tune tamclap orig
+- AFX - gerald remix
+- AFX - lannerlog
+- AFX - subCan
+- AFX - dual acid ab6
+- AFX - MTG edit eq
+- AFX - heliosphan live
+- AFX - T08+4
+- AFX - fork rave
+- AFX - fresher + cleaner
+- AFX - notting hill bus
+- AFX - cottage3 e
+- AFX - mello punchy
+- AFX - cutting
+- AFX - autumn travels
+- AFX - floating
+- AFX - 179 brk 2
+- AFX - ibiza spliff
+=== Essential Mix | The Future Sound of London | the-future-sound-of-london | 4 December 1993 | 6990 | yt:arZbwFNRVnc | Driving Music | Commissioned by Radio 1 | https://www.mixesdb.com/w/1993-12-04_-_The_Future_Sound_Of_London_-_Essential_Mix | One of the first, and nothing like the rest. Their own ambience runs under everything.
+2:29 The Future Sound of London - Cascade
+4:40 Air Liquide - Sun Progress
+7:24 Morganistic - In The Shadow
+12:02 Air Liquide - Das Quellgebiet Des Amazonas
+14:29 White Noise - The Visitation
+15:31 Rabbit In The Moon - Dubassex
+20:50 Mad Doc - Merenge
+22:58 Expandis - Colonade
+26:15 Aphex Twin - Schottkey 7th Path
+30:07 Space - Venus
+31:15 Sad World - Terasury
+35:10 Neuro Project - Wizard Of The Four Winds
+38:30 The Future Sound of London - Room 208
+39:57 Stephan Micus - The Song Of Danijar
+40:48 Paul Weller - Kosmos (Lynch Mob Bonus Beats)
+45:04 Zuvuya - Grabbing Nandi By The Horn
+48:07 The Orb - Blue Room
+49:10 Hypnopedia - Spectral
+50:24 Vapourspace - Gravitational Arch Of Ten
+52:20 House Hallucinates - House Hallucinates (The Ketamine Mix)
+58:05 Sussan Deihim & Richard Horowitz - Tear
+58:43 Transglobal Underground - El Hedudd
+62:01 UVX - Elevator
+64:03 Amorphous Androgynous - Mountain Goat
+67:56 Throbbing Gristle - Hometime
+68:35 The Future Sound of London - Cerebral
+70:34 Richard Pinhas - A Piece For Duncan
+71:13 Tangerine Dream - Zen Garden
+73:51 Tangerine Dream - Breakout
+75:08 Banco De Gaia - Shanti
+79:30 The Future Sound of London - Vit
+83:36 The Future Sound of London - Lifeforms
+88:29 The Future Sound of London - Bird Wings
+90:34 The Space Cadets - Stotinki (Transglobal Underground Remix)
+95:20 Sound Clash Republic - One Monitor Shy
+99:44 Reload - 1642 Try 621
+100:34 The Future Sound of London - Cascade (Shortform)
+103:05 Coldcut - Autumn Leaves (Irresistible Force Mix)
+110:12 Dick Walter - Pendulum
+112:45 Titanic - Space Cow
+=== Test Transmission 2 | The Future Sound of London | the-future-sound-of-london | 26 December 1992 | 7853 | yt:lv-kFXyKqmk | Neb Mitrikeski | Broadcast on Kiss FM | https://www.mixesdb.com/w/1992-12-26_-_The_Future_Sound_Of_London_-_Test_Transmission_2 | Boxing Day radio, with The Black Dog, Sabres and an early Global Communication piece.
+0:29 Amorphous Androgynous - In Mind
+1:44 The Thunderground - Illegal Rush
+4:56 The Black Dog - Sharp Shooting On Saturn
+7:40 Trancesetters - Fantasising
+11:18 The Future Sound of London - Tokyo Travel
+16:11 V.F.T - Location
+19:35 Public Energy - Hemi-Sync (Part 1)
+22:25 Keiichi Suzuki - Satellite Serenade (Trans Asian Express Mix)
+27:27 Sandoz - White Darkness
+32:22 C*Y*B - Snake Bit
+36:40 DJ Dusk - Peace & Flangillity
+39:13 The Future Sound of London - Plazmatical
+44:05 Sequential - Sequential (Dune Mix)
+49:59 Global Communication - Incidental Harmony
+54:46 Leftfield - Song Of Life (The Lemon Interrupt Mix)
+59:36 Moby - Go (In Dub Mix)
+70:36 Flipped Out - So Much Joy
+77:03 Virtualmismo - Mismoplastico
+79:51 Visnadi - Transpassage
+83:14 Lassigue Bendthaus - Biofeedback (Parts 3 & 4)
+87:12 Code - Parsifal
+90:50 Sextant - Drug Oriented Society
+93:33 Aquastep - Carrousel (Remix)
+98:20 The Sabres Of Paradise - Still Fighting (Unreleased Version)
+109:23 Amorphous Androgynous - Liquid Insects
+114:45 The Holy Ghost Inc - Mad Monks On Zinc
+117:17 Aphex Twin - Schottkey 7th Path
+118:11 Link - Amenity
+120:08 Bandulu - Lifestyle
+124:25 Bandulu - Tribal Memories
+127:18 The Orb - U.F.Orb (Bandulu Remix)
+=== Essential Mix | Luke Vibert | luke-vibert | 13 March 2021 | 7202 | sc:lukevibertessentialmix/luke-vibert-essential-mix-2021-03-12 | Luke Vibert - Essential Mix 2021-03-13 | Commissioned by Radio 1 | https://www.mixesdb.com/w/2021-03-13_-_Luke_Vibert_-_Essential_Mix | Two hours of the Detroit and Chicago records under Cornish acid.
+0:00 Pierre's Phantasy Club - 20 Below
+5:00 Chez Damier - Can You Feel It (New York Dub)
+9:00 The Vision - Liberation Radio
+14:00 LFO - LFO (Leeds Warehouse Mix)
+19:00 Suburban Knight - The Art Of Stalking
+- In Sync - Storm
+29:00 Rhythim Is Rhythim - Emanon
+35:00 Vibert-Simmonds - Aple
+39:00 Robot & The DJs - Energy
+42:00 Kraftwerk - House Phone
+- Caustic Window - Joyrex J4
+51:00 Drexciya - Wavejumper
+57:00 Luke Vibert - Weed Killah
+65:00 Newcleus - Computer Age
+68:00 Speedy J - Rise
+77:00 Elecktroids - Midnight Drive
+82:00 Lounge Jays - Massage-A-Rama
+88:00 Rhythim Is Rhythim - Salsa Life
+93:00 Lab Rat XL - Lab Rat 1
+99:00 Dynamix II - DJ's Go Bezerk
+108:00 Galaxy 2 Galaxy - Deep Space 9
+114:00 Underground Resistance - Final Frontier (Nomadico Edit)
+=== Bleep Mix 50 | Plaid | plaid | November 2018 | 3637 | sc:bleep_bot/bleep-mix-50-plaid | Bleep | Commissioned by Bleep, Warp’s record shop | https://www.mixesdb.com/w/2018-11-15_-_Plaid_-_Bleep_Mix_50 | What the genre sounds like now, picked by two people who helped start it.
+0:00 The Bee - Liffclang Halo (Alma Mater Mix)
+2:53 Karsten Pflum - I Am Ice
+5:06 Rival Consoles - Them Is Us
+9:46 Buspin Jieber - We Become Silent
+12:39 Jon Hopkins - Emerald Rush
+18:03 Ariadne's Labyrinth - Patternicity
+20:19 Minor Science - Volumes
+24:45 Skee Mask - Rev8617
+28:19 User364304579 - Lipid Funk
+31:02 John Tejada - Sfumato
+34:23 Silent Cubes - Andromeda
+38:16 Roel Funcken - Borgon Cray
+41:22 Richard Devine - Eylansec
+44:46 MVW - Too Much Brown
+48:54 Mr. Bill & KLL SMTH - Killiam William
+51:58 Aphex Twin - MT1 t29r2
+=== Bleep Mix 205 | µ-Ziq | mu-ziq | July 2021 | 3543 | sc:bleep_bot/bleep-mix-mike-paradinas | Bleep | Commissioned by Bleep, Warp’s record shop | https://www.mixesdb.com/w/2021-07-02_-_Mike_Paradinas_-_Bleep_Mix_205 | An hour of Mike Paradinas, all of it his own.
+0:00 Tusken Raiders - Housewerk
+5:00 Tusken Raiders - Housewerk Remix
+- Tusken Raiders - Detroit Belm
+11:00 Tusken Raiders - Corticofugal Remix
+17:00 Tusken Raiders - Tropicana N'Vectif
+21:00 Tusken Raiders - Satisfaction Dub
+27:00 µ-Ziq & Mrs Jynx - Unheard Melodies
+31:00 µ-Ziq - Strawberry Aero
+36:00 µ-Ziq - Elka's Song
+39:00 µ-Ziq & Mrs Jynx - The Secret Garden
+43:00 µ-Ziq - Magic Pony Ride Pt.1
+46:00 µ-Ziq - Magic Pony Ride Pt.2
+48:00 µ-Ziq - Magic Pony Ride Pt.3
+50:00 µ-Ziq - Preston Melodics
+54:00 µ-Ziq - Uncle Daddy
+=== Bleep Mix 182 | Mark Clifford of Seefeel | seefeel | May 2021 | 3541 | sc:bleep_bot/bleep-mix-182-mark-clifford-seefeel | Bleep | Commissioned by Bleep, Warp’s record shop | https://www.mixesdb.com/w/2021-05-18_-_Mark_Clifford_(Seefeel)_-_Bleep_Mix_182 | The quiet one. Broadcast, Fennesz, Basinski and a wax cylinder from 1888.
+0:00 Oto Hiax - Roaming Fold
+3:00 Gia Margaret - Body
+6:00 Anushka Chkheidze - Street Dog
+10:00 Barbatuques - Capuera
+12:00 Blanck Mass - Weakling Flier
+16:00 Gloria De Oliveira - Black Violets
+20:00 Loops Haunt - Chalk Knots
+23:00 Benoît Pioulard - Sault
+26:00 William Basinski - The Wheel Of Fortune
+- Valentina Goncharova - Higher Frequencies
+- Victrola - Somewhere Still 1
+36:00 Broadcast - Where Are You?
+39:00 King Midas Sound & Fennesz - Lighthouse (Version)
+43:00 Visonia - Die Reisen
+48:00 African Head Charge - Dervish Chant
+54:00 Earth - Crooked Axis For String Quartet
+=== Warp 30 | Squarepusher | squarepusher | June 2019 | 2860 | yt:nlA7meCjmH8 | Squarepusher Central | Made for Warp’s thirtieth on NTS | https://www.mixesdb.com/w/2019-06-22_-_Squarepusher_-_WXAXRXP,_NTS_Radio | His own acid, most of it unreleased.
+- Squarepusher - Acid Ober 4 13
+- Squarepusher - Acid Ober 2 09
+- Squarepusher - 4016 Acid 3
+- Squarepusher - 4016 Acid 8
+- Squarepusher - 4029 Demo V1
+- Squarepusher - 4019 Acid 1
+- Squarepusher - 4011 Acid 2
+- Squarepusher - 4017
+- Squarepusher - 150 Acid 3
+- Squarepusher - Acid Ober 4 04
+- Squarepusher - Vortrack (Fracture Remix)
+- Close Up Over - Caz (Squarepusher Remix)
+=== FACT Mix 380 | The Black Dog | the-black-dog | April 2013 | 2379 | sc:180fact/fact-mix-380-the-black-dog-apr | 180.Fact | Commissioned by FACT | https://www.mixesdb.com/w/2013-04-29_-_The_Black_Dog_-_FACT_Mix_380 | Forty minutes of Sheffield bleep, from people who were there.
+- Autechre - Eutow
+- Forgemasters - Track With No Name
+- The Black Dog - Bleep One
+- LFO - Push
+- Phoenecia - Y-Intercpnkt
+- Tricky Disco - Tricky Disco
+- Move D - Rain Shine
+- Sympletic - Ace Space
+- The Black Dog - Bleep Four
+- Sweet Exorcist - Testonetwothree
+- LFO - Tied Up
+=== Telepathic Fish, Brixton | Mixmaster Morris | mixmaster-morris | 2 May 1993 | 5585 | yt:ixy6vKSS1OE | Whirlytunes | DJ Food, who hosted the party | https://www.djfood.org/?p=37621 | An ambient party in early-nineties Brixton. The room this music was made for.
+- Barry Human - Beauty
+- Pulsation - Pulsar
+- Ralf Hildenbeutel - The Journey
+- Jevetta Steele - Calling You
+- Ongaku - Mihon 2
+- Klaus Schulze - Crystal Lake
+- Terry Riley - Journey From The Death Of A Friend
+- White Noise - Love Without Sound
+- Tonto's Expanding Head Band - Riversong
+- Dr. Fiorella Terenzi - Sidereal Breath
+- Move D & D-Man - Deus Lux Solaris
+- William Orbit - Silent Signals
+- Escape - Atmosphere Processor
+- 3 Phase - Space Generator
+- Air Liquide - Sun Progress
+- Soft Machine - Carol Ann
+- Isao Tomita - The Engulfed Cathedral
+- Kraftwerk - Morgenspaziergang
+- Brian Eno & Cluster - Wehrmut

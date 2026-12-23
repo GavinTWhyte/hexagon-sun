@@ -26,6 +26,14 @@ Title|h:mm:ss|YouTube id|what it is|uploader
 
 1. Records: open music.youtube.com signed in, paste `src/harvest.js` in the console, then `artist()`, `records()`, `find()`, `dump()`. Do it from the country you listen in, because availability differs.
 2. Obscure: search YouTube for the aliases, unreleased albums, radio sessions, bootlegs and SoundCloud uploads. Prefer the most played upload. Check a claim about where a track comes from before writing it down.
-3. Sets: add lines to `sets.txt`. Name the uploader always, and who recommended it with a link if somebody did.
+3. Sets live in `sets.txt`. Keep it to IDM and to sets somebody credible stands behind: a named critic, or a label, station or series that commissioned it. One header line, then the track list:
+
+```
+=== title | who | artist slugs, or blank | when | length in seconds | yt:VIDEOID or sc:user/track | uploader | who stands behind it | https link to that | one line on it
+26:15 Aphex Twin - Schottkey 7th Path
+- Autechre - Lowride
+```
+
+   Times are m:ss (minutes can pass 60) and must run in order. Use `-` when the time is unknown. The site matches these to the archive by artist and title, so spell both as released. The build stops on a bad line.
 
 No audio is hosted here. Everything is a link.

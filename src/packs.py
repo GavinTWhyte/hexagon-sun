@@ -33,13 +33,24 @@ for f in sorted(glob.glob('packs/*.txt')):
             if t[2] in seen:bad.append(f'{slug}: {t[0]} listed twice')
             seen.add(t[2])
     out.append(P);print(slug,len(P['records']),'records',len(ids),'tracks',len(P['rare']),'rare',len(P['long']),'long')
-S=[]
-for l in open('packs/sets.txt'):
-    if l.strip() and not l.startswith('#'):
-        c=[x.strip() for x in l.rstrip('\n').split('|')]
-        if len(c)!=9 or not re.fullmatch(r'[\w-]{11}',c[4]) or not c[5] or bool(c[6])!=bool(c[7]):bad.append('sets: '+l[:60])
-        S.append(c)
-print(len(S),'sets')
+S=[];slugify=lambda s:re.sub(r'[^a-z0-9]+','-',__import__('unicodedata').normalize('NFKD',s.lower().replace('µ','mu')).encode('ascii','ignore').decode()).strip('-')
+for n,l in enumerate(open('packs/sets.txt'),1):
+    l=l.rstrip('\n')
+    if not l.strip() or l.startswith('#'):continue
+    if l.startswith('=== '):
+        c=[x.strip() for x in l[4:].split('|')]
+        try:
+            t,who,sl,when,ln,src,up,why,link,note=c;m,_,i=src.partition(':');assert m in('yt','sc');assert m=='sc' and re.fullmatch(r'[\w-]+/[\w-]+',i) or re.fullmatch(r'[\w-]{11}',i);assert up and why and link.startswith('https://') and note
+            S.append({'id':slugify(t+' '+who),'t':t,'who':who,'sl':sl,'when':when,'len':int(ln),'m':m,'i':i,'up':up,'why':why,'link':link,'note':note,'tr':[]})
+        except Exception as e:bad.append(f'sets.txt:{n}: {l[:70]} ({e!r})')
+    else:
+        m=re.fullmatch(r'(-|\d+:\d\d) (.+?) - (.+)',l)
+        if not m:bad.append(f'sets.txt:{n}: {l[:70]}');continue
+        a=None if m[1]=='-' else sec(m[1]);T=S[-1]['tr'];last=max([x[0] for x in T if x[0] is not None],default=-1)
+        if a is not None and (a<last or a>S[-1]['len']):bad.append(f'sets.txt:{n}: time out of order or past the end: {l[:60]}')
+        T.append([a,m[2],m[3]])
+if len({s['id'] for s in S})!=len(S):bad.append('two sets share a name')
+print(len(S),'sets',sum(len(s['tr']) for s in S),'tracks listed',sum(x[0] is not None for s in S for x in s['tr']),'timed')
 if bad:print('\n'.join(['PROBLEMS']+bad));sys.exit(1)
 out.sort(key=lambda p:['aphex-twin','susumu-yokota'].index(p['slug']) if p['slug'] in ['aphex-twin','susumu-yokota'] else 9)
 open('site/packs.js','w').write('// Built by packs.py from packs/*.txt. Traits are Claude’s judgement, not audio analysis.\nwindow.PACKS='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\nwindow.SETS='+json.dumps(S,ensure_ascii=False,separators=(',',':'))+';\n')

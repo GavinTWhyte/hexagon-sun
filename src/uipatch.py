@@ -20,14 +20,15 @@ s=s[:i]+'''<section id="v-home" data-v><div class="hero2"><div class="ttl9" id="
 <div class="w shelf2"><div class="hd2"><h2>Sets</h2><a href="#sets">All</a></div><div class="rail" id="sets9"></div></div></div>
 <div hidden><div id="vc9"></div><div id="rare9"></div><div id="his9"></div><span id="hh"></span><span id="hl"></span><span id="hc"></span><div id="fy"></div><span id="fyn"></span><a id="rrh"></a></div></section>
 <section id="v-set" data-v hidden></section>
-<section id="v-sets" data-v hidden><div class="w sec"><h1 class="h1">Sets</h1><p class="lede">Live shows, radio and long mixes. Every one is somebody else’s upload, so each names who posted it and where I found it.</p><div class="scroll" id="sf9" style="margin-top:20px"></div><div class="wides" id="sl9"></div></div></section>
+<section id="v-sets" data-v hidden><div class="w sec"><h1 class="h1">Sets</h1><p class="lede">Nineteen recommended by a critic, commissioned by a label or station, or put out by the artist. And one from Dublin.</p><form class="find" id="sfm" style="margin-top:18px;max-width:none"><input type="search" id="sq" placeholder="Find a track or artist in the sets" aria-label="Find a track or artist in the sets" autocomplete="off"></form><div class="scroll" id="sf9" style="margin-top:12px"></div><div id="sr9" aria-live="polite"></div><div class="wides" id="sl9"></div></div></section><section id="v-mix" data-v hidden></section>
 '''+s[j:]
 i=s.index('<div id="hx">');j=s.index('</div></div></section>',i)
 s=s[:i]+'<div id="hx"><h2 style="margin-top:34px">Look around</h2><div class="rooms" id="rooms9"></div><h2 style="margin-top:44px">The albums</h2><div class="recs" id="h-albums"></div>'+s[j:]
 r('<dialog id="tk"','<dialog id="am" aria-label="Artists"><div id="amL"></div><div class="am2"><button data-go="sets">Sets</button><button data-amx>Close</button></div></dialog><dialog id="pd" aria-labelledby="pdt"></dialog><dialog id="tk"')
 r('<nav aria-label="Sections">','<button id="menu9" aria-label="Artists"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button><a class="brand" href="#home">Hexagon Sun</a><nav aria-label="Sections">')
-r("const VIEWS=['ways',","const VIEWS=['set','sets','ways',")
-r("own=h==='ranking'?'home':'library'","own=['ranking','sets'].includes(h)?'home':'library'")
+r("const VIEWS=['ways',","const VIEWS=['set','sets','mix','ways',")
+r("own=h==='ranking'?'home':'library'","own=['ranking','sets','mix'].includes(h)?'home':'library'")
+r("$('back').hash=r?'#records':'#'+own;","$('back').hash=r?'#records':h==='mix'?'#sets':'#'+own;");r("textContent=r?'All records':","textContent=r?'All records':h==='mix'?'Sets':")
 r("{yt:i.yt,s:i.s,sp:i.sp?'spotify:track:'+i.sp:null}","{yt:i.yt,s:i.s,e:i.e||0,sp:i.sp?'spotify:track:'+i.sp:null}")
 r("let h=location.hash.slice(1)||'home';const r=BY[h];","let h=uiH(location.hash.slice(1)||'home');const r=BY[h];")
 r("shelf();marks();scrollTo(0,0)}","shelf();marks();uiR(h,r);scrollTo(0,0)}")
@@ -39,3 +40,13 @@ s=s[:k]+'\nwindow.SCENE='+json.dumps(U('scene.glsl'))+';\n'+U('ui.js').rstrip()[
 r('</head><body>','<style>\n'+U('ui.css')+'</style></head><body>') if '</head><body>' in s else None
 # styles inside the body come later, so repeat ours last
 s=s.replace('</body></html>','<style>\n'+U('ui.css')+'</style>\n</body></html>')
+
+# SoundCloud as a third player
+r("const k=x.yt?'yt':'sp';if(on&&on!==k){try{on==='yt'?yp?.pauseVideo():sc?.pause()}catch{}}on=k;$('yw').hidden=k!=='yt';","const k=x.snd?'sn':x.yt?'yt':'sp';if(on&&on!==k)hold9();on=k;$('nw').hidden=k!=='sn';$('yw').hidden=k!=='yt';")
+r("try{if(k==='yt'){const p=await slow(ytR());","try{if(k==='sn'){const w=await slow(snR(x.snd));if(t!==token)return;np9.want=x.s||0;np9.pos=0;if(np9.cur!==x.snd){np9.cur=x.snd;w.load('https://soundcloud.com/'+x.snd,{auto_play:true,hide_related:true,show_comments:false,visual:false,color:'#ffc24a'})}else{w.play();if(!x.s)w.seekTo(0)}}else if(k==='yt'){const p=await slow(ytR());")
+r("(k==='yt'?'YouTube':'Spotify')+' is blocked","(k==='yt'?'YouTube':k==='sn'?'SoundCloud':'Spotify')+' is blocked")
+r("function setP(v){","const np9={pos:0,want:0,cur:'',w:null},hold9=()=>{try{on==='yt'?yp?.pauseVideo():on==='sn'?np9.w?.pause():sc?.pause()}catch{}};\nconst snR=u=>snR.p??=(async()=>{if(!window.SC?.Widget)await js('https://w.soundcloud.com/player/api.js');const f=$('snf');f.src='https://w.soundcloud.com/player/?url='+encodeURIComponent('https://soundcloud.com/'+u)+'&auto_play=true&hide_related=true&show_comments=false&visual=false&color=%23ffc24a';np9.cur=u;const w=np9.w=SC.Widget(f),E=SC.Widget.Events;await new Promise(y=>w.bind(E.READY,y));w.bind(E.PLAY,()=>{if(on!=='sn')return w.pause();bad=0;$('pm').textContent='';setP(true)});w.bind(E.PAUSE,()=>on==='sn'&&setP(false));w.bind(E.FINISH,()=>on==='sn'&&done());w.bind(E.ERROR,()=>on==='sn'&&fail('SoundCloud could not play this'));w.bind(E.PLAY_PROGRESS,e=>{np9.pos=e.currentPosition;if(np9.want){const s=np9.want;np9.want=0;w.seekTo(s*1000)}});w.play();return w})().catch(e=>{snR.p=null;throw e});\nfunction setP(v){")
+r("function load(l,i){l=l.filter(x=>x.yt||x.sp);","function load(l,i){l=l.filter(x=>x.yt||x.sp||x.snd);")
+r("if(on==='yt')st?yp?.pauseVideo():yp?.playVideo();else sc?.togglePlay()","if(on==='yt')st?yp?.pauseVideo():yp?.playVideo();else if(on==='sn')np9.w?.toggle();else sc?.togglePlay()")
+r("$('pc').onclick=()=>{token++;hush();try{yp?.pauseVideo()}catch{}try{sc?.pause()}catch{}","$('pc').onclick=()=>{token++;hush();try{yp?.pauseVideo()}catch{}try{np9.w?.pause()}catch{}try{sc?.pause()}catch{}")
+r('<div id="sw"><div id="ssl"></div></div>','<div id="sw"><div id="ssl"></div></div><div id="nw" hidden><iframe id="snf" title="SoundCloud" allow="autoplay" style="height:166px"></iframe></div>')
