@@ -103,6 +103,13 @@ nav{background:#10292e!important}.nav-n nav{background:#2b4651!important}
 #v-dig-deep .hero>svg{display:none}#v-dig-deep .hero{min-height:min(74vh,560px);position:relative;color:#fff;isolation:isolate}#v-dig-deep .hero>.scn{position:absolute;inset:0;z-index:-1}#v-dig-deep .hero::before{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#0f1f2600,#0f1f26d9);z-index:-1}#v-dig-deep .hero h1{font-weight:300;letter-spacing:-.05em}#v-dig-deep .hero button:not(.go){border-color:#ffffffa6;color:#fff}
 .rt.t2 svg{stroke:var(--acc)}.rt.t4 svg{fill:var(--acc);stroke:var(--acc)}
 @media(max-width:899px){#pl #stage{width:100%}}
+/* landing: a landscape, a few words, and the sun as the button */
+.hero2{display:block;padding:0;min-height:100vh;min-height:100svh}.hero2::before{inset:55% 0 0;background:linear-gradient(#0f1f2600,#0f1f2699)}
+.ttl9{position:absolute;top:calc(26px + env(safe-area-inset-top,0px));left:0;right:0;text-align:center}.hero2 .ttl9 h1{font-size:19px;font-weight:480;letter-spacing:-.01em;line-height:1.3;text-shadow:0 1px 12px #10292e80}.hero2 .ttl9 p{font-size:15px;margin:2px auto 0;max-width:none;text-shadow:0 1px 12px #10292e99}
+#sun9{position:absolute;transform:translate(-50%,-50%);padding:0;border:0;border-radius:0;background:none;color:#10292e;font-size:19px;font-weight:420;justify-content:center;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}#sun9.dk{color:#fff}#sun9:focus-visible{outline:0;text-decoration:underline;text-underline-offset:5px}
+.hero2 .moods{position:absolute;left:0;right:0;bottom:calc(96px + env(safe-area-inset-bottom,0px));margin:0 auto;padding:0 16px;max-width:400px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px;overflow:visible}
+.hero2 .moods button{flex:none;height:auto;min-height:44px;width:auto;padding:0 11px;border-radius:0;background:none;display:flex;align-items:center;font-size:17px;font-weight:350;color:#ffffffc7;text-shadow:0 1px 10px #10292ecc}.hero2 .moods button::before{content:none}.hero2 .moods .on{box-shadow:none;color:#fff;font-weight:560;background:none}
+@media(min-width:900px){.hero2 .moods{bottom:44px;max-width:none;gap:0 14px}.ttl9{top:28px;left:max(24px,4vw);text-align:left}.live:not(.inset) .brand{display:none}.hero2 .ttl9 p{margin-left:0}}
 </style></head><body>
 
 <style>
@@ -146,17 +153,15 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}#pl,#bar{bottom
 
 <main>
 <a id="back" href="#library" hidden><div class="w"><svg viewBox="0 0 24 24" width="18" height="18" style="vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:2.2"><path d="M15 5l-7 7 7 7"/></svg> <span></span></div></a>
-<section id="v-home" data-v><div class="hero2"><div class="w" style="width:100%"><div class="tx0"><h1>Choose a mood. Press play.</h1><p>Twelve Boards of Canada tracks at a time. Tell me which ones land, and the next twelve get closer.</p></div><div class="moods" id="moods9" role="group" aria-label="Moods"></div></div></div>
-<div class="shelves"><div class="w shelf2"><div class="hd2"><h2>Off the tapes</h2><a href="#old-tapes">All the tapes</a></div><div class="close2" id="a129"></div><div class="rail" id="tap9" style="margin-top:28px"></div></div>
-<div class="w shelf2"><div class="hd2"><h2>Sit with one today</h2></div><div class="close2" id="day9"></div></div>
-<div class="w shelf2" id="upn"><div class="hd2"><h2>Picked for you</h2><button id="fyall">Play all</button></div><p class="mute sm" id="fym" aria-live="polite"></p><ul class="tl" id="fyl" data-ls></ul><div class="row" style="margin-top:14px"><button id="fymore">Show more</button><a class="btn" href="#ranking">Your ranking</a></div>
+<section id="v-home" data-v><div class="hero2"><div class="ttl9"><h1>Hexagon Sun</h1><p>A Boards of Canada archive</p></div><button id="sun9">Begin</button><div class="moods" id="moods9" role="group" aria-label="Twelve tracks of"></div></div>
+<div class="shelves"><div class="w shelf2"><div class="hd2"><h2>Tapes</h2><a href="#old-tapes">All</a></div><div class="close2" id="a129"></div><div class="rail" id="tap9" style="margin-top:28px"></div></div>
+<div class="w shelf2"><div class="hd2"><h2>Today</h2></div><div class="close2" id="day9"></div></div>
+<div class="w shelf2" id="upn"><div class="hd2"><h2>Next</h2><button id="fyall">Play all</button></div><p class="mute sm" id="fym" aria-live="polite"></p><ul class="tl" id="fyl" data-ls></ul><div class="row" style="margin-top:14px"><button id="fymore">Show more</button><a class="btn" href="#ranking">Your ranking</a></div>
 <details class="opt"><summary>Change what gets picked</summary><div class="scroll" id="lanes" role="group" aria-label="Where to look"></div><div class="dial"><label><span>Close to home</span><span>Further out</span><input type="range" id="dfar" min="0" max="1" step=".05" aria-label="How far to look"></label><label><span>Accessible</span><span>Obscure</span><input type="range" id="dobs" min="0" max="1" step=".05" aria-label="Accessible to obscure"></label></div><button id="fysp">Find more artists on Spotify</button></details></div>
-<div class="w shelf2"><div class="hd2"><h2>Playlists for the car and the desk</h2><a href="#playlists">See all</a></div><div class="rail" id="pls9"></div></div>
-<div class="w shelf2"><div class="hd2"><h2>The albums</h2><a href="#records">All records</a></div><div class="rail" id="alb9"></div></div>
-<div class="voices"><div class="w"><div class="hd2"><h2>Who is that talking?</h2><a href="#decoder">All voices</a></div><div class="vc" id="vc9"></div></div></div>
-<div class="w shelf2"><div class="hd2"><h2>An hour of things that never came out</h2><a href="#dig-deep">Rare finds</a></div><div class="rail" id="rare9"></div></div>
-<div class="w shelf2"><div class="hd2"><h2>Forty years, slowly</h2><a href="#history">History</a></div><div class="rail" id="his9"></div></div></div>
-<div hidden><span id="hh"></span><span id="hl"></span><span id="hc"></span><div id="fy"></div><span id="fyn"></span><a id="rrh"></a></div></section>
+<div class="w shelf2"><div class="hd2"><h2>Playlists</h2><a href="#playlists">All</a></div><div class="rail" id="pls9"></div></div>
+<div class="w shelf2"><div class="hd2"><h2>Records</h2><a href="#records">All</a></div><div class="rail" id="alb9"></div></div>
+</div>
+<div hidden><div id="vc9"></div><div id="rare9"></div><div id="his9"></div><span id="hh"></span><span id="hl"></span><span id="hc"></span><div id="fy"></div><span id="fyn"></span><a id="rrh"></a></div></section>
 <section id="v-set" data-v hidden></section>
 <section id="v-ranking" data-v hidden><div class="w sec"><h1 class="h1">Your ranking</h1><p class="lede" id="rkn"></p><div id="duel"></div></div>
 <div style="background:var(--deep)"><div class="w sec"><h2>The order</h2><div class="row" style="margin-top:14px"><button class="go" id="rkplay">Play from the top</button><button id="rksp">Save to Spotify</button><a class="btn" href="#tracks">Rank more</a></div><p class="mute sm" id="rkm" aria-live="polite" style="margin-top:8px"></p><ul class="tl rk" id="rkl" data-ls style="margin-top:12px"></ul></div></div>
@@ -1083,10 +1088,10 @@ por=(i,w=600,h=600)=>scn(nv(i.v,i.k),+(w/h).toFixed(2),'por');
 const sky=document.createElement('canvas');sky.id='sky';sky.setAttribute('aria-hidden','true');document.body.prepend(sky);
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let draw=null;try{draw=rigGL(sky)}catch{}
 let now9=null,to9=null,hz9=.5,run9=0,last9=0,clk=3,sc9=1,slow9=0;
-function sceneTo(o,snap){to9=o;if(!now9||snap||calm)now9=o.slice();if(!draw){sky.style.background=flat(o);return}if(!run9)run9=requestAnimationFrame(tick9)}
+function sceneTo(o,snap){to9=o;if(!now9||snap||calm)now9=o.slice();if(!draw){sky.style.background=flat(o);if(cur==='home')sunBtn([o[0],o[1],o[2],o[3],o[4],o[5],o[6],0,.3],innerWidth,innerHeight,.42);return}if(!run9)run9=requestAnimationFrame(tick9)}
 const on9=()=>document.body.classList.contains('live')&&!document.hidden&&!(cur==='home'&&scrollY>innerHeight*1.05);
 function tick9(t){run9=0;if(!on9()||!to9)return;const dt=t-last9;if(dt>31){last9=t;const f=Math.min(dt,120)/1000;clk+=f;const k=1-Math.exp(-f*3.2);now9=now9.map((x,i)=>x+(to9[i]-x)*k);
-  const W=innerWidth,H=innerHeight,q=Math.min(1,Math.sqrt(8e5/(W*H)))*sc9,wd=W>H,o9=now9.slice();if(wd)o9[7]=.42+o9[7]*.5;else o9[8]=.3+o9[8]*.12;draw(Math.round(W*q),Math.round(H*q),o9,clk,wd?.36:cur==='set'?.5:.56);
+  const W=innerWidth,H=innerHeight,q=Math.min(1,Math.sqrt(8e5/(W*H)))*sc9,wd=W>H,o9=now9.slice();hz8=cur==='home'?(wd?.4:.42):wd?.36:.5;if(cur==='home'){o9[7]=0;o9[4]=0;o9[8]=wd?.24:.36;sunBtn(o9,W,H,hz8)}else if(wd)o9[7]=.42+o9[7]*.5;else o9[8]=.3+o9[8]*.12;draw(Math.round(W*q),Math.round(H*q),o9,clk,hz8);
   if(dt<400){slow9=slow9*.9+(dt>70?1:0)*.1;if(slow9>.6&&sc9>.45){sc9*=.8;slow9=0}}}
  if(!calm)run9=requestAnimationFrame(tick9)}
 const wake=()=>{if(draw&&to9&&!run9&&on9())run9=requestAnimationFrame(tick9)};document.addEventListener('visibilitychange',wake);addEventListener('scroll',wake,{passive:true});addEventListener('resize',wake);
@@ -1095,14 +1100,14 @@ const wake=()=>{if(draw&&to9&&!run9&&on9())run9=requestAnimationFrame(tick9)};do
 const g0=k=>window.GUIDES[k],can=i=>SOLO?!!qo(i).yt:!!(i.sp||i.yt);
 /* name, line, look, matching long playlist, score */
 const MD9={
- start:['Start here','Twelve to begin with',[8,4,2,8,3,5],0],
- you:['For you','Chosen from what you love',[8,5,3,7,4,6],0],
+ start:['Introduction','',[8,4,2,8,3,5],0],
+ you:['Yours','',[8,5,3,7,4,6],0],
  sunlit:['Sunlit','Warm and tuneful',[8,3,0,9,2,4],4,(v)=>v[3]*1.2+v[0]*.7-v[2]*1.3],
- night:['Night drive','Heavy drums, dark roads',[5,9,7,2,2,4],3,(v)=>v[1]*1.3+v[2]*.75-v[3]*.3],
+ night:['Night','Heavy drums, dark roads',[5,9,7,2,2,4],3,(v)=>v[1]*1.3+v[2]*.75-v[3]*.3],
  drift:['Drift','No drums at all',[4,0,2,6,1,9],5,(v)=>v[5]+(9-v[1])*1.5-v[2]*.5-(v[1]>2?9:0)],
  uneasy:['Uneasy','Something is wrong here',[3,3,9,1,6,7],3,(v)=>v[2]*1.7+v[4]*.35-v[3]*.6],
  mini:['Miniatures','Under two minutes each',[9,1,3,5,2,8],6],
- tapes:['Off the tapes','A12 and what surrounds it',[6,2,5,4,2,9],1]};
+ tapes:['Tapes','A12 and what surrounds it',[6,2,5,4,2,9],1]};
 const look=m=>nv(MD9[m][2],({start:'s1',you:'y8',sunlit:'l3',night:'n5',drift:'d2',uneasy:'u9',mini:'m6',tapes:'t4'})[m]);
 let deal=Date.now()%9973;
 const A12='r35tt-1996::12';IT[A12].t='Audiotrack 12 (A12)';IT['r35tt-1996::6'].t='Untitled, A6 (5D)';
@@ -1130,13 +1135,13 @@ const mine=()=>PG()&&!$('pl').hidden&&ST9.q&&Q===ST9.q;
 function nonstop(m){const x=window.MIXES[MD9[m][3]];return PG()?`<button data-mq="${MD9[m][3]}">Play ${esc(x.n)} instead</button>`:`<a data-out href="${mxl(x)}" target="_blank" rel="noopener">Nonstop: ${esc(x.n)}, ${x.t.length} tracks</a>`}
 function drawSet(){const S9=ST9,box=$('v-set');if(!S9)return;const N=S9.l.length;if(S9.i>=N)return drawEnd();const [i,l]=S9.l[S9.i],g=g0(i.k),p=mine()&&qi===S9.i;saw(tk(i));sceneTo(nv(i.v,i.k));
  box.innerHTML=`<div class="set"><div><div class="tick" role="img" aria-label="Track ${S9.i+1} of ${N}">${S9.l.map((_,n)=>`<i${n<=S9.i?' class="d"':''}></i>`).join('')}</div><div class="sthd"><b>${MD9[S9.m][0]}</b><button data-sx aria-label="Close">${X9}</button></div></div>
- <div class="stb2" aria-live="polite"><p class="re">${esc(sub(i))}${i.y?', '+i.y:''}</p><h1 class="${i.t.length>22?'lg':''}">${esc(i.t)}</h1><p>${esc(l?whyH(i,l):i.v?tell(i):(S9.m==='tapes'?'':'A detour into the tapes. ')+(TNOTE[i.rid]||'A stray that never made an album.'))}</p>${g?`<p class="ls">${esc(g[1]||g[0])}</p>`:''}
+ <div class="stb2" aria-live="polite"><p class="re">${esc(sub(i))}${i.y?', '+i.y:''}</p><h1 class="${i.t.length>22?'lg':''}">${esc(i.t)}</h1><p>${esc(l?whyH(i,l):i.v?tell(i):(TNOTE[i.rid]||'A stray that never made an album.'))}</p>${g?`<p class="ls">${esc(g[1]||g[0])}</p>`:''}
  <div class="ctl2"><a class="btn pl2" data-it="${esc(i.k)}" data-sp9 href="${href(i)}" target="_blank" rel="noopener">${p&&st?I.pause:I.play}<span>${p&&st?'Pause':'Play'}</span></a><button class="nx2" data-nx9>${S9.i===N-1?'Finish':'Next'}</button></div>
  <div class="rc" role="group" aria-label="What did you think?">${[[1,'Not yet'],[2,'Like it'],[3,'Love it']].map(([n,t])=>`<button data-r9="${n}" aria-pressed="${R.t[i.k]===n||n===3&&R.t[i.k]===4}">${t}</button>`).join('')}</div>
  <div class="stm">${nonstop(S9.m)}<button data-sh="${esc(i.k)}">About</button></div></div></div>`}
 function drawEnd(){const S9=ST9,lk=S9.l.map(x=>x[0]).filter(i=>R.t[i.k]>1),r=Object.keys(R.t).length;sceneTo(look(S9.m));
  $('v-set').innerHTML=`<div class="set fin"><div class="sthd"><b>${MD9[S9.m][0]}</b><button data-sx aria-label="Close">${X9}</button></div><div class="stb2"><h1>${lk.length?`You kept ${lk.length} of ${S9.l.length}`:'That was the set'}</h1><p>${lk.length?`${lk.length>1?'They are':'It is'} in your ranking now, and your next set starts from there.`:'Mark a track you love in the next one, and I can start choosing for you.'}</p>${lk.length?`<ul>${lk.slice(0,6).map(i=>`<li><b>${esc(i.t)}</b><span>${esc(sub(i))}</span></li>`).join('')}</ul>`:''}
- <div class="ctl2"><button class="pl2" data-md="${r?'you':S9.m}">${r?'Play my next twelve':'Twelve more'}</button><button class="nx2" data-sx>Moods</button></div><div class="stm">${nonstop(S9.m)}${r?'<a href="#ranking">Your ranking</a>':''}</div></div></div>`}
+ <div class="ctl2"><button class="pl2" data-md="${r?'you':S9.m}">${r?'Play my next twelve':'Twelve more'}</button><button class="nx2" data-sx>Back</button></div><div class="stm">${nonstop(S9.m)}${r?'<a href="#ranking">Your ranking</a>':''}</div></div></div>`}
 function stepSet(d){const S9=ST9,m=mine();S9.i=Math.max(0,Math.min(S9.l.length,S9.i+d));if(m){if(S9.i<S9.l.length)return go(S9.i);$('pc').click()}drawSet()}
 {const g1=go,p1=setP;go=i=>{if(ST9&&ST9.q===Q&&Q.length&&i>=Q.length){ST9.i=ST9.l.length;$('pc').click();if(inSet())drawSet();return Promise.resolve()}const r=g1(i);if(ST9&&ST9.q===Q){ST9.i=qi;if(inSet())drawSet()}return r};
  setP=v=>{p1(v);const b=document.querySelector('[data-sp9]');if(b&&ST9){const p=mine()&&qi===ST9.i&&v;b.innerHTML=(p?I.pause:I.play)+`<span>${p?'Pause':'Play'}</span>`}}}
@@ -1168,16 +1173,17 @@ const DAY=Math.floor(Date.now()/864e5);
 const daily=()=>{const l=Object.keys(window.GUIDES).filter(k=>IT[k]&&can(IT[k])&&g0(k)[0].length>50&&g0(k)[1].length>50);return IT[l[DAY*7%l.length]]};
 let fmx=false;$('fymore').onclick=()=>{fmx=true;foryou(1)};
 foryou=starter=()=>{const n=Object.keys(R.t).length,ms=[n?'you':'start','tapes','sunlit','night','drift','uneasy','mini'];
- if($('moods9').dataset.m!==ms[0]){$('moods9').dataset.m=ms[0];$('moods9').innerHTML=ms.map((m,i)=>`<button data-mood="${m}"${i?'':' class="on"'}>${scn(look(m),.83)}<span class="pp" aria-hidden="true">${I.play}</span><b>${MD9[m][0]}</b><small>${MD9[m][1]}</small></button>`).join('')}
- sceneTo(look(document.querySelector('#moods9 .on')?.dataset.mood||ms[0]));
+ if($('moods9').dataset.m!==ms[0]){$('moods9').dataset.m=ms[0];$('moods9').innerHTML=ms.map((m,i)=>`<button data-pick="${m}" aria-pressed="${!i}"${i?'':' class="on"'}>${MD9[m][0]}</button>`).join('')}
+ sceneTo(look(document.querySelector('#moods9 .on')?.dataset.pick||ms[0]));
  {const i=daily(),g=g0(i.k);if($('day9').dataset.k!==i.k+PM){$('day9').dataset.k=i.k+PM;$('day9').innerHTML=`${scn(nv(i.v,i.k),1.2)}<div><p class="mute">${esc(i.rel)}, ${i.y}</p><h3>${esc(i.t)}</h3><h4>What’s in it</h4><p>${esc(g[0])}</p><h4>Listen for</h4><p>${esc(g[1])}</p><div class="row" style="margin-top:22px">${pb(i,1)}<button data-sh="${esc(i.k)}" style="min-height:50px">More about it</button></div></div>`}}
- if($('tap9').dataset.k!==PM){$('tap9').dataset.k=PM;const i=IT[A12];$('a129').innerHTML=`${scn(nv([7,5,7,3,2,9],'a12x'),1.2)}<div><p class="mute">Random 35 Tracks Tape, leaked in 2004</p><h3>Audiotrack 12</h3><p style="margin-top:14px">Three minutes off an unlabelled cassette. No title, no credits, never released, and it stands up to anything on the albums.</p><div class="row" style="margin-top:22px">${pb(i,1)}<button data-mood="tapes" style="min-height:50px">Twelve more off the tapes</button></div></div>`;
+ if($('tap9').dataset.k!==PM){$('tap9').dataset.k=PM;const i=IT[A12];$('a129').innerHTML=`${scn(nv([7,5,7,3,2,9],'a12x'),1.2)}<div><p class="mute">Random 35 Tracks Tape, leaked in 2004</p><h3>Audiotrack 12</h3><p style="margin-top:14px">Three minutes from an unlabelled cassette. Never released.</p><div class="row" style="margin-top:22px">${pb(i,1)}<button data-mood="tapes" style="min-height:50px">More tapes</button></div></div>`;
   const d0=deal;deal=DAY;const l=tapesFor(14,0,new Set([tk(i)])).map(x=>x[0]);deal=d0;$('tap9').innerHTML=l.map(i=>`<div class="cv"><div class="bx" style="position:relative"><button class="cv" style="width:100%" data-sh="${esc(i.k)}" aria-label="About ${esc(i.t)}">${scn(nv(null,i.k))}</button>${pb(i).replace('btn ic play','pp').replace('btn ic yt','pp')}</div><b>${esc(i.t)}</b><small>${esc(i.rel)}, ${mm(i.len)}</small></div>`).join('')}
  $('pls9').innerHTML=window.MIXES.map(mxc).join('');
  $('upn').hidden=!n;if(n){$('lanes').innerHTML=Object.entries(LANES).map(([k,v])=>`<button data-ln="${k}" aria-pressed="${k===lane}">${v[0]}</button>`).join('');$('dfar').value=R.far;$('dobs').value=R.obs;FL=recs(12);F1=null;$('fyl').innerHTML=FL.slice(0,fmx?12:5).map(x=>rowI(x[1],whyH(x[1],x[2]).replace(/^Picked because you/,'You'))).join('')||'<li style="display:block">You have ranked everything in this group. Pick another below.</li>';$('fymore').hidden=fmx||FL.length<6;$('fysp').hidden=SOLO;$('fyall').hidden=lane==='tape'&&!SOLO}};
-{const mo=$('moods9');let q=0;const pick=b=>{if(!b||b.classList.contains('on'))return;for(const x of mo.children)x.classList.toggle('on',x===b);sceneTo(look(b.dataset.mood))};
- mo.addEventListener('scroll',()=>{cancelAnimationFrame(q);q=requestAnimationFrame(()=>{const end=mo.scrollLeft+mo.clientWidth>mo.scrollWidth-6,w=mo.children[1].offsetLeft-mo.children[0].offsetLeft;pick(mo.children[end?mo.children.length-1:Math.round(mo.scrollLeft/w)])})},{passive:true});
- mo.addEventListener('pointerover',e=>{if(e.pointerType==='mouse')pick(e.target.closest('button'))});mo.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))pick(e.target.closest('button'))})}
+$('moods9').onclick=e=>{const b=e.target.closest('[data-pick]');if(!b)return;for(const x of $('moods9').children){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)}sceneTo(look(b.dataset.pick))};
+$('sun9').onclick=()=>{goMood($('moods9').querySelector('.on').dataset.pick);if(PG())setTimeout(()=>{if(inSet()){load(setQ(),ST9.i);ST9.q=Q;drawSet()}},60)};
+/* the sun is the button: keep it over the painted one */
+function sunBtn(o,W,H,hz){const m=Math.min(W,H*.86),R=Math.max(62,(.115+.075*o[0])*(.95+.33*Math.sin(o[6]*23))*m),b=$('sun9').style;b.width=R*2.31+'px';b.height=R*2+'px';b.left=W/2+o[7]*Math.min(1,W/H+.35)*m+'px';b.top=H-hz*H-o[8]*m+'px';$('sun9').classList.toggle('dk',o[2]>.735)}
 const one=s=>{const m=String(s).match(/^.{40,}?[.!?](?=\s|$)/);return m?m[0]:s};
 $('alb9').innerHTML=REL.filter(r=>r.cat==='album').sort((a,b)=>b.year-a.year).map(r=>`<a class="cv alb" href="#${r.id}">${scn(RV(r))}<b>${esc(r.title)}</b><small>${r.year}. ${esc(one(r.sum))}</small></a>`).join('');
 {const p=['Aquarius','In a Beautiful Place Out in the Country','The Process','Happy Cycling','Dandelion','Prophecy at 1420 MHz'].map(t=>SM.find(s=>s[1]===t)).filter(Boolean);$('vc9').innerHTML=p.map(s=>`<div><h3>${esc(s[1])}</h3><p>${esc(s[2])} <a href="${s[3][1]}" target="_blank" rel="noopener">${esc(s[3][0])}</a></p></div>`).join('')}
@@ -1265,6 +1271,13 @@ nav{background:#10292e!important}.nav-n nav{background:#2b4651!important}
 #v-dig-deep .hero>svg{display:none}#v-dig-deep .hero{min-height:min(74vh,560px);position:relative;color:#fff;isolation:isolate}#v-dig-deep .hero>.scn{position:absolute;inset:0;z-index:-1}#v-dig-deep .hero::before{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#0f1f2600,#0f1f26d9);z-index:-1}#v-dig-deep .hero h1{font-weight:300;letter-spacing:-.05em}#v-dig-deep .hero button:not(.go){border-color:#ffffffa6;color:#fff}
 .rt.t2 svg{stroke:var(--acc)}.rt.t4 svg{fill:var(--acc);stroke:var(--acc)}
 @media(max-width:899px){#pl #stage{width:100%}}
+/* landing: a landscape, a few words, and the sun as the button */
+.hero2{display:block;padding:0;min-height:100vh;min-height:100svh}.hero2::before{inset:55% 0 0;background:linear-gradient(#0f1f2600,#0f1f2699)}
+.ttl9{position:absolute;top:calc(26px + env(safe-area-inset-top,0px));left:0;right:0;text-align:center}.hero2 .ttl9 h1{font-size:19px;font-weight:480;letter-spacing:-.01em;line-height:1.3;text-shadow:0 1px 12px #10292e80}.hero2 .ttl9 p{font-size:15px;margin:2px auto 0;max-width:none;text-shadow:0 1px 12px #10292e99}
+#sun9{position:absolute;transform:translate(-50%,-50%);padding:0;border:0;border-radius:0;background:none;color:#10292e;font-size:19px;font-weight:420;justify-content:center;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}#sun9.dk{color:#fff}#sun9:focus-visible{outline:0;text-decoration:underline;text-underline-offset:5px}
+.hero2 .moods{position:absolute;left:0;right:0;bottom:calc(96px + env(safe-area-inset-bottom,0px));margin:0 auto;padding:0 16px;max-width:400px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 4px;overflow:visible}
+.hero2 .moods button{flex:none;height:auto;min-height:44px;width:auto;padding:0 11px;border-radius:0;background:none;display:flex;align-items:center;font-size:17px;font-weight:350;color:#ffffffc7;text-shadow:0 1px 10px #10292ecc}.hero2 .moods button::before{content:none}.hero2 .moods .on{box-shadow:none;color:#fff;font-weight:560;background:none}
+@media(min-width:900px){.hero2 .moods{bottom:44px;max-width:none;gap:0 14px}.ttl9{top:28px;left:max(24px,4vw);text-align:left}.live:not(.inset) .brand{display:none}.hero2 .ttl9 p{margin-left:0}}
 </style>
 <script>/* fetch the newest version when an old copy is open */
-{const V='1798026747';let busy=0;const chk=async()=>{if(busy||document.hidden)return;const p=document.getElementById('pl');if((p&&!p.hidden)||document.querySelector('dialog[open]'))return;busy=1;try{const n=(await (await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();let t='';try{t=sessionStorage.getItem('hexagon-sun-v')}catch{}if(/^\d+$/.test(n)&&+n>+V&&t!==n){try{sessionStorage.setItem('hexagon-sun-v',n)}catch{}location.replace(location.pathname+'?v='+n+location.hash)}}catch{}busy=0};chk();document.addEventListener('visibilitychange',chk)}</script></body></html>
+{const V='1798027061';let busy=0;const chk=async()=>{if(busy||document.hidden)return;const p=document.getElementById('pl');if((p&&!p.hidden)||document.querySelector('dialog[open]'))return;busy=1;try{const n=(await (await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();let t='';try{t=sessionStorage.getItem('hexagon-sun-v')}catch{}if(/^\d+$/.test(n)&&+n>+V&&t!==n){try{sessionStorage.setItem('hexagon-sun-v',n)}catch{}location.replace(location.pathname+'?v='+n+location.hash)}}catch{}busy=0};chk();document.addEventListener('visibilitychange',chk)}</script></body></html>
