@@ -982,4 +982,5 @@ const run=b=>{halt();const a=rig();node=a.x.createBufferSource();node.buffer=b;n
 $('bb').onclick=()=>run(bw);$('bf').onclick=()=>run(fw);$('bs').onclick=halt;$('bsp').oninput=e=>{$('bsl').textContent='Speed '+(+e.target.value).toFixed(2)+'×';if(node)node.playbackRate.value=+e.target.value};
 route();
 }
-</script></body></html>
+</script><script>/* fetch the newest version when an old copy is open */
+{const V='1798024092';let busy=0;const chk=async()=>{if(busy||document.hidden)return;const p=document.getElementById('pl');if((p&&!p.hidden)||document.querySelector('dialog[open]'))return;busy=1;try{const n=(await (await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();let t='';try{t=sessionStorage.getItem('hexagon-sun-v')}catch{}if(/^\d+$/.test(n)&&+n>+V&&t!==n){try{sessionStorage.setItem('hexagon-sun-v',n)}catch{}location.replace(location.pathname+'?v='+n+location.hash)}}catch{}busy=0};chk();document.addEventListener('visibilitychange',chk)}</script></body></html>
