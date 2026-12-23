@@ -11,3 +11,7 @@ An unofficial Boards of Canada listening companion. Tell it what you already lov
 - Three tabs: Listen for suggestions, Playlists, and Explore for search, records, rare finds and a preview of other artists.
 
 One HTML page, no build step.
+
+## Adding artists
+
+Each artist beyond Boards of Canada is one text file in `src/packs/`. The format and the steps are in [src/packs/README.md](src/packs/README.md). Run `src/build.sh` to rebuild the page.

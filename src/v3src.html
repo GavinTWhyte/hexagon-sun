@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Hexagon Sun Archive</title>
+<meta name="claude:search" content="A discovery map for Boards of Canada: a cross-section of ground to dig through, from official records down to private tapes, concert bootlegs, fan restorations and unproven leaks on YouTube, with every find leading to another. Also a full repository: records, tracks, versions, samples, history, a tape synthesiser and a personal shelf. Plays through Spotify. Deep teal and sun-yellow, like a faded educational film.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Faded educational film: deep turquoise ground, hexagon-sun yellow, one hot orange. Same palette in both themes. */
+:root{color-scheme:dark;--bg:#0c3237;--deep:#08262a;--pan:#13434a;--line:#2a626a;--ink:#f8efd6;--mute:#afcdc6;--sun:#f6bd4b;--hot:#f0764d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 Jost,Futura,"Century Gothic",sans-serif;overflow-x:clip;padding-bottom:96px}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}h2{font-size:clamp(28px,5vw,40px)}h3{font-size:19px;font-weight:600;line-height:1.2}
+a{color:var(--sun)}button,input,select,textarea{font:inherit;color:inherit}
+button,.btn{cursor:pointer;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:22px;background:none;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:500}
+.btn.go,button.go{background:var(--sun);border-color:var(--sun);color:#22190a}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--deep)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+input[type=search],input[type=text],select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--deep)}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}.sec{padding-block:clamp(32px,5vw,60px)}
+.mute{color:var(--mute)}.sm{font-size:15px}.lede{max-width:62ch;margin-top:10px;color:var(--mute)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.scroll{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.scroll>*{flex:none}
+.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><style>
+#run{width:min(620px,100%);max-width:none;margin:auto auto 0;border:0;border-radius:18px 18px 0 0;background:var(--ink);color:#14282b;padding:22px clamp(16px,4vw,30px) max(24px,env(safe-area-inset-bottom,0px));max-height:88dvh;overflow:auto}#run::backdrop{background:#04171ad9}
+#run h2{font-size:clamp(27px,6vw,38px)}#run .mute,#run small{color:#48686a}#run button,#run .btn{border-color:#14282b66;color:#14282b}#run .go{background:#14282b;color:var(--sun);border-color:#14282b}
+#run ol{list-style:none;padding:0;margin:14px 0}#run li{border-top:1px solid #14282b33;padding:9px 0;line-height:1.25}#run li small{display:block;font-size:14.5px}
+@media(min-width:700px){#run{margin:auto;border-radius:18px}}
+#pl{position:fixed;inset:auto 0 0;z-index:20;background:#04171a;border-top:3px solid var(--sun);padding:8px 0 max(10px,env(safe-area-inset-bottom,0px))}
+.ph{display:flex;gap:8px;align-items:center;justify-content:space-between}#pt{display:block;border:0;background:none;padding:0;text-align:left;line-height:1.2;flex:1;min-width:0;border-radius:4px;overflow-wrap:anywhere}#pt small{display:block;color:var(--mute);font-size:14px;font-weight:400}.ph .ic{width:44px;padding:0;border:0;flex:none}
+@media(max-width:560px){.ph{flex-wrap:wrap;gap:0}#pt{flex:1 0 100%}.ph .row{width:100%;justify-content:space-between}}.pw{display:flex;gap:16px;flex-wrap:wrap}#stage{width:min(356px,100%);height:200px;flex:none;background:#000}#stage>div,#stage iframe{width:100%;height:200px;border:0;display:block}#stage>[hidden]{display:none}
+#ql{list-style:none;padding:0;margin:0;flex:1 1 260px;max-height:200px;overflow:auto}#ql button{border:0;border-radius:4px;width:100%;text-align:left;padding:6px 8px;line-height:1.2}#ql [aria-current]{background:var(--sun);color:#22190a}
+body.pls{padding-bottom:330px}
+</style>
+</head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep)}
+nav .scroll{gap:2px;padding-block:6px}nav a{color:var(--ink);text-decoration:none;padding:9px 13px;border-radius:20px;font-weight:500;font-size:16px}
+nav a[aria-current]{background:var(--sun);color:#22190a}
+</style>
+<nav aria-label="Sections"><div class="w scroll" id="nav"><a href="#home">Dig</a><a href="#records">Records</a><a href="#tracks">Tracks</a><a href="#versions">Versions</a><a href="#decoder">Decoder</a><a href="#history">History</a><a href="#tape-room">Tape room</a><a href="#shelf">Shelf</a></div></nav>
+
+<main>
+<section id="v-home" data-v>
+<style>
+.hero{position:relative;overflow:hidden;background:#174f55}
+.hero svg{display:block;width:100%;height:clamp(400px,56vh,540px)}
+.hero .in{position:absolute;inset:auto 0 0;padding-bottom:clamp(20px,4vw,40px)}
+.hero h1{font-size:clamp(40px,9vw,84px);font-weight:700}
+.hero p{max-width:46ch;margin:8px 0 16px}
+.find{display:flex;gap:8px;max-width:560px}.find button{flex:none}
+.find input{background:#08262aee}
+.recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px 14px;margin-top:22px}
+.recs a{color:inherit;text-decoration:none;display:block}.recs svg,.art svg{display:block;width:100%;height:auto;border-radius:4px}
+.recs b{display:block;font-weight:600;line-height:1.2;margin-top:8px;overflow-wrap:anywhere}.recs span{font-size:14px;color:var(--mute)}
+.recs a:hover svg{outline:3px solid var(--sun)}
+.sunband{background:var(--sun);color:#22190a}.sunband .lede{color:#4d3a10}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px 36px;margin-top:24px}
+.paths p{margin:6px 0 12px;color:#4d3a10}.paths button,.paths .btn{border-color:#22190a;color:#22190a}.paths .go{background:#22190a;color:var(--sun)}
+.paths ol{margin:12px 0 0;padding-left:1.4em;font-size:15.5px}
+</style>
+<div class="hero">
+<svg viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A hexagonal sun setting over layered hills and a still loch">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c6a6c"/><stop offset=".55" stop-color="#6fae9c"/><stop offset="1" stop-color="#f3cd7c"/></linearGradient>
+<linearGradient id="loch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a55b"/><stop offset=".25" stop-color="#3d7f79"/><stop offset=".7" stop-color="#0c3237"/></linearGradient>
+<radialGradient id="leak" cx="1" cy=".1" r=".75"><stop offset="0" stop-color="#f0764d" stop-opacity=".75"/><stop offset="1" stop-color="#f0764d" stop-opacity="0"/></radialGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c3237" stop-opacity=".15"/><stop offset=".45" stop-color="#0c3237" stop-opacity=".9"/><stop offset="1" stop-color="#0c3237"/></linearGradient><clipPath id="skyc"><path d="M0 0H1200V400H0Z"/></clipPath></defs>
+<path fill="url(#sky)" d="M0 0H1200V400H0Z"/><g id="tess" clip-path="url(#skyc)" fill="none" stroke="#f8efd6" stroke-opacity=".13" stroke-width="1.5"></g>
+<g id="hsun" clip-path="url(#skyc)"></g>
+<path fill="#8fae8c" d="M0 330Q150 262 290 300T560 290Q700 236 860 292T1200 270V400H0Z"/>
+<path fill="#4f8a7f" d="M0 352Q120 300 260 342T520 338Q660 312 800 350T1040 318Q1130 300 1200 330V400H0Z"/>
+<path fill="#1f5b5c" d="M0 372Q90 340 210 368T470 372Q640 356 760 378T1010 362Q1110 344 1200 366V402H0Z"/>
+<path fill="#123f44" d="M0 402V376l14-22 10 20 12-30 13 30 10-17 13 23 30 6v16ZM1200 402v-34l-12-24-11 24-13-34-13 36-10-18-12 24-46 8v18Z"/>
+<path fill="url(#loch)" d="M0 400H1200V680H0Z"/><g id="glint" fill="#f6cf80"></g>
+<path fill="url(#leak)" d="M0 0H1200V400H0Z"/><path fill="url(#dark)" d="M0 400H1200V680H0Z"/></svg>
+<div class="in"><div class="w"><h1>Hexagon Sun Archive</h1><p>Boards of Canada from the records everyone knows down to a recording 51 people have played. Pick a depth and dig.</p>
+<div class="row"><button class="go" id="dig" style="min-height:54px;padding-inline:34px;font-size:20px">Dig</button><button id="runb" style="min-height:54px;font-size:18px">Play a run</button><span class="mute" id="dstat"></span></div></div></div></div>
+<style>
+.ctl{background:var(--deep)}.ctl .w{padding-block:16px;display:grid;gap:10px}.ctl b{font-weight:500;color:var(--mute);width:64px}
+.st{padding-block:20px 24px}.st h2{font-size:clamp(23px,4vw,30px)}.st p{max-width:62ch;margin:5px 0 14px}
+.dots{display:flex;flex-wrap:wrap;gap:3px}.dots button{min-height:0;width:30px;height:34px;padding:0;border:0;border-radius:0;background:none;display:block}
+.dots svg{display:block;width:30px;height:34px;overflow:visible}.dots polygon{stroke-width:2;stroke:var(--d);fill:var(--d)}.dots .r1 polygon{fill-opacity:.45}.dots .r2 polygon{fill-opacity:.72}.dots .h polygon{fill:none;stroke-opacity:.6}.dots .k polygon{fill:#fff4d2;fill-opacity:1;stroke:#fff4d2}.dots button:hover polygon{stroke-width:5}
+#find{width:min(620px,100%);max-width:none;margin:auto auto 0;border:0;border-radius:18px 18px 0 0;background:var(--ink);color:#14282b;padding:22px clamp(16px,4vw,30px) max(24px,env(safe-area-inset-bottom,0px));max-height:88dvh;overflow:auto}
+@media(min-width:700px){#find{margin:auto;border-radius:18px}}#find::backdrop{background:#04171ad9}
+#find h2{font-size:clamp(27px,6vw,38px);margin:4px 0 6px}#find p{margin-top:10px}#find .mute{color:#48686a}#find button,#find .btn{border-color:#14282b66;color:#14282b}#find .go{background:#14282b;color:var(--sun);border-color:#14282b}#find button[aria-pressed=true]{background:#1c6a6c;border-color:#1c6a6c;color:#fff}
+#find .nx{display:grid;gap:0;margin-top:20px}#find .nx button{display:grid;grid-template-columns:1fr auto;text-align:left;border:0;border-top:1px solid #14282b33;border-radius:0;padding:11px 0;width:100%;line-height:1.25}#find .nx small{color:#48686a;font-size:14.5px;font-weight:400;display:block}
+.tag{display:inline-block;font-weight:600;font-size:15px;padding:3px 11px;border-radius:12px;background:#1c6a6c;color:#fff}.tag.unproven{background:#b23f1c}.tag.likely{background:#8a5a0c}.tag.fan,.tag.pick{background:#5a4570}
+</style>
+<div class="ctl"><div class="w"><div class="scroll" id="dd" role="group" aria-label="Depth"></div><div class="scroll" id="dt" role="group" aria-label="Time you have"></div></div></div>
+<div id="ground"></div>
+<div style="background:#04171a"><div class="w sec"><h2>Two films called Hexagon Sun</h2><p class="lede">The music YouTube identifies in each. Neither list is complete: the 2020 film gives its full track list only in the closing credits on screen.</p><div class="smp" id="films"></div></div></div>
+<div class="sunband"><div class="w sec"><h2>Add a find</h2><p class="lede">Came across something? Paste the link and it joins your ground, next to the rest.</p><form id="addf" style="display:grid;gap:10px;max-width:560px;margin-top:16px"><input type="text" id="ad-url" placeholder="YouTube link" aria-label="YouTube link" style="color:var(--ink)"><input type="text" id="ad-t" placeholder="What is it?" aria-label="Title" style="color:var(--ink)"><select id="ad-l" aria-label="Layer" style="color:var(--ink)"></select><div class="row"><button style="background:#22190a;color:var(--sun);border-color:#22190a">Bury it here</button><span id="ad-m" aria-live="polite"></span></div></form></div></div>
+<div class="w sec"><form class="find" id="hfind"><input type="search" id="hq" placeholder="Track, record or year" aria-label="Search the archive"><button class="go">Search</button></form></div>
+<div class="w sec"><h2>The five albums</h2><div class="recs" id="h-albums"></div>
+<div class="row" style="margin-top:26px"><button class="go" id="rnd">Play me something</button><a class="btn" href="#records">All records</a><span class="mute sm num" id="tot"></span></div></div>
+<div class="sunband"><div class="w sec"><h2>Ways in</h2><p class="lede">Six sequences. Each can be saved to your Spotify as a private playlist in one tap.</p><div class="paths" id="paths"></div></div></div>
+</section>
+
+<section id="v-records" data-v hidden><div class="w sec"><h2>Records</h2><p class="lede">Official releases, private tapes, remixes and the ones nobody has heard. The sleeves are original drawings made for this archive, not the real covers.</p>
+<div class="scroll" id="cats" style="margin-top:20px"></div>
+<div class="row" style="margin-top:10px"><select id="rsort" aria-label="Sort records" style="width:auto"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="long">Most tracks</option><option value="az">Title A–Z</option></select><span id="rcount" class="mute sm"></span></div>
+<div class="recs" id="rgrid"></div></div></section>
+
+<section id="v-record" data-v hidden>
+<style>
+.rec{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:start}
+@media(max-width:760px){.rec{grid-template-columns:1fr}.art{max-width:240px}}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:18px 0;font-size:16px}dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:30px minmax(0,1fr) auto auto;align-items:center;gap:2px 8px;border-top:1px solid var(--line);padding:4px 0}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl .t{line-height:1.25;padding-block:6px;overflow-wrap:anywhere}.tl .t small{display:block;font-size:14px;color:var(--mute)}.tl .t small a{color:var(--mute)}
+.tl .h .t b{color:var(--mute)}.tl b{font-weight:500}
+.ic{min-width:44px;padding:0;justify-content:center;border:0;border-radius:50%}.ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.ic.on{color:var(--sun)}.ic.on svg{fill:currentColor}.ic.tick.on svg{fill:none;stroke-width:3}.ic.play svg{fill:var(--sun);stroke:var(--sun)}.ic.yt svg{stroke:var(--hot)}
+.acts{display:flex}
+</style><div class="w sec" id="rec"></div></section>
+
+<section id="v-tracks" data-v hidden><div class="w sec"><h2>Every track</h2>
+<div style="display:grid;gap:10px;margin-top:18px"><input type="search" id="tq" placeholder="Search titles, records, years" aria-label="Search tracks">
+<div class="scroll" id="tf"></div><div class="row"><select id="tsort" aria-label="Sort tracks" style="width:auto"><option value="rel">By record</option><option value="az">Title A–Z</option><option value="long">Longest first</option><option value="short">Shortest first</option></select><span class="mute sm num" id="tcount"></span></div></div>
+<ul class="tl" id="tlist" style="margin-top:16px"></ul></div></section>
+
+<section id="v-versions" data-v hidden>
+<style>
+.ver{padding:18px 0;border-top:1px solid var(--line)}.bars{display:grid;gap:6px;margin-top:10px}
+.bars a{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 46px;gap:10px;align-items:center;color:inherit;text-decoration:none;font-size:15.5px;line-height:1.2}
+.bars i{display:block;height:20px;background:var(--sun);border-radius:0 10px 10px 0}.bars .private i{background:var(--hot)}.bars .live i{background:none;border:1px dashed var(--mute)}
+@media(max-width:560px){.bars a{grid-template-columns:minmax(0,122px) minmax(0,1fr) 42px;font-size:15px}}
+</style><div class="w sec"><h2>One tune, many lives</h2><p class="lede">They return to the same pieces for years. Every title that appears more than once, with bars showing running time: <span style="color:var(--sun)">yellow for official releases</span>, <span style="color:var(--hot)">orange for private tapes</span>, dashed for concerts.</p><div id="vlist" style="margin-top:26px"></div></div></section>
+
+<section id="v-decoder" data-v hidden>
+<style>
+.code{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:22px;max-width:760px}
+.code button{border-radius:6px;justify-content:center;font-size:clamp(18px,5.4vw,34px);font-weight:600;letter-spacing:.04em;min-height:76px;padding:4px;background:var(--deep)}
+.code button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#22190a}
+.smp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:0 40px;margin-top:20px}.smp div{padding:14px 0;border-top:1px solid var(--line)}.smp p{margin-top:3px}
+</style>
+<div class="w sec"><h2>The number code</h2><p class="lede">In April 2013 six numbers surfaced in six different places. Put in order, they were the password to a site that announced Tomorrow’s Harvest. Tap one to hear it as tones and see where it was hidden.</p><div class="code" id="code"></div><p id="codet" style="margin-top:16px;max-width:60ch;min-height:4.5em" aria-live="polite"></p></div>
+<div style="background:var(--deep)"><div class="w sec"><h2>Voices and sources</h2><p class="lede">Where the voices come from. Most of these were identified by listeners, not credited on the sleeve; each entry links to who says so.</p><div class="row" style="margin-top:16px" id="sf"></div><div class="smp" id="smp"></div></div></div>
+</section>
+
+<section id="v-history" data-v hidden>
+<style>
+.line{margin-top:24px}.line>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:4px 18px;padding:14px 0;border-top:1px solid var(--line)}
+.line time{color:var(--sun);font-weight:600;font-size:18px}.line p{max-width:64ch}
+.gig{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 40px}.gig li{padding:12px 0;border-top:1px solid #22190a55}.gig b{display:block;font-weight:600}
+.yrs{display:grid;gap:5px;margin-top:22px}.yrs a{display:grid;grid-template-columns:44px minmax(0,1fr) 58px;gap:10px;align-items:center;color:inherit;text-decoration:none;font-size:15px}.yrs i{display:flex;align-items:center;min-height:26px;background:var(--sun);color:#22190a;font-style:normal;padding:0 8px;white-space:nowrap;border-radius:0 13px 13px 0;overflow:visible}.yrs .private i{background:var(--hot)}
+</style>
+<div class="w sec"><h2>Forty years, slowly</h2><div class="line" id="line"></div></div>
+<div class="sunband"><div class="w sec"><h2>Twelve known concerts, then silence</h2><p class="lede">They have not played live since April 2001.</p><ul class="gig" id="gigs"></ul></div></div>
+<div class="w sec"><h2>How much music each release holds</h2><p class="lede">Minutes per record, from the track lengths in this archive.</p><div class="yrs" id="yrs"></div></div>
+<div style="background:var(--deep)"><div class="w sec"><h2>In their own words, and further digging</h2><div class="smp" id="read"></div></div></div>
+</section>
+
+<section id="v-tape-room" data-v hidden>
+<style>
+.room{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(20px,4vw,48px);align-items:center;margin-top:20px}@media(max-width:820px){.room{grid-template-columns:1fr}}
+#pads{width:100%;max-height:560px;touch-action:none;user-select:none;-webkit-user-select:none}#pads g{cursor:pointer}#pads polygon{stroke:var(--bg);stroke-width:3;transition:fill 1.4s}#pads .on polygon{fill:var(--ink);transition:none}#pads text{fill:#08262a;font-size:15px;font-weight:600;text-anchor:middle;pointer-events:none}
+.sl{display:grid;gap:12px;margin:16px 0}.sl label{display:grid;grid-template-columns:70px 1fr;align-items:center;gap:10px}input[type=range]{width:100%;height:44px;accent-color:var(--sun)}
+#wave{display:block;width:100%;height:130px;background:var(--bg);border-radius:6px;margin:16px 0}
+</style>
+<div class="w sec"><h2>Tape room</h2><p class="lede">A small synthesiser with a worn tape machine behind it. Any combination of hexagons will agree. Press Drift and it plays itself.</p>
+<div class="room"><svg id="pads" viewBox="-300 -272 600 544" role="group" aria-label="Playable hexagon pads"></svg>
+<div><div class="scroll" id="moods"></div><div class="sl" id="sl"></div><button class="go" id="drift" aria-pressed="false">Drift</button></div></div></div>
+<div style="background:var(--deep)"><div class="w sec"><h2>Backwards bench</h2><p class="lede">Hunting for reversed speech? Open an audio file you have and play it in either direction, at any speed. It never leaves your device.</p>
+<input type="file" id="af" accept="audio/*" style="margin-top:18px;max-width:100%;min-height:44px" aria-label="Choose an audio file"><canvas id="wave" hidden></canvas>
+<div class="row" id="benchc" hidden><button class="go" id="bb">Play backwards</button><button id="bf">Play forwards</button><button id="bs">Stop</button><label class="row" style="flex:1 1 240px"><span id="bsl" class="num">Speed 1.00×</span><input type="range" id="bsp" min=".25" max="2" step=".05" value="1" style="flex:1"></label></div><p id="bmsg" class="mute sm" style="margin-top:10px" aria-live="polite"></p></div></div>
+</section>
+
+<section id="v-shelf" data-v hidden><div class="w sec"><h2>Your shelf</h2><p class="lede" id="shs"></p>
+<style>.prog{height:28px;background:var(--deep);border-radius:14px;overflow:hidden;margin:18px 0 8px}.prog i{display:block;height:100%;background:var(--sun)}</style>
+<div class="prog"><i id="pbar" style="width:0"></i></div><p class="num" id="ptx"></p>
+<h3 style="margin-top:34px">Finds you kept</h3><div class="smp" id="fk"></div><h3 style="margin-top:34px">Starred records</h3><div class="recs" id="srec"></div>
+<h3 style="margin-top:34px">Starred tracks</h3><div class="row" style="margin-top:10px"><button id="spl">Save starred tracks to Spotify</button></div><ul class="tl" id="strk" style="margin-top:12px"></ul>
+<details style="margin-top:34px"><summary style="cursor:pointer;padding:10px 0">Bring over your old crate, or copy this one</summary><p class="mute">Use Copy JSON in your first version of the archive, paste it here and press Import.</p><textarea id="imp" rows="4" aria-label="Crate JSON" style="margin:10px 0"></textarea><div class="row"><button id="impb">Import</button><button id="expb">Copy my shelf</button><span id="impm" class="mute sm" aria-live="polite"></span></div></details></div></section>
+</main>
+
+<footer style="background:var(--deep)"><div class="w sec sm mute"><p style="max-width:75ch">An unofficial fan archive. It holds no audio. Official releases play through your own Spotify; tapes and rarities link to uploads that others host. Track lengths for official releases come from Spotify. Checked December 2026 against Wikipedia, bocpages.org, NTS and rareboc.org. Collectors disagree about the pre-1995 releases, and this archive says so where it matters.</p></div></footer>
+
+<style>
+#bar{position:fixed;inset:auto 0 0;z-index:9;background:#061d20;border-top:2px solid var(--sun);padding:8px 0 max(8px,env(safe-area-inset-bottom,0px))}#bar .w{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#btx{flex:1 1 160px;line-height:1.25;overflow-wrap:anywhere}#btx small{display:block;color:var(--mute);font-size:14px}
+</style>
+<dialog id="find" aria-labelledby="ft"></dialog><dialog id="run" class="sheet" aria-labelledby="rt"></dialog>
+<section id="pl" aria-label="Player" hidden><div class="w"><div class="ph"><button id="pt" title="About this one"></button><div class="row" style="flex-wrap:nowrap"><button class="ic" id="pb" aria-label="Previous"></button><button class="ic" id="pp" aria-label="Pause"></button><button class="ic" id="pn" aria-label="Next"></button><button class="ic" id="pq" aria-label="Queue" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button><button class="ic" id="pc" aria-label="Close player"></button></div></div><p id="pm" class="mute sm" aria-live="polite"></p><div class="pw"><div id="stage"><div id="ysl"></div><div id="ssl"></div></div><ol id="ql" hidden></ol></div></div></section>
+<div id="bar" hidden><div class="w"><div id="btx" aria-live="polite"></div><div class="row" id="bdev"></div><button class="ic" id="bpp" aria-label="Pause"></button><button class="ic" id="bnx" aria-label="Next track"></button><button class="ic" id="bx" aria-label="Hide player"></button></div></div>
+
+<script src="data.js"></script><script src="finds.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const REL=window.RELEASES,BY=Object.fromEntries(REL.map(r=>[r.id,r]));
+const secs=l=>{if(!l)return 0;const p=l.split(':');return p[0]*60+ +p[1]},mm=s=>Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0');
+const TR=[];for(const r of REL)for(const t of r.tracks){t.k=r.id+'::'+t.n;t.r=r;const u=window.TAPE[t.k];if(u&&!t.yt){t.yt=[u[0],0]}TR.push(t)}
+const TK=Object.fromEntries(TR.map(t=>[t.k,t]));
+const OWN=TR.filter(t=>t.r.id!=='societas-x-tape-2019');
+const CAT={album:'Albums',ep:'EPs and singles',mixtape:'Private tapes',remix:'Remixes',deepcut:'Strays',broadcast:'Radio and live',lost:'Lost'};
+const yturl=(id,s)=>'https://www.youtube.com/watch?v='+id+(s?'&t='+s+'s':'');
+const I={play:'<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>',yt:'<svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM10 9.500l5 2.500-5 2.500z"/></svg>',star:'<svg viewBox="0 0 24 24"><path d="M12 2.500l8.300 4.800v9.400L12 21.500l-8.300-4.800V7.300z"/></svg>',tick:'<svg viewBox="0 0 24 24"><path d="M5 12.500l5 5L19.500 7"/></svg>',pause:'<svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg>',next:'<svg viewBox="0 0 24 24"><path d="M5 5l10 7-10 7zM19 5v14"/></svg>',x:'<svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>'};
+
+/* ---------- drawing ---------- */
+const hex=(x,y,r,rot=0)=>Array.from({length:6},(_,i)=>{const a=(i*60+rot)*Math.PI/180;return (x+r*Math.cos(a)).toFixed(1)+','+(y+r*Math.sin(a)).toFixed(1)}).join(' ');
+const PAL=[['#1d6b6d','#f6bd4b','#8fc0ab','#0f3b40'],['#c9583a','#f6d08a','#7a2a24','#2b1518'],['#e0a245','#f8efd6','#5f8f6d','#23403a'],['#83916f','#f3dfa6','#4a5b50','#22302c'],['#5b88a0','#f5c46a','#2f5a74','#14303f'],['#8a5a78','#f3b36b','#53324f','#2a1a2e'],['#d9825a','#f9e3b0','#2f7774','#123b40']];
+const PF={'inferno-2026':1,'tomorrows-harvest-2013':3,'campfire-headphase-2005':2,'geogaddi-2002':6,'mhtrtc-1998':0};
+function art(r){let h=0;for(const c of r.id)h=(h*31+c.charCodeAt())>>>0;const rnd=()=>(h=(h*1664525+1013904223)>>>0)/4294967296;
+ const p=r.cat==='lost'?['#1a4148','#5f8a8b','#2a626a','#08262a']:PAL[PF[r.id]??h%7];let s=`<rect width="200" height="200" fill="${p[0]}"/>`;
+ if(r.cat==='album'){const y=70+rnd()*30,x=60+rnd()*80;for(let i=4;i>0;i--)s+=`<polygon points="${hex(x,y,18+i*13,30)}" fill="${p[1]}" opacity="${(.2+(4-i)*.2).toFixed(2)}"/>`;s+=`<polygon points="${hex(x,y,24,30)}" fill="${p[1]}"/>`;
+  for(let i=0;i<3;i++){const b=122+i*24,a=rnd()*22;s+=`<path d="M0 ${b}Q50 ${b-14-a} 100 ${b}T200 ${b-8+a/3}V200H0Z" fill="${i===2?p[3]:p[2]}" opacity="${i?1:.6}"/>`}}
+ else if(r.cat==='ep'){const n=5+Math.floor(rnd()*3),rot=rnd()*30;for(let i=n;i>0;i--)s+=`<polygon points="${hex(100,100,i*17,rot*i/2)}" fill="${p[1+(i%3)]}"/>`}
+ else if(r.cat==='mixtape'){s+=`<rect x="22" y="50" width="156" height="100" rx="8" fill="${p[3]}"/><rect x="32" y="60" width="136" height="56" rx="3" fill="${p[1]}"/><path d="M40 72h86M40 82h60" stroke="${p[3]}" stroke-width="2.500"/><rect x="62" y="90" width="76" height="24" rx="12" fill="${p[3]}"/><polygon points="${hex(76,102,8)}" fill="${p[2]}"/><polygon points="${hex(124,102,8)}" fill="${p[2]}"/><path d="M54 150l8-22h76l8 22z" fill="${p[2]}"/>`}
+ else if(r.cat==='broadcast'){for(let i=6;i>0;i--)s+=`<polygon points="${hex(100,150,i*26,0)}" fill="none" stroke="${p[1]}" stroke-width="3" opacity="${1-i*.13}"/>`;s+=`<path d="M100 60L82 200h36z" fill="${p[3]}"/><path d="M92 122h16M88 150h24" stroke="${p[0]}" stroke-width="3"/><polygon points="${hex(100,58,13,30)}" fill="${p[1]}"/>`}
+ else if(r.cat==='remix'){s+=`<polygon points="${hex(78,100,58,30)}" fill="${p[1]}"/><polygon points="${hex(122,100,58,30)}" fill="${p[2]}" opacity=".85"/><polygon points="${hex(100,100,32,30)}" fill="${p[3]}"/>`}
+ else if(r.cat==='deepcut'){for(let y=0;y<6;y++)for(let x=0;x<6;x++)if(rnd()>.35)s+=`<polygon points="${hex(x*39+(y%2)*19.5,y*34+12,20,30)}" fill="${p[1+Math.floor(rnd()*3)]}" opacity=".9"/>`}
+ else s+=`<polygon points="${hex(100,92,46,30)}" fill="none" stroke="${p[1]}" stroke-width="2" stroke-dasharray="6 6"/><text x="100" y="172" fill="${p[1]}" font-size="17" text-anchor="middle" font-family="Jost,sans-serif">${esc(r.no)}</text>`;
+ return `<svg viewBox="0 0 200 200" aria-hidden="true">${s}</svg>`}
+const card=r=>`<a href="#${r.id}">${art(r)}<b>${esc(r.title)}</b><span>${r.year} · ${r.tracks.length?r.tracks.length+' tracks':r.st==='lost'?'unheard':'no track list'}</span></a>`;
+{let s='';for(let y=0;y<8;y++)for(let x=0;x<16;x++)s+=`<polygon points="${hex(x*86+(y%2)*43,y*74.500,49.600,30)}"/>`;$('tess').innerHTML=s;
+ s='';for(let i=5;i>0;i--)s+=`<polygon points="${hex(720,215,86+i*26,30)}" fill="#f8d98a" opacity=".13"/>`;$('hsun').innerHTML=s+`<polygon points="${hex(720,215,92,30)}" fill="#fbe7b0"/><polygon points="${hex(720,215,70,30)}" fill="#fff4d2"/>`;
+ s='';for(let i=0;i<15;i++){const w=170-i*7+(i%3)*34;s+=`<rect x="${720-w/2+(i%2?14:-10)}" y="${408+i*11}" width="${w}" height="${3+i*.15}" rx="2" opacity="${(.8-i*.05).toFixed(2)}"/>`}$('glint').innerHTML=s}
+
+/* ---------- shelf: private per person, kept across devices when the page can save ---------- */
+const S={};let col=null;const dirty=new Set();const LS='hexagon-sun-shelf';
+const slot=id=>S[id]??={rid:id,star:false,s:[],h:[]};
+try{for(const d of JSON.parse(localStorage.getItem(LS)||'[]'))if(BY[d.rid])S[d.rid]=d}catch{}
+const busy=new Set();
+async function flush(){if(!col)return;for(const id of [...dirty]){if(busy.has(id))continue;dirty.delete(id);busy.add(id);try{await col.doc(id).set(JSON.parse(JSON.stringify(slot(id))))}catch(e){$('shs').dataset.err='1'}finally{busy.delete(id);if(dirty.has(id))setTimeout(flush,50)}}}
+function save(id){dirty.add(id);try{localStorage.setItem(LS,JSON.stringify(Object.values(S)))}catch{}clearTimeout(save.t);save.t=setTimeout(flush,400);marks();if(cur==='shelf')shelf()}
+const has=(k,w)=>{const [r,n]=k.split('::');return !!S[r]?.[w].includes(+n)};
+function tog(k,w){const [r,n]=k.split('::'),a=slot(r)[w],i=a.indexOf(+n);i<0?a.push(+n):a.splice(i,1);save(r)}
+const starred=()=>TR.filter(t=>has(t.k,'s'));
+function marks(){for(const b of document.querySelectorAll('[data-s]')){const o=has(b.dataset.s,'s');b.classList.toggle('on',o);b.setAttribute('aria-pressed',o)}for(const b of document.querySelectorAll('[data-h]')){const o=has(b.dataset.h,'h');b.classList.toggle('on',o);b.setAttribute('aria-pressed',o);b.closest('li').classList.toggle('h',o)}
+ for(const b of document.querySelectorAll('[data-rs]')){const o=!!S[b.dataset.rs]?.star;b.setAttribute('aria-pressed',o);b.textContent=o?'Starred':'Star this record'}
+ for(const b of document.querySelectorAll('[data-rh]')){const r=BY[b.dataset.rh],o=(S[r.id]?.h.length||0)>=r.tracks.length;b.setAttribute('aria-pressed',o);b.textContent=o?'Heard':'Mark all heard'}}
+
+/* ---------- track rows ---------- */
+const live={'Live, Truman Brewery, 1999':['Zoetrope','Happy Cycling','Over the Horizon Radar','Telephasic Workshop','The Smallest Weird Number','Aquarius','In a Beautiful Place Out in the Country'],'Live, Lighthouse Party, 2000':['Sixtyten','1969','Spiro','In a Beautiful Place Out in the Country','Amo Bishop Roden','Everything You Do Is a Balloon','Julie and Candy']};
+function li(t,rec){const sub=[rec?`<a href="#${t.r.id}">${esc(t.r.title)}</a>, ${t.r.year}`:'',t.side?'side '+t.side[0]+', no. '+t.side.slice(1):''].filter(Boolean).join(' · ');
+ const p=t.sp?`<a class="btn ic play" data-play="${t.k}" href="https://open.spotify.com/track/${t.sp}" target="_blank" rel="noopener" aria-label="Play ${esc(t.t)} on Spotify">${I.play}</a>`:t.yt?`<a class="btn ic yt" href="${yturl(...t.yt)}" target="_blank" rel="noopener" aria-label="${esc(t.t)} on YouTube">${I.yt}</a>`:`<span class="mute sm num" style="text-align:center">${t.n}</span>`;
+ return `<li style="grid-template-columns:44px minmax(0,1fr) auto auto">${p}<span class="t"><b>${esc(t.t)}</b>${sub?`<small>${sub}</small>`:''}</span><span class="num mute sm">${t.len||''}</span><span class="acts"><button class="ic" data-s="${t.k}" aria-label="Star ${esc(t.t)}">${I.star}</button><button class="ic tick" data-h="${t.k}" aria-label="Heard ${esc(t.t)}">${I.tick}</button></span></li>`}
+
+/* ---------- views ---------- */
+let cur='',cat='all',tf='all';
+const VIEWS=['home','records','tracks','versions','decoder','history','tape-room','shelf'];
+function route(){let h=location.hash.slice(1)||'home';const r=BY[h];if(!r&&!VIEWS.includes(h))h='home';cur=r?'record':h;
+ for(const s of document.querySelectorAll('[data-v]'))s.hidden=s.id!=='v-'+cur;
+ for(const a of $('nav').children){const on=a.hash==='#'+(r?'records':h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on)$('nav').scrollLeft=a.offsetLeft-60}
+ if(r)record(r);if(h==='tracks')tracks();if(h==='records')records();if(h==='shelf')shelf();marks();scrollTo(0,0)}
+addEventListener('hashchange',route);
+function records(){const s=$('rsort').value,l=REL.filter(r=>cat==='all'||r.cat===cat).sort((a,b)=>s==='new'?b.year-a.year:s==='old'?a.year-b.year:s==='long'?b.tracks.length-a.tracks.length:a.title.localeCompare(b.title));
+ $('rgrid').innerHTML=l.map(card).join('');$('rcount').textContent=l.length+' entries';
+ $('cats').innerHTML=[['all','Everything'],...Object.entries(CAT)].map(([k,n])=>`<button data-cat="${k}" aria-pressed="${k===cat}">${n}</button>`).join('')}
+$('cats').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.cat;const x=$('cats').scrollLeft;records();$('cats').scrollLeft=x}};$('rsort').onchange=records;
+function record(r){const ix=REL.slice().sort((a,b)=>a.year-b.year),i=ix.indexOf(r),pv=ix[i-1],nx=ix[i+1],tot=r.tracks.reduce((s,t)=>s+(/JP Bonus|flexi/.test(t.t)?0:secs(t.len)),0),all=r.tracks.length&&r.tracks.every(t=>t.len);
+ const st={official:'Official release',private:'Unofficial: private tape or recording',lost:'Lost or disputed'}[r.st];
+ $('rec').innerHTML=`<div class="rec"><div><div class="art">${art(r)}</div><dl><dt>Released</dt><dd>${esc(r.date)}</dd><dt>Label</dt><dd>${esc(r.label)}</dd>${r.no&&r.no!=='—'?`<dt>Catalogue</dt><dd>${esc(r.no)}</dd>`:''}<dt>Format</dt><dd>${esc(r.fmt)}</dd>${all?`<dt>Length</dt><dd class="num">${mm(tot)}</dd>`:''}<dt>Status</dt><dd>${st}</dd></dl></div>
+ <div><h2>${esc(r.title)}</h2><p style="margin-top:12px;max-width:62ch">${esc(r.sum)}</p><p class="mute" style="margin-top:10px;max-width:62ch">${esc(r.note)}</p>
+ <div class="row" style="margin:20px 0">${r.tracks.filter(t=>window.TAPE[t.k]).length>9?`<button class="go" data-tape="${r.id}">Play the tape</button>`:''}${r.sp?`<a class="btn go" data-album="${r.id}" href="https://open.spotify.com/album/${r.sp}" target="_blank" rel="noopener">Play on Spotify</a>`:''}${r.yt?`<a class="btn${r.sp?'':' go'}" href="${yturl(...r.yt)}" target="_blank" rel="noopener">${r.st==='lost'?'Hear the snippet':r.sp?'Official video':'Listen on YouTube'}</a>`:''}<button data-rs="${r.id}"></button>${r.tracks.length?`<button data-rh="${r.id}"></button>`:''}</div>
+ ${r.tracks.length?`<ul class="tl">${r.tracks.map(t=>li(t)).join('')}</ul>`:'<p class="mute">No track list is known or entered.</p>'}
+ ${r.links.length||r.vids.length?`<p style="margin-top:20px" class="row">${[...r.links,...r.vids].map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener" style="margin-right:12px;padding-block:8px">${esc(n)}</a>`).join('')}</p>`:''}
+ <div class="row" style="margin-top:28px;justify-content:space-between">${pv?`<a class="btn" href="#${pv.id}">Earlier: ${esc(pv.title.slice(0,26))}</a>`:''}${nx?`<a class="btn" href="#${nx.id}">Later: ${esc(nx.title.slice(0,26))}</a>`:''}</div></div></div>`}
+const TF={all:'All',sp:'On Spotify',rare:'Not on Spotify',s:'Starred',u:'Not yet heard'};
+function tracks(){const q=$('tq').value.trim().toLowerCase(),s=$('tsort').value;
+ let l=TR.filter(t=>(!q||(t.t+' '+t.r.title+' '+t.r.year+' '+t.r.no).toLowerCase().includes(q))&&(tf==='all'||tf==='sp'&&t.sp||tf==='rare'&&!t.sp||tf==='s'&&has(t.k,'s')||tf==='u'&&!has(t.k,'h')));
+ if(s==='rel')l=l.map((t,i)=>[t,i]).sort((a,b)=>b[0].r.year-a[0].r.year||a[1]-b[1]).map(x=>x[0]);if(s==='az')l.sort((a,b)=>a.t.localeCompare(b.t));if(s==='long')l.sort((a,b)=>secs(b.len)-secs(a.len));if(s==='short')l=l.filter(t=>t.len).sort((a,b)=>secs(a.len)-secs(b.len));
+ $('tlist').innerHTML=l.map(t=>li(t,1)).join('')||'<li style="display:block;padding:20px 0">Nothing matches. Try part of a title, or a year.</li>';$('tcount').textContent=l.length+' of '+TR.length;
+ $('tf').innerHTML=Object.entries(TF).map(([k,n])=>`<button data-tf="${k}" aria-pressed="${k===tf}">${n}</button>`).join('');marks()}
+$('tq').oninput=()=>{clearTimeout(tracks.t);tracks.t=setTimeout(tracks,120)};$('tsort').onchange=tracks;$('tf').onclick=e=>{const b=e.target.closest('button');if(b){tf=b.dataset.tf;tracks()}};
+$('hfind').onsubmit=e=>{e.preventDefault();$('tq').value=$('hq').value;tf='all';location.hash='tracks'};
+$('h-albums').innerHTML=REL.filter(r=>r.cat==='album').sort((a,b)=>b.year-a.year).map(card).join('');
+$('tot').textContent=`${REL.length} records and ${OWN.length} track entries, ${Math.round(OWN.reduce((s,t)=>s+secs(t.len),0)/3600)} hours`;
+
+/* ---------- versions ---------- */
+{const AL={'hiscores':'hi scores','i love u':'the color of the fire'},nk=s=>{s=s.toLowerCase().replace(/\s*\([^)]*\)/g,'').replace(/[’']/g,"'").trim();return AL[s]||s};
+ const m={};for(const t of TR){if(['societas-x-tape-2019','official-remixes-1997-2018','introit-single-2026','promo-1998','atp-2001'].includes(t.r.id)||t.t.startsWith('['))continue;(m[nk(t.t)]??=[]).push({n:t.t,rec:t.r.title,y:t.r.year,s:secs(t.len),id:t.r.id,c:t.r.st})}
+ for(const [g,l] of Object.entries({...live,'Live, Camber Sands, 2001':BY['atp-2001'].tracks.map(t=>t.t)}))for(const x of l)if(m[nk(x)])m[nk(x)].push({n:x,rec:g,y:+g.slice(-4),s:0,id:g.includes('2001')?'atp-2001':'history',c:'live'});
+ const L=Object.entries(m).filter(([,v])=>v.length>1).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0]));
+ $('vlist').innerHTML=L.map(([k,v])=>{const mx=Math.max(...v.map(x=>x.s),1),name=v.slice().sort((a,b)=>(a.c!=='official')-(b.c!=='official'))[0].n.replace(/\s*\([^)]*\)/g,'');return `<div class="ver"><h3>${esc(name)}</h3><div class="bars">${v.sort((a,b)=>a.y-b.y).map(x=>`<a class="${x.c}" href="#${x.id}"><span>${esc(x.rec)}${x.n.toLowerCase()!==name.toLowerCase()&&x.c!=='live'?` <span class="mute">as “${esc(x.n)}”</span>`:''}</span><i style="width:${x.s?x.s/mx*100:100}%"></i><span class="num mute">${x.s?mm(x.s):''}</span></a>`).join('')}</div>${(x=>x.length?`<p class="sm" style="margin-top:10px">Also: ${x.map(f=>`<a href="${yturl(f.yt)}" target="_blank" rel="noopener">${esc(f.t)}, by ${esc(f.by)}</a>`).join('; ')}</p>`:'')(window.FINDS.filter(f=>f.yt&&f.k===k))}</div>`}).join('')}
+
+/* ---------- decoder ---------- */
+const CODE=[['699742','Played on NPR, then confirmed as the first slot by a commercial on Adult Swim.'],['628315','Hidden in a banner image on the Twoism fan forum. Opened as text, it led to two SoundCloud files that gave the number when played together.'],['717228','In a YouTube video.'],['936557','Spoken on the unannounced 12-inch found on Record Store Day. The sleeve showed it belonged in the fourth slot.'],['813386','The last gap. The site cosecha-transmisiones.com opened with this slot marked; how fans reached it was unclear to the press at the time.'],['519225','Broadcast on Zane Lowe’s BBC Radio 1 show.']];
+$('code').innerHTML=CODE.map((c,i)=>`<button class="num" data-c="${i}" aria-pressed="false">${c[0]}</button>`).join('');$('codet').textContent='Cosecha is Spanish for harvest: the album title was sitting in the web address.';
+$('code').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('code').children)x.setAttribute('aria-pressed',x===b);const c=CODE[b.dataset.c];$('codet').textContent=c[1];const a=rig();[...c[0]].forEach((d,i)=>{const o=a.x.createOscillator(),g=a.x.createGain(),t=a.x.currentTime+.05+i*.34;o.frequency.value=330*2**(+d/12);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.22,t+.02);g.gain.setValueAtTime(.22,t+.2);g.gain.linearRampToValueAtTime(0,t+.27);o.connect(g).connect(a.inp);o.start(t);o.stop(t+.3)})};
+const W='https://en.wikipedia.org/wiki/',WI=['Wikipedia',W+'Inferno_(Boards_of_Canada_album)'],HC=['Human Concept','https://humanconcept.substack.com/p/boards-of-canada-inferno'],BP=['bocpages','https://bocpages.org/wiki/List_of_samples_used_by_Boards_of_Canada'],MW=['Wikipedia',W+'Music_Has_the_Right_to_Children'];
+const SM=[['Inferno','Prophecy at 1420 MHz','A lecture by the Islamic philosopher Seyyed Hossein Nasr. 1420 MHz is the radio frequency of hydrogen.',HC],['Inferno','Age of Capricorn','American television evangelist Jack Van Impe, from AD2000: The End.',HC],['Inferno','Father and Son','A real conversation from the 1971 documentary The Jesus Trip.',WI],['Inferno','Naraka','Hare Krishna chanting. The title is a Sanskrit word for hell.',WI],['Inferno','The Word Becomes Flesh','A 1983 educational film about the development of an embryo, under a title from the Gospel of John.',HC],['Inferno','Blood in the Labyrinth','A documentary about the drug PCP.',HC],['Inferno','All Reason Departs','Words by Aleister Crowley, as quoted in the documentary Megiddo II: The New Age.',HC],['Inferno','The Process','UVB-76, the Russian shortwave station known as the Buzzer, with a synthesised voice.',HC],['Inferno','I Saw Through Platonia','A human heartbeat. Platonia is physicist Julian Barbour’s name for a universe without time.',HC],['Inferno','Introit','The opening chant of a church service gives the title.',HC],
+['Geogaddi','Dandelion','Leslie Nielsen, narrating a deep-sea documentary.',['NNDB','https://www.nndb.com/music/980/000042854/']],['Geogaddi','Magic Window','Silence. It brings the running time to 66:06.',['Wikipedia',W+'Geogaddi']],
+['In a Beautiful Place','In a Beautiful Place Out in the Country','A processed voice repeats words about joining a religious community; listeners tie them to an interview with Branch Davidian Amo Bishop Roden.',BP],
+['Music Has the Right to Children','Aquarius','Drums and bass from “Aquarius” in the 1979 film of Hair, plus children laughing and the word “orange” from Sesame Street.',BP],['Music Has the Right to Children','The Color of the Fire','A Sesame Street cartoon in which a child sounds out a phrase, slowed right down.',MW],['Music Has the Right to Children','Happy Cycling','The bird is a red-legged seriema, taken from Vangelis’s score for the 1976 film La Fête sauvage.',MW],['Music Has the Right to Children','One Very Important Thought','A rewritten disclaimer from a 1982 adult film, re-recorded to be about listening to Boards of Canada.',BP],
+['Remixes','Poppy Seed','Reuses words from the same Amo Bishop Roden interview.',BP]];
+let sf='All';function smp(){const g=['All',...new Set(SM.map(s=>s[0]))];$('sf').innerHTML=g.map(x=>`<button aria-pressed="${x===sf}">${esc(x)}</button>`).join('');$('smp').innerHTML=SM.filter(s=>sf==='All'||s[0]===sf).map(s=>`<div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><p class="sm mute">${esc(s[0])}. Source: <a href="${s[3][1]}" target="_blank" rel="noopener">${s[3][0]}</a></p></div>`).join('')}smp();$('sf').onclick=e=>{const b=e.target.closest('button');if(b){sf=b.textContent;smp()}};
+
+/* ---------- history ---------- */
+$('line').innerHTML=[['1971, 1973','Mike Sandison and Marcus Eoin Sandison are born, and grow up in Cullen on the Moray coast.'],['1979','The family moves to Calgary for a year while their father works on the Saddledome. The documentaries of the National Film Board of Canada give the band its name.'],['1986','Marcus joins his brother’s band on bass. Boards of Canada begins.'],['1987–94','Cassettes for friends and family on their own Music70 label. Almost nothing from this period has been heard.'],['1995','Twoism, self-financed, is the first public release.'],['1996','Chris Horne leaves and the brothers continue as a duo. Hi Scores comes out on Skam. They play London with Autechre.'],['1998','Music Has the Right to Children. A session for John Peel follows in July.'],['2001','Their last concert, at All Tomorrow’s Parties.'],['2002','Geogaddi.'],['2005','The Campfire Headphase. In an interview with Pitchfork they reveal, after years of being asked, that they are brothers.'],['2006','Melissa Olson’s film for “Dayvan Cowboy” cuts from Joseph Kittinger’s leap from the edge of space to a surfer.'],['2013','Six numbers, one password: Tomorrow’s Harvest. A listening party is held at an abandoned water park in the Mojave.'],['2019','“XYZ” joins the Peel Session. Societas x Tape airs on NTS for Warp’s thirtieth birthday.'],['2026','Unlabelled VHS tapes arrive in the post in April. “Tape 05” appears on the 16th; Inferno is announced on the 22nd and released on 29 May. A day earlier the White House uses “Deep Time” in a video, and the band and Warp publicly disown it.']].map(x=>`<div><time>${x[0]}</time><p>${esc(x[1])}</p></div>`).join('');
+$('gigs').innerHTML=[['19 July 1996','With Autechre, King’s College, London'],['15 February 1997','Versivo, The Phoenix, Manchester'],['20 February 1997','With Autechre, The Venue, Edinburgh'],['20 July 1997','Phoenix Festival, Stratford-upon-Avon'],['26 July 1997','Sun Flower Festival, near Regensburg'],['31 October 1997','Blech, The Powerhaus, London'],['25 April 1998','Test One, Kelham Island Museum, Sheffield'],['25 September 1998','Music Box, Manchester'],['5 November 1999','Warp’s tenth birthday, Truman Brewery, London','https://archive.org/details/BOC_1999-11-05'],['4 December 1999','Global Tendencies, Oiartzun, Basque Country'],['14 October 2000','Warp Lighthouse Party, Trinity Buoy Wharf, London','https://bocpages.org/wiki/The_Incredible_Warp_Lighthouse_Party'],['7 April 2001','All Tomorrow’s Parties, Camber Sands','#atp-2001']].map(g=>`<li><b>${g[0]}</b>${esc(g[1])}${g[2]?` <a style="color:#7a2a12" href="${g[2]}"${g[2][0]==='#'?'':' target="_blank" rel="noopener"'}>recording</a>`:''}</li>`).join('');
+{const l=REL.map(r=>[r,r.tracks.reduce((s,t)=>s+secs(t.len),0)]).filter(x=>x[1]&&!['introit-single-2026','promo-1998'].includes(x[0].id)).sort((a,b)=>a[0].year-b[0].year),mx=Math.max(...l.map(x=>x[1]));$('yrs').innerHTML=l.map(([r,s])=>`<a class="${r.st}" href="#${r.id}"><span class="mute num">${r.year}</span><i style="width:${s/mx*100}%">${esc(r.title)}</i><span class="num mute">${Math.round(s/60)} min</span></a>`).join('')}
+$('read').innerHTML=[['The Secret Life of Boards of Canada','John Mulvey for NME, February 2002, republished by Uncut.','https://www.uncut.co.uk/features/boards-of-canada-interviewed-we-re-too-busy-to-give-a-shit-23150/'],['Every interview, collected','About a hundred, from fanzines to The New York Times.','https://bocpages.org/wiki/Interviews'],['The strangest rabbit hole','Vice on the 2013 number hunt.','https://www.vice.com/en/article/did-boards-of-canada-create-the-weirdest-musical-rabbit-hole-ever-5886b6e3aa0e2845abcf6e84'],['Inferno, track by track','Human Concept’s reading of the samples.','https://humanconcept.substack.com/p/boards-of-canada-inferno'],['bocpages','The fan encyclopaedia.','https://bocpages.org/wiki/Main_Page'],['rareboc.org','Tape transfers, with notes on where each came from.','https://www.rareboc.org/'],['Twoism','The fan forum where the second number was found.','https://www.twoism.org/forum/'],...window.COMPS.map(c=>[c.t,`${c.len} on YouTube, by ${c.by}. ${c.note}`,yturl(c.yt),c.ch,c.yt])].map(x=>`<div><h3><a href="${esc(x[2])}" target="_blank" rel="noopener">${esc(x[0])}</a></h3><p class="mute">${esc(x[1])}</p>${x[3]?.length?`<p class="sm">${x[3].map(c=>`<a href="${yturl(x[4],c[0])}" target="_blank" rel="noopener" style="display:inline-block;padding:5px 12px 5px 0">${esc(c[1])}</a>`).join('')}</p>`:''}</div>`).join('');
+
+/* ---------- sequences ---------- */
+const F=(...a)=>a.map(s=>{const [r,ns]=s.split(':');const id={i:'inferno-2026',t:'tomorrows-harvest-2013',c:'campfire-headphase-2005',g:'geogaddi-2002',m:'mhtrtc-1998',h:'tch-2006',b:'iabpoitc-2000',p:'peel-session-1999',s:'hi-scores-1996',w:'twoism-1995',x:'compilation-exclusives-rarities',r:'official-remixes-1997-2018'}[r];return TK[id+'::'+ns]});
+const PATHS=[['First contact','Twelve tracks if you know nothing yet.',F('m:10','c:5','m:7','b:1','g:10','s:6','t:2','m:12','c:4','b:3','i:2','m:13')],['After dark','The half of the catalogue people warn you about.',F('g:3','g:4','g:16','t:6','i:7','g:14','t:9','i:14','t:16','g:21','i:16','t:17')],['Open road','Windows down, somewhere with weather.',F('c:5','h:2','c:3','c:7','h:4','c:11','t:15','c:2','i:11','c:9','c:13','c:15')],['Heavy drums','Proof of the hip-hop underneath.',F('m:4','w:4','m:6','s:3','g:2','m:2','g:8','g:6','t:4','m:11','i:3','i:12','t:11')],['Under two minutes','Every official miniature, in order. Often the best thing on the record.',REL.filter(r=>r.sp).sort((a,b)=>a.year-b.year).flatMap(r=>r.tracks.filter(t=>t.sp&&secs(t.len)<120&&secs(t.len)>20&&t.t!=='Magic Window'))],['Elsewhere','Remixes and strays most people miss.',F('x:1','r:8','r:5','r:2','r:7','r:10','r:4','r:12','r:14','x:4','p:4')]];
+$('paths').innerHTML=PATHS.map((p,i)=>`<div><h3>${p[0]}</h3><p>${p[1]} ${mm(p[2].reduce((s,t)=>s+secs(t.len),0)).split(':')[0]} minutes.</p><div class="row"><button class="go" data-pl="${i}">Save to Spotify</button><button data-show="${i}" aria-expanded="false">Tracks</button></div><ol id="pl${i}" hidden>${p[2].map(t=>`<li>${esc(t.t)}</li>`).join('')}</ol></div>`).join('');
+
+/* ---------- Spotify, through the viewer's own connector ---------- */
+let mcp=null;const C=window.claude;let playing=false;
+C?.use?.('mcp').then(m=>mcp=m).catch(()=>{});
+function say(t,sub='',o={}){$('bar').hidden=false;$('btx').innerHTML=esc(t)+(sub?`<small>${sub}</small>`:'');$('bpp').hidden=$('bnx').hidden=!o.ctl;$('bpp').innerHTML=playing?I.pause:I.play;$('bpp').setAttribute('aria-label',playing?'Pause':'Resume');if(!o.dev)$('bdev').innerHTML=''}
+$('bnx').innerHTML=I.next;$('bx').innerHTML=I.x;$('bx').onclick=()=>$('bar').hidden=true;
+async function sp(tool,args={}){const r=await mcp.callTool('Spotify',tool,args);let p=r.payload??r.result?.content?.find(c=>c.text)?.text;if(typeof p==='string'){try{p=JSON.parse(p)}catch{}}if(p?.error)throw Object.assign(Error(p.error.code||p.error.message||'error'),{raw:JSON.stringify(p)});return p}
+const link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+async function start(uri,name,url){try{await sp('start_playback',{play_uri:uri});playing=true;say(name,'Sent to Spotify',{ctl:1});setTimeout(now,1800)}
+ catch(e){const m=(e.raw||'')+(e.message||'')+(e.code||'');if(/NO_ACTIVE_DEVICE|device/i.test(m)){let d=[];try{d=(await sp('get_devices')).devices||[]}catch{}
+   if(d.length){say(name,'Where should it play?',{dev:1});$('bdev').innerHTML='';for(const x of d){const b=document.createElement('button');b.textContent=x.name;b.onclick=async()=>{try{await sp('start_playback',{play_uri:uri,target_device_id:x.id});playing=true;say(name,'Sent to '+esc(x.name),{ctl:1});setTimeout(now,1800)}catch{say('Spotify did not accept that device',link(url,'Open in Spotify instead'))}};$('bdev').append(b)}}
+   else say('Spotify is not open anywhere','Open the app, then press play here again. Or '+link(url,'open this in Spotify'))}
+  else say('Could not start playback',link(url,'Open it in Spotify'))}}
+async function now(){try{const s=await sp('get_playback_state');playing=s.playback_status==='PLAYING';const it=s.item||s.current_item;if(it?.name)say(it.name,esc((it.creators||[]).map(c=>c.name).join(', '))+' · on Spotify',{ctl:1})}catch{}}
+async function playT(t){const url='https://open.spotify.com/track/'+t.sp;say(t.t,'Finding it on Spotify');try{let e;const al=t.r.sp;if(al){const l=await sp('get_collection_items',{uri:'spotify:album:'+al,page_size:60});e=l.entities?.find(x=>x.uri.endsWith(t.sp))}if(!e){const l=await sp('get_entity',{uris:['spotify:track:'+t.sp],language:'en-IE'});e=l.entities?.[0]}
+  if(!e?.playback?.play_uri)throw 0;await start(e.playback.play_uri,t.t,url)}catch{say('Could not reach Spotify from here',link(url,'Open '+esc(t.t)+' in Spotify'))}}
+async function playA(uri,name,url){say(name,'Finding it on Spotify');try{const l=await sp('get_entity',{uris:[uri],language:'en-IE'});const u=l.entities?.[0]?.playback?.play_uri;if(!u)throw 0;await start(u,name,url)}catch{say('Could not reach Spotify from here',link(url,'Open in Spotify'))}}
+async function mkpl(name,ts){ts=ts.filter(t=>t.sp);if(!ts.length)return say('Nothing to save yet','Star some tracks that are on Spotify first.');if(!mcp)return say('Spotify is not connected in this view','Open the archive in Claude with your Spotify connector on.');
+ say('Making “'+name+'”','Adding '+ts.length+' tracks');try{const p=await sp('create_playlist',{name:'BoC: '+name,description:'From the Hexagon Sun Archive.'});const e=p.entity||p.playlist||p.entities?.[0]||p,uri=e.uri;if(!uri)throw 0;
+  for(let i=0;i<ts.length;i+=100)await sp('add_playlist_items',{playlist_uri:uri,uris:ts.slice(i,i+100).map(t=>'spotify:track:'+t.sp)});
+  const url='https://open.spotify.com/playlist/'+uri.split(':')[2];say('“BoC: '+name+'” is in your Spotify',link(url,'Open the playlist'))}catch{say('The playlist could not be finished','Check Spotify before trying again: an empty one may have been made.')}}
+$('bpp').onclick=async()=>{try{await sp(playing?'pause_playback':'resume_playback');playing=!playing;$('bpp').innerHTML=playing?I.pause:I.play;$('bpp').setAttribute('aria-label',playing?'Pause':'Resume')}catch{now()}};
+$('bnx').onclick=async()=>{try{await sp('skip_to_next');setTimeout(now,1200)}catch{}};
+$('rnd').onclick=()=>{const l=OWN.filter(t=>t.sp),un=l.filter(t=>!has(t.k,'h')),p=un.length?un:l,t=p[Math.floor(Math.random()*p.length)];if(mcp)playT(t);else say(t.t,esc(t.r.title)+', '+t.r.year+'. '+link('https://open.spotify.com/track/'+t.sp,'Open in Spotify'))};
+$('spl').onclick=()=>mkpl('Starred',starred());
+document.addEventListener('click',e=>{const q=s=>e.target.closest(s);let b;
+ if(b=q('[data-play]')){if(mcp){e.preventDefault();playT(TK[b.dataset.play])}}
+ else if(b=q('[data-album]')){if(mcp){e.preventDefault();const r=BY[b.dataset.album];playA('spotify:album:'+r.sp,r.title,b.href)}}
+ else if(b=q('[data-s]'))tog(b.dataset.s,'s');else if(b=q('[data-h]'))tog(b.dataset.h,'h');
+ else if(b=q('[data-rs]')){const s=slot(b.dataset.rs);s.star=!s.star;save(s.rid)}
+ else if(b=q('[data-rh]')){const r=BY[b.dataset.rh],s=slot(r.id);s.h=s.h.length>=r.tracks.length?[]:r.tracks.map(t=>t.n);save(r.id)}
+ else if(b=q('[data-pl]')){const p=PATHS[b.dataset.pl];mkpl(p[0],p[2])}
+ else if(b=q('[data-show]')){const o=$('pl'+b.dataset.show);o.hidden=!o.hidden;b.setAttribute('aria-expanded',!o.hidden)}});
+
+/* ---------- the ground: discovery engine ---------- */
+const LAY=[['canopy','Canopy','Who shares the air: neighbours, collaborators and descendants. My picks where the note does not say otherwise.','#1d6b6d','#f8efd6'],['surface','Surface','The official records. Start here if you must.','#f6bd4b','#22190a'],['strays','Topsoil','Compilation tracks, remixes, radio takes and website loops. Released, then scattered.','#e08a3e','#22190a'],['tape','Tape bed','Private cassettes of the 1990s, one sketch at a time. Brighter hexagons have fewer plays.','#b5512f','#fbe3b4'],['live','Live seam','Twelve concerts, three recorded. Several of these pieces exist nowhere else.','#7c2f2b','#f9c98a'],['shop','Workshop','Listeners at work: restorations, extensions, recreations, reversals.','#4a2536','#f0a9a0'],['fault','Fault line','Leaks nobody can prove. Some are fakes. That is the fun of it.','#2a1c33','#f0764d'],['rock','Bedrock','What the music is made from: samples at source, named influences, and records from their own radio mix.','#10242f','#8fc0ab'],['notes','Survey notes','Documentaries, analyses and one very quiet podcast.','#08262a','#afcdc6']];
+const LN=Object.fromEntries(LAY.map((l,i)=>[l[0],i]));
+const VER={real:'Genuine',likely:'Probably genuine',unproven:'Unproven',fan:'Made by a fan',pick:'A suggestion',mine:'Your find',official:'Official'};
+const ky=s=>s.toLowerCase().replace(/\s*\([^)]*\)/g,'').replace(/’/g,"'").trim();
+const A=window.FINDS.slice();
+for(const t of TR){const u=window.TAPE[t.k];if(u)A.push({id:u[0],yt:u[0],t:t.t.startsWith('[')?'Untitled, '+t.side:t.t,by:u[2],len:t.len,v:u[1],L:'tape',c:'real',k:t.t.startsWith('[')?'r35tt '+t.n:ky(t.t),rec:t.r.id,n:(t.side?`Side ${t.side[0]}, number ${t.side.slice(1)}`:`Track ${t.n}`)+` on ${t.r.title}.`})}
+for(const r of REL)if(r.sp)A.push({id:r.id,sp:'spotify:album:'+r.sp,t:r.title,by:'Boards of Canada, '+r.year,len:'',v:0,L:'surface',c:'official',k:ky(r.title),rec:r.id,n:r.sum});
+const FB={};for(const f of A)FB[f.id]=f;
+const G={rid:'finds',k:[],h:[],no:[],add:[]};
+try{Object.assign(G,JSON.parse(localStorage.getItem('hexagon-sun-finds')||'{}'))}catch{}
+const mine=()=>{for(const f of G.add)if(!FB[f.id]){const x={...f,by:'added by you',v:0,c:'mine',k:ky(f.t),len:'',n:'Buried by you.'};FB[f.id]=x;A.push(x)}};mine();
+let gd=0;function gsave(){gd=1;try{localStorage.setItem('hexagon-sun-finds',JSON.stringify(G))}catch{}clearTimeout(gsave.t);gsave.t=setTimeout(gflush,400);ground()}
+async function gflush(){if(!col||!gd||gflush.b)return;gd=0;gflush.b=1;try{await col.doc('finds').set(JSON.parse(JSON.stringify(G)))}catch{$('shs').dataset.err='1'}gflush.b=0;if(gd)gflush()}
+const views=v=>v>=1e6?(v/1e6).toFixed(1)+' million':v>=1e4?Math.round(v/1000)+',000':v.toLocaleString('en');
+function ground(){$('ground').innerHTML=LAY.map(([id,n,d,bg,dc])=>{const l=A.filter(f=>f.L===id).sort((a,b)=>(b.v||0)-(a.v||0)),ink=id==='surface'||id==='strays'?'#22190a':'#f8efd6',hd=l.filter(f=>G.h.includes(f.id)).length;return `<section style="background:${bg};color:${ink};--d:${dc}"><div class="w st"><h2>${n}</h2><p>${d} <b class="num" style="font-weight:600">${hd?hd+' of '+l.length+' heard.':l.length+' here.'}</b></p><div class="dots">${l.map(f=>`<button data-f="${esc(f.id)}" class="${G.h.includes(f.id)?'h ':''}${G.k.includes(f.id)?'k ':''}${f.v>50000?'r1':f.v>3000?'r2':''}" aria-label="${esc(f.t)}" title="${esc(f.t)}"><svg viewBox="0 0 30 34"><polygon points="15,2 28,9.500 28,24.500 15,32 2,24.500 2,9.500"/></svg></button>`).join('')}</div></div></section>`}).join('');
+ $('dstat').textContent=G.h.length?`${G.h.length} of ${A.length} finds heard`:`${A.length} finds in the ground`}
+const DEP={any:['Any depth',()=>1],shallow:['Shallow',f=>f.L==='strays'||f.L==='surface'],tape:['Tapes',f=>f.L==='tape'],deep:['Deep',f=>['live','shop','fault'].includes(f.L)],rare:['Under 1,000 plays',f=>f.v&&f.v<1000],side:['Sideways',f=>f.L==='rock'||f.L==='canopy'],watch:['Something to watch',f=>f.L==='notes']};
+const TIM={any:['Any length',()=>1],s:['Under 2 minutes',f=>f.len&&secs2(f.len)<120],m:['A song',f=>f.len&&secs2(f.len)>=120&&secs2(f.len)<720],l:['Long sitting',f=>secs2(f.len)>=720||/album/.test(f.sp||'')]};
+const secs2=l=>(l||'0').split(':').reduce((a,x)=>a*60+ +x,0);
+let dep='any',tim='any';const chips=()=>{$('dd').innerHTML=Object.entries(DEP).map(([k,v])=>`<button data-d="${k}" aria-pressed="${k===dep}">${v[0]}</button>`).join('');$('dt').innerHTML=Object.entries(TIM).map(([k,v])=>`<button data-d="${k}" aria-pressed="${k===tim}">${v[0]}</button>`).join('')};
+$('dd').onclick=e=>{const b=e.target.closest('button');if(b){dep=b.dataset.d;const x=$('dd').scrollLeft;chips();$('dd').scrollLeft=x}};$('dt').onclick=e=>{const b=e.target.closest('button');if(b){tim=b.dataset.d;const x=$('dt').scrollLeft;chips();$('dt').scrollLeft=x}};
+let trail=[];
+function dig(){let l=A.filter(f=>DEP[dep][1](f)&&TIM[tim][1](f)&&!G.no.includes(f.id)&&!trail.includes(f.id));if(!l.length&&trail.length){trail=[];return dig()}if(!l.length){$('dstat').textContent='Nothing at that depth and length. Loosen one.';if($('find').open)$('find').close();return}
+ const fr=l.filter(f=>!G.h.includes(f.id));if(fr.length)l=fr;const by={};for(const f of l)(by[f.L]??=[]).push(f);const ks=Object.keys(by).filter(k=>dep!=='any'||k!=='surface'||Object.keys(by).length===1),p=by[ks[Math.floor(Math.random()*ks.length)]];show(p[Math.floor(Math.random()*p.length)].id)}
+/* where next: each link has a reason */
+function next(f){const o=[],used=new Set([f.id]),put=(why,l)=>{l=l.filter(x=>!used.has(x.id)&&!G.no.includes(x.id));if(!l.length)return;const u=l.filter(x=>!G.h.includes(x.id)),q=u.length?u:l,x=q[Math.floor(Math.random()*q.length)];used.add(x.id);o.push([why,x])};
+ const same=A.filter(x=>x.k===f.k&&!['unknown','kin','sound'].includes(f.k));put(/^(live|societas|r35tt$|web loops|documentary|samples|geogaddi|inferno)/.test(f.k)?'From the same place':'Another life of the same piece',same);
+ const src=SMP[f.k];if(f.L!=='surface'){const t=OWN.find(t=>t.sp&&ky(t.t)===f.k);if(t)o.push(['The official version',{tr:t,t:t.t,by:t.r.title}])}
+ if(f.rec&&f.L==='tape'){const l=A.filter(x=>x.rec===f.rec);put('Elsewhere on this tape',l)}
+ if(f.by)put('Same hands: '+f.by,A.filter(x=>x.by===f.by&&f.L!=='surface'));
+ if(f.v)put('Heard by fewer people',A.filter(x=>x.v&&x.v<f.v*.6&&x.L!==f.L));
+ const dn=LAY[Math.min(LN[f.L]+1,7)][0];if(dn!==f.L)put('One layer down',A.filter(x=>x.L===dn));
+ if(f.L==='fault')put('Back to solid ground',A.filter(x=>x.c==='real'&&x.L==='live'));if(f.L==='rock'||f.L==='notes')put('Back up to a tape',A.filter(x=>x.L==='tape'));
+ return o.slice(0,5)}
+const SMP={};
+function show(id){const f=FB[id];if(!f)return;if(trail[trail.length-1]!==id)trail.push(id);const d=$('find'),L=LAY[LN[f.L]];const n=next(f);show.n=n;
+ const href=f.yt?yturl(f.yt):f.url||'https://open.spotify.com/'+f.sp.split(':').slice(1).join('/');
+ d.innerHTML=`<div class="row" style="justify-content:space-between"><span class="mute">${L[1]}</span><button class="ic" data-x aria-label="Close" style="border:0">${I.x}</button></div><h2 id="ft">${esc(f.t)}</h2><p class="mute" style="margin:0">${esc([f.by,f.len].filter(Boolean).join(', '))}</p>
+ <p><span class="tag ${f.c}">${VER[f.c]}</span>${f.v?` <span class="num" style="margin-left:6px">${f.v<1000?'Only '+views(f.v):'About '+views(f.v)} plays</span>`:''}</p><p>${esc(f.n)}</p>
+ <div class="row" style="margin-top:16px"><a class="btn go" ${f.sp?`data-fs="${f.id}"`:''} data-go="${esc(f.id)}" href="${esc(href)}" target="_blank" rel="noopener">${f.sp?'Play on Spotify':f.url?'Search for it':f.L==='notes'?'Watch':'Listen on YouTube'}</a><button data-gk aria-pressed="${G.k.includes(id)}">${G.k.includes(id)?'Kept':'Keep'}</button><button data-gh aria-pressed="${G.h.includes(id)}">${G.h.includes(id)?'Heard':'Mark heard'}</button><button data-gr>Play on from here</button>${f.yt&&!SOLO?'<button data-gc>Copy link</button>':''}<button data-gn>${f.c==='mine'?'Remove':'Not for me'}</button></div>
+ <p class="mute sm" id="gc" aria-live="polite"></p><div class="nx"><h3 style="margin-bottom:8px">Where it leads</h3>${n.map(([w,x],i)=>`<button data-n="${i}"><span>${esc(x.t)}<small>${esc(w)}</small></span><span aria-hidden="true">→</span></button>`).join('')}</div>
+ <div class="row" style="margin-top:14px;justify-content:space-between"><button class="go" data-dg>Dig again</button>${trail.length>1?'<button data-bk>Back the way I came</button>':''}${f.rec?`<a class="btn" href="#${f.rec}" data-x>See the record</a>`:''}</div>`;
+ d.dataset.id=id;if(!d.open)d.showModal();d.scrollTop=0}
+$('find').onclick=e=>{const d=$('find'),id=d.dataset.id,q=s=>e.target.closest(s);let b;if(e.target===d||q('[data-x]'))return d.close();const fl=(a)=>{const i=a.indexOf(id);i<0?a.push(id):a.splice(i,1);gsave()};
+ if(q('[data-gc]'))copy('https://youtu.be/'+FB[id].yt,$('gc'));else if(q('[data-gr]')){d.close();openRun(FB[id])}else if(q('[data-gk]')){fl(G.k);show2()}else if(q('[data-gh]')){fl(G.h);show2()}else if(q('[data-gn]')){if(FB[id].c==='mine'){G.add=G.add.filter(x=>x.id!==id);G.k=G.k.filter(x=>x!==id);G.h=G.h.filter(x=>x!==id);A.splice(A.indexOf(FB[id]),1);delete FB[id];trail=trail.filter(x=>x!==id)}else if(!G.no.includes(id))G.no.push(id);gsave();dig()}
+ else if(q('[data-dg]'))dig();else if(q('[data-bk]')){trail.pop();const p=trail.pop();p?show(p):d.close()}
+ else if(b=q('[data-n]')){const x=show.n[b.dataset.n][1];if(x.tr){if(mcp){d.close();playT(x.tr)}else{d.close();location.hash=x.tr.r.id}}else show(x.id)}
+ else if(b=q('[data-go]')){if(!G.h.includes(id)){G.h.push(id);gsave();show2()}const f=FB[id];if(f.sp&&mcp){e.preventDefault();d.close();playA(f.sp,f.t,b.href)}}};
+function show2(){const id=$('find').dataset.id;for(const [s,a,x,y] of [['[data-gk]',G.k,'Kept','Keep'],['[data-gh]',G.h,'Heard','Mark heard']]){const b=$('find').querySelector(s),o=a.includes(id);b.setAttribute('aria-pressed',o);b.textContent=o?x:y}}
+$('dig').onclick=dig;$('ground').onclick=e=>{const b=e.target.closest('[data-f]');if(b)show(b.dataset.f)};
+$('ad-l').innerHTML=LAY.filter(l=>l[0]!=='surface').map(l=>`<option value="${l[0]}">${l[1]}</option>`).join('');$('ad-l').value='fault';
+$('addf').onsubmit=e=>{e.preventDefault();const m=$('ad-url').value.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/),t=$('ad-t').value.trim();if(!m)return $('ad-m').textContent='That is not a YouTube link.';if(FB[m[1]]){$('ad-m').textContent='Already in the ground.';return show(m[1])}if(!t)return $('ad-m').textContent='Give it a name.';G.add.push({id:m[1],yt:m[1],t:t.slice(0,120),L:$('ad-l').value});mine();gsave();$('ad-url').value=$('ad-t').value='';$('ad-m').textContent='Buried.'};
+const FILM=[['This Is Hexagon Sun','PI3b6EEltD4','unamusedpirate, 2020, 1:21:43. YouTube counts nine songs and shows these eight.',['mhtrtc-1998::13','official-remixes-1997-2018::7','campfire-headphase-2005::2','twoism-1995::1','hi-scores-1996::4','mhtrtc-1998::10','mhtrtc-1998::8','geogaddi-2002::21']],['Hexagon Sun: A Boards of Canada Story','HeLb1I9Xf2Q','digitalmk06, 2026, 1:44:26. YouTube identifies five.',['mhtrtc-1998::13','official-remixes-1997-2018::7','campfire-headphase-2005::2','twoism-1995::5','hi-scores-1996::4']]];
+$('films').innerHTML=FILM.map((f,i)=>`<div><h3>${f[0]}</h3><p class="mute">${f[2]}</p><p>${f[3].map(k=>esc(TK[k].t.replace(/^.* – /,''))).join(', ')}.</p><div class="row" style="margin-top:12px"><button class="go" data-fm="${i}">Save to Spotify</button><a class="btn" href="${yturl(f[1])}" target="_blank" rel="noopener">Watch</a></div></div>`).join('');
+$('films').onclick=e=>{const b=e.target.closest('[data-fm]');if(b){const f=FILM[b.dataset.fm];mkpl('Music from '+f[0],f[3].map(k=>TK[k]))}};
+chips();ground();
+
+/* ---------- runs: a chain of finds that plays straight through ---------- */
+const SOLO=!!window.STANDALONE;
+const okRun=f=>(f.yt||(SOLO&&f.sp))&&f.L!=='surface'&&!G.no.includes(f.id);
+function chain(from,n=12,skip=[]){const used=new Set(skip),out=[],fit=f=>okRun(f)&&!used.has(f.id)&&(dep==='watch'?f.L==='notes':f.L!=='notes')&&(tim==='l'||secs2(f.len)<720);
+ const add=(f,w)=>{out.push([f,w]);used.add(f.id)};if(from&&okRun(from))add(from,'You start here');
+ while(out.length<n){const c=out.length?out[out.length-1][0]:from;let o=c?next(c).filter(([,x])=>!x.tr&&fit(x)&&DEP[dep][1](x)&&TIM[tim][1](x)):[];if(o.length){const [w,x]=o[Math.floor(Math.random()*Math.min(o.length,3))];add(x,w);continue}
+  let l=A.filter(x=>fit(x)&&DEP[dep][1](x)&&TIM[tim][1](x));if(!l.length)break;const u=l.filter(x=>!G.h.includes(x.id));if(u.length)l=u;const by={};for(const f of l)(by[f.L]??=[]).push(f);const ks=Object.keys(by),p=by[ks[Math.floor(Math.random()*ks.length)]];add(p[Math.floor(Math.random()*p.length)],out.length?'A jump':'Picked for you')}
+ return out}
+const ytq=ids=>'https://www.youtube.com/watch_videos?video_ids='+ids.slice(0,50).join(',');
+let RUN=[];
+function openRun(from){RUN=chain(from);if(!RUN.length){$('dstat').textContent='Nothing to play at that depth and length. Loosen one.';return}if(SOLO)return load(RUN.map(([f])=>fi(f)),0);drawRun('A run of '+RUN.length,from)}
+const PLS={'afot-1996':'PLwzRO62SG1B9UZLyyxLyMMh4Rad1Cab0J','otv2-1996':'PLffVIGs0u57kLDwKT-IYL0P-YEArvG5Ff'};
+let ri=0;
+function drawRun(name,from,pl){const d=$('run');drawRun.a=[name,from,pl];ri=0;d.innerHTML=`<div class="row" style="justify-content:space-between"><h2 id="rt">${esc(name)}</h2><button class="ic" data-x aria-label="Close" style="border:0">${I.x}</button></div><div class="row" style="margin-top:14px"><a class="btn go" data-rn target="_blank" rel="noopener"></a></div><p class="mute">Opens one at a time. Come back here and the button is on the next one.</p><div class="row" style="margin-top:14px">${pl?`<a class="btn" href="https://www.youtube.com/playlist?list=${pl}" target="_blank" rel="noopener">Whole tape as a playlist</a>`:`<button data-cq>Copy as one queue</button>`}${from===false?'':'<button data-ra>Different run</button>'}</div><p class="mute sm" id="rc" aria-live="polite"></p><ol>${RUN.map(([f,w],i)=>`<li><a data-ri="${i}" href="${yturl(f.yt)}" target="_blank" rel="noopener" style="display:block;color:inherit;padding:4px 0">${esc(f.t)}<small>${esc([w,f.len].filter(Boolean).join(', '))}</small></a></li>`).join('')}</ol>`;stepRun();if(!d.open)d.showModal();d.scrollTop=0}
+function stepRun(){const b=$('run').querySelector('[data-rn]'),f=RUN[ri]?.[0];if(!f){ri=0;return stepRun()}b.href=yturl(f.yt);b.dataset.ri=ri;b.textContent=(ri?'Next: ':'Play: ')+f.t;$('run').querySelectorAll('li a').forEach((a,i)=>a.style.fontWeight=i===ri?700:400)}
+async function copy(t,el){try{await navigator.clipboard.writeText(t);el.textContent='Copied. Paste it into Safari or Chrome.'}catch{el.innerHTML='Copy this: <span style="user-select:all;-webkit-user-select:all;overflow-wrap:anywhere">'+esc(t)+'</span>'}}
+$('run').onclick=e=>{const d=$('run'),q=s=>e.target.closest(s);let b;if(e.target===d||q('[data-x]'))d.close();else if(q('[data-ra]'))openRun(drawRun.a[1]);else if(q('[data-cq]'))copy(ytq(RUN.map(([f])=>f.yt)),$('rc'));else if(b=q('[data-ri]')){const i=+b.dataset.ri,f=RUN[i][0];setTimeout(()=>{if(FB[f.id]&&!G.h.includes(f.id)){G.h.push(f.id);gsave()}ri=i+1;stepRun()},700)}};
+$('runb').onclick=()=>openRun();
+/* whole tapes */
+const tapeOf=r=>r.tracks.filter(t=>window.TAPE[t.k]);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tape]');if(!b)return;const l=tapeOf(BY[b.dataset.tape]);if(SOLO)return load(l.map(ti),0);RUN=l.map(t=>[FB[window.TAPE[t.k][0]],t.side||'']);drawRun(BY[b.dataset.tape].title,false,PLS[b.dataset.tape])});
+
+/* ---------- the built-in player: standalone copy only ---------- */
+const fi=f=>({t:f.t,by:f.by,yt:f.yt,sp:f.yt?null:f.sp,fid:f.id});
+const ti=t=>{const o={t:t.t.startsWith('[')?'Untitled, '+(t.side||t.n):t.t,by:t.r.title,k:t.k};if(t.yt){o.yt=t.yt[0];o.s=t.yt[1]||0;if(window.TAPE[t.k])o.fid=t.yt[0];else if(o.s||t.r.tracks.some(x=>x!==t&&x.yt&&x.yt[0]===o.yt))o.e=t.len?o.s+secs(t.len):0}else if(t.sp)o.sp='spotify:track:'+t.sp;return o};
+let Q=[],qi=-1,yp=null,sc=null,on='',bad=0,st=false,token=0;
+const js=u=>new Promise((y,n)=>{const x=document.createElement('script');x.src=u;x.onload=y;x.onerror=()=>n(Error('blocked'));document.head.append(x)});
+const ytR=()=>ytR.p??=new Promise((y,n)=>{window.onYouTubeIframeAPIReady=()=>{const p=new YT.Player('ysl',{width:'100%',height:200,playerVars:{playsinline:1,rel:0},events:{onReady:()=>y(yp=p),onStateChange:e=>{if(on!=='yt')return;if(e.data===1){bad=0;setP(true);seen()}else if(e.data===2)setP(false);else if(e.data===0)done()},onError:()=>fail('This upload cannot be played here')}})};js('https://www.youtube.com/iframe_api').catch(n)}).catch(e=>{ytR.p=null;throw e});
+const spR=()=>spR.p??=new Promise((y,n)=>{window.onSpotifyIframeApiReady=api=>api.createController($('ssl'),{uri:Q[qi].sp,width:'100%',height:200},c=>{sc=c;let last=0,dur=0,u='';c.addListener('ready',()=>y(c));c.addListener('playback_update',e=>{if(on!=='sp')return;const d=e.data;if(d.playingURI&&d.playingURI!==u){u=d.playingURI;last=0}if(!d.isPaused&&d.position>0){bad=0;seen()}setP(!d.isPaused);if(d.duration)dur=d.duration;if(d.isPaused&&dur&&last>dur-2500&&(d.position===0||d.position>dur-600)){last=0;done()}else last=d.position})});js('https://open.spotify.com/embed/iframe-api/v1').catch(n)}).catch(e=>{spR.p=null;throw e});
+function setP(v){st=v;$('pp').innerHTML=v?I.pause:I.play;$('pp').setAttribute('aria-label',v?'Pause':'Play')}
+function seen(){const x=Q[qi];if(x?.fid&&FB[x.fid]&&!G.h.includes(x.fid)){G.h.push(x.fid);gsave()}}
+function done(){const x=Q[qi];if(x?.k&&!has(x.k,'h'))tog(x.k,'h');go(qi+1)}
+function fail(m){const t=token;if(++bad>4){setP(false);$('pm').textContent='Several in a row would not play. Check your connection, then press next.';return}$('pm').innerHTML=esc(m)+'. Moving on.';setTimeout(()=>{if(t===token)go(qi+1)},1800)}
+function load(l,i){l=l.filter(x=>x.yt||x.sp);if(!l.length)return;Q=l;bad=0;$('pl').hidden=false;document.body.classList.add('pls');for(const d of ['find','run'])if($(d).open)$(d).close();$('bar').hidden=true;go(i)}
+function drawQ(){$('ql').innerHTML=Q.map((x,i)=>`<li><button data-q="${i}"${i===qi?' aria-current="true"':''}>${esc(x.t)}</button></li>`).join('');const c=$('ql').querySelector('[aria-current]');if(c)$('ql').scrollTop=c.offsetTop-$('ql').offsetTop-50}
+async function go(i){if(i<0)i=0;if(i>=Q.length){const f=FB[Q[Q.length-1]?.fid],m=chain(f,13,Q.map(x=>x.fid)).map(x=>x[0]).filter(x=>x!==f);if(!m.length){setP(false);return}Q.push(...m.map(fi))}
+ qi=i;const x=Q[i],t=++token;$('pt').innerHTML=esc(x.t)+`<small>${esc(x.by||'')}</small>`;$('pm').textContent='';drawQ();
+ if(location.protocol==='file:'){$('pm').textContent='The player needs a web address. Opened as a file, YouTube refuses to play.';return}
+ const k=x.yt?'yt':'sp';if(on&&on!==k){try{on==='yt'?yp?.pauseVideo():sc?.pause()}catch{}}on=k;$('ssl').parentElement.children[0].hidden=k!=='yt';$('stage').children[1].hidden=k!=='sp';
+ try{if(k==='yt'){const p=await ytR();if(t!==token)return;p.loadVideoById({videoId:x.yt,startSeconds:x.s||0,...(x.e?{endSeconds:x.e}:{})})}else{const c=await spR();if(t!==token)return;c.loadUri(x.sp);c.play()}}catch{if(t===token)fail(k==='yt'?'YouTube did not load':'Spotify did not load')}}
+if(SOLO){$('pb').innerHTML='<svg viewBox="0 0 24 24"><path d="M18 5L8 12l10 7zM6 5v14"/></svg>';$('pn').innerHTML=I.next;$('pc').innerHTML=I.x;setP(false);
+ $('pb').onclick=()=>go(qi-1);$('pn').onclick=()=>{bad=0;go(qi+1)};$('pp').onclick=()=>{if(on==='yt')st?yp?.pauseVideo():yp?.playVideo();else sc?.togglePlay()};
+ $('pq').onclick=()=>{const o=$('ql').hidden=!$('ql').hidden;$('pq').setAttribute('aria-expanded',!o);if(!o)drawQ()};$('ql').onclick=e=>{const b=e.target.closest('[data-q]');if(b){bad=0;go(+b.dataset.q)}};
+ $('pc').onclick=()=>{token++;try{yp?.pauseVideo()}catch{}try{sc?.pause()}catch{}$('pl').hidden=true;document.body.classList.remove('pls')};
+ $('pt').onclick=()=>{const x=Q[qi];if(x?.fid&&FB[x.fid])show(x.fid);else if(x?.k)location.hash=x.k.split('::')[0]};
+ const rec=(t)=>{const l=t.r.tracks.filter(x=>x.yt||x.sp);load(l.map(ti),l.indexOf(t))};
+ $('rnd').onclick=()=>{const l=OWN.filter(t=>t.sp),un=l.filter(t=>!has(t.k,'h')),p=(un.length?un:l).slice().sort(()=>Math.random()-.5).slice(0,30);load(p.map(ti),0)};
+ document.querySelectorAll('[data-pl]').forEach(b=>{b.textContent='Play';b.onclick=e=>{e.stopPropagation();load(PATHS[b.dataset.pl][2].map(ti),0)}});
+ document.querySelectorAll('[data-fm]').forEach(b=>{b.textContent='Play the music';b.onclick=e=>{e.stopPropagation();load(FILM[b.dataset.fm][3].map(k=>ti(TK[k])),0)}});
+ document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;const h=a.href;let m,t;
+  if(a.closest('#find')&&a.dataset.go&&FB[a.dataset.go]&&!FB[a.dataset.go].url){e.preventDefault();e.stopPropagation();load([fi(FB[a.dataset.go])],0)}
+  else if(a.dataset.play){e.preventDefault();e.stopPropagation();rec(TK[a.dataset.play])}
+  else if(a.dataset.album){e.preventDefault();e.stopPropagation();const r=BY[a.dataset.album];load(r.tracks.map(ti),0)}
+  else if(m=h.match(/youtube\.com\/watch\?v=([\w-]{11})(?:&t=(\d+))?/)){e.preventDefault();e.stopPropagation();const s=+(m[2]||0);t=TR.find(t=>t.yt&&t.yt[0]===m[1]&&(t.yt[1]||0)===s&&a.closest('.tr,tr,li')&&a.classList.contains('ic'));t?rec(t):load([{t:a.classList.contains('btn')?(FB[m[1]]?.t||a.closest('div:has(h2,h3,h1)')?.querySelector('h1,h2,h3')?.textContent||'YouTube'):a.textContent.trim()||'YouTube',by:FB[m[1]]?.by||'',yt:m[1],s,fid:FB[m[1]]?m[1]:null}],0)}},true)}
+
+/* ---------- shelf view ---------- */
+function shelf(){const hd=OWN.filter(t=>has(t.k,'h')),sec=hd.reduce((s,t)=>s+secs(t.len),0),pc=hd.length/OWN.length*100;$('pbar').style.width=pc+'%';$('ptx').textContent=hd.length?`${hd.length} of ${OWN.length} heard, ${Math.round(sec/60)} minutes of music.`:'Nothing marked as heard yet. Press the tick beside any track.';
+ $('shs').textContent=$('shs').dataset.err?'The last change could not be saved to your account. It is kept in this browser.':col?'Stars and ticks are private to you and follow you between devices.':'Stars and ticks are kept in this browser.';
+ $('fk').innerHTML=G.k.filter(i=>FB[i]).map(i=>`<div><button data-f="${esc(i)}" style="border:0;padding:0;text-align:left;font-size:18px">${esc(FB[i].t)}</button><p class="mute sm">${esc(FB[i].by)}. ${esc(FB[i].n)}</p></div>`).join('')||'<p class="mute" style="padding-top:10px">Press Keep on anything you dig up.</p>';
+ $('srec').innerHTML=REL.filter(r=>S[r.id]?.star).map(card).join('')||'<p class="mute" style="grid-column:1/-1">Open a record and star it.</p>';
+ const s=starred();$('strk').innerHTML=s.map(t=>li(t,1)).join('')||'<li style="display:block;padding:12px 0" class="mute">Press the hexagon beside a track to star it.</li>';marks()}
+$('fk').onclick=e=>{const b=e.target.closest('[data-f]');if(b)show(b.dataset.f)};
+$('impb').onclick=()=>{try{const j=JSON.parse($('imp').value);let n=0;const tk=k=>{const id=typeof k==='string'?k:k?.key;if(TK[id]){const s=slot(TK[id].r.id);if(!s.s.includes(TK[id].n))s.s.push(TK[id].n);save(s.rid);n++}};
+ for(const id of j.savedReleases||[]){const r=BY[id?.id||id];if(r){slot(r.id).star=true;save(r.id);n++}}(j.savedTracks||[]).forEach(tk);for(const id of j.listenedReleases||[]){const r=BY[id?.id||id];if(r){slot(r.id).h=r.tracks.map(t=>t.n);save(r.id);n++}}
+ for(const d of j.shelf||[])if(BY[d.rid]){S[d.rid]={rid:d.rid,star:!!d.star,s:(d.s||[]).map(Number),h:(d.h||[]).map(Number)};save(d.rid);n++}$('impm').textContent=n+' items brought over'}catch{$('impm').textContent='That does not look like crate JSON'}};
+$('expb').onclick=async()=>{const t=JSON.stringify({shelf:Object.values(S)});try{await navigator.clipboard.writeText(t);$('impm').textContent='Copied'}catch{$('imp').value=t;$('impm').textContent='Copy it from the box'}};
+(async()=>{if(!C?.use)return;try{const [db,user]=await Promise.all([C.use('db'),C.use('user')]);if(!db||!user)return;const id=await user.id();if(!id)return;const c=db.collection('data/users/'+id);
+ c.onSnapshot(sn=>{for(const d of sn.docs){const v=d.data();if(v.rid==='finds'){if(!gd&&!gflush.b){G.k=[...(v.k||[])];G.h=[...(v.h||[])];G.no=[...(v.no||[])];G.add=(v.add||[]).map(x=>({...x}));mine();ground()}continue}if(BY[v.rid]&&!dirty.has(v.rid)&&!busy.has(v.rid))S[v.rid]={rid:v.rid,star:!!v.star,s:[...(v.s||[])],h:[...(v.h||[])]}}if(!col&&!sn.metadata?.fromCache){col=c;flush();gflush()}marks();if(cur==='shelf')shelf()},()=>{})}catch{}})();
+
+/* ---------- tape machine ---------- */
+let R0;const P={Wow:.35,Wear:.45,Echo:.4,Hiss:.25};
+function rig(){if(R0){R0.x.resume();return R0}const x=new (window.AudioContext||window.webkitAudioContext)(),inp=x.createGain(),dl=x.createDelay(1),lp=x.createBiquadFilter(),sh=x.createWaveShaper(),out=x.createGain(),ec=x.createDelay(2),fb=x.createGain(),wet=x.createGain(),hs=x.createGain();
+ dl.delayTime.value=.03;lp.type='lowpass';out.gain.value=.7;ec.delayTime.value=.46;const cv=new Float32Array(1024);for(let i=0;i<1024;i++){const v=i/512-1;cv[i]=Math.tanh(v*1.8)/Math.tanh(1.8)}sh.curve=cv;
+ const lfo=(f)=>{const o=x.createOscillator(),g=x.createGain();o.frequency.value=f;o.connect(g).connect(dl.delayTime);o.start();return g.gain};const w1=lfo(.55),w2=lfo(6.3);
+ inp.connect(dl).connect(sh).connect(lp);lp.connect(out);lp.connect(ec);ec.connect(fb).connect(ec);ec.connect(wet).connect(out);const cm=x.createDynamicsCompressor();out.connect(cm).connect(x.destination);
+ const nb=x.createBuffer(1,x.sampleRate*3,x.sampleRate),d=nb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*.5+(Math.random()>.9997?(Math.random()-.5)*3:0);const n=x.createBufferSource(),bp=x.createBiquadFilter();n.buffer=nb;n.loop=true;bp.type='bandpass';bp.frequency.value=4200;bp.Q.value=.4;n.connect(bp).connect(hs).connect(out);n.start();
+ R0={x,inp,set(room){const t=x.currentTime,s=(p,v)=>p.setTargetAtTime(v,t,.08);s(w1,P.Wow*.0045);s(w2,P.Wow*.00022);s(lp.frequency,5200*2**(-P.Wear*3.4));s(fb.gain,P.Echo*.72);s(wet.gain,P.Echo*.7);s(hs.gain,room?P.Hiss*.09:0)}};R0.set(cur==='tape-room');x.resume();return R0}
+const MOOD={Pastoral:[[0,2,4,7,9],.35,.4,.45,.2,196],Haunted:[[0,2,3,7,8],.7,.62,.55,.35,174.6],Campfire:[[0,2,5,7,9],.45,.3,.3,.15,220],Dusk:[[0,3,5,7,10],.25,.5,.7,.2,146.8],Cassette:[[0,2,4,6,9],.9,.8,.25,.7,207.7]};let mood='Pastoral';
+const PD=[];for(let q=-2;q<=2;q++)for(let r=Math.max(-2,-q-2);r<=Math.min(2,-q+2);r++)PD.push([q,r]);PD.sort((a,b)=>(b[1]+b[0]/2)-(a[1]+a[0]/2)||a[0]-b[0]);
+const KEYS='zxcvbasdfghqwertyuiop';
+$('pads').innerHTML=PD.map(([q,r],i)=>{const X=q*90,Y=(r+q/2)*104,c=['#f6bd4b','#8fc0ab','#f0764d','#f3dfa6','#4fa39a'][i%5];return `<g data-p="${i}" tabindex="0" role="button" aria-label="Pad ${i+1}"><polygon points="${hex(X,Y,59)}" fill="${c}"/><text x="${X}" y="${Y+5}">${KEYS[i]}</text></g>`}).join('');
+function hit(i,v=1){const a=rig(),x=a.x,m=MOOD[mood],f=m[5]*2**(Math.floor(i/5)-1)*2**(m[0][i%5]/12),t=x.currentTime,g=x.createGain(),fl=x.createBiquadFilter();fl.type='lowpass';fl.frequency.setValueAtTime(f*7,t);fl.frequency.exponentialRampToValueAtTime(f*2,t+2.4);
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.13*v,t+.06);g.gain.exponentialRampToValueAtTime(.0008,t+3.4);for(const [ty,dt,mu] of [['sawtooth',-7,1],['sawtooth',8,1],['triangle',0,.5]]){const o=x.createOscillator();o.type=ty;o.frequency.value=f*mu;o.detune.value=dt+(Math.random()*6-3);o.connect(fl);o.start(t);o.stop(t+3.5)}fl.connect(g).connect(a.inp);
+ const e=$('pads').children[i];e.classList.add('on');setTimeout(()=>e.classList.remove('on'),110)}
+{let down=false,last=-1;const at=e=>document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-p]');$('pads').onpointerdown=e=>{const g=at(e);if(g){down=true;last=g.dataset.p;hit(+last);e.preventDefault()}};addEventListener('pointermove',e=>{if(!down)return;const g=at(e);if(g&&g.dataset.p!==last){last=g.dataset.p;hit(+last,.8)}});for(const n of ['pointerup','pointercancel'])addEventListener(n,()=>{down=false;last=-1});
+ $('pads').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){const g=e.target.closest('[data-p]');if(g){e.preventDefault();hit(+g.dataset.p)}}};
+ addEventListener('keydown',e=>{if(cur!=='tape-room'||e.repeat||e.metaKey||e.ctrlKey||e.altKey||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;const i=KEYS.indexOf(e.key.toLowerCase());if(i>=0&&i<19)hit(i)})}
+function sliders(){$('sl').innerHTML=Object.keys(P).map(k=>`<label>${k}<input type="range" id="p-${k}" min="0" max="1" step=".01" value="${P[k]}"></label>`).join('');$('moods').innerHTML=Object.keys(MOOD).map(k=>`<button aria-pressed="${k===mood}">${k}</button>`).join('')}sliders();
+$('sl').oninput=e=>{P[e.target.id.slice(2)]=+e.target.value;R0?.set(true)};
+$('moods').onclick=e=>{const b=e.target.closest('button');if(!b)return;mood=b.textContent;[,P.Wow,P.Wear,P.Echo,P.Hiss]=MOOD[mood];sliders();rig().set(true)};
+let dt=0;const drift=()=>{const b=5*Math.floor(Math.random()*2),n=1+Math.floor(Math.random()*3);for(let i=0;i<n;i++)setTimeout(()=>dt&&hit(Math.min(18,b+Math.floor(Math.random()*9)),.75),i*(220+Math.random()*420));dt=setTimeout(drift,1500+Math.random()*1900)};
+const stopD=()=>{clearTimeout(dt);dt=0;$('drift').setAttribute('aria-pressed',false);$('drift').textContent='Drift'};
+$('drift').onclick=()=>{if(dt)return stopD();rig().set(true);$('drift').setAttribute('aria-pressed',true);$('drift').textContent='Stop drifting';drift()};
+addEventListener('hashchange',()=>{if(cur!=='tape-room'){stopD();halt()}R0?.set(cur==='tape-room')});
+/* bench */
+let fw,bw,node;const halt=()=>{try{node?.stop()}catch{}node=null};
+$('af').onchange=async e=>{const f=e.target.files[0];if(!f)return;halt();$('bmsg').textContent='Reading the file';try{const a=rig();fw=await a.x.decodeAudioData(await f.arrayBuffer());bw=a.x.createBuffer(fw.numberOfChannels,fw.length,fw.sampleRate);for(let c=0;c<fw.numberOfChannels;c++){const o=bw.getChannelData(c);o.set(fw.getChannelData(c));o.reverse()}
+ $('benchc').hidden=false;const cv=$('wave');cv.hidden=false;const W=cv.width=cv.clientWidth*2,H=cv.height=260,g=cv.getContext('2d'),d=fw.getChannelData(0),n=Math.floor(d.length/(W/4));g.fillStyle='#f6bd4b';for(let i=0;i<W/4;i++){let m=0;for(let j=i*n;j<(i+1)*n;j+=8)m=Math.max(m,Math.abs(d[j]));g.fillRect(i*4,H/2-m*H/2,2.500,Math.max(2,m*H))}$('bmsg').textContent=f.name+', '+mm(fw.duration)}catch{$('bmsg').textContent='This browser could not read that file. MP3 and WAV work best.'}};
+const run=b=>{halt();const a=rig();node=a.x.createBufferSource();node.buffer=b;node.playbackRate.value=+$('bsp').value;node.connect(a.x.destination);node.start()};
+$('bb').onclick=()=>run(bw);$('bf').onclick=()=>run(fw);$('bs').onclick=halt;$('bsp').oninput=e=>{$('bsl').textContent='Speed '+(+e.target.value).toFixed(2)+'×';if(node)node.playbackRate.value=+e.target.value};
+route();
+}
+</script></body></html>

@@ -1,0 +1,26 @@
+# title | artists (slugs, or a name) | place and date | length | YouTube id | uploader | who vouches for it | link to them | note
+Field Day, London|aphex-twin|3 June 2017|2:00:44|nzvLiwUK3R8|NTS|NTS broadcast it live|https://www.youtube.com/watch?v=nzvLiwUK3R8|The full two hours, from the broadcaster’s own stream.
+Day for Night, Houston|aphex-twin|December 2016|1:55:32|0YIT9JSMqIo|Audio Telepathy|Michaelangelo Matos, Mixmag|https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix|An audience phone recording. Speeds up for two hours and ends in gabber.
+Furthur, Wisconsin|aphex-twin|29 April 1994|1:09:32|6Ut-6tBPmLk|Unlimited Joy|Michaelangelo Matos, Mixmag|https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix|A campground rave tent, with plenty of his own tracks in the bag.
+Limelight, New York|aphex-twin|Early 1990s|1:03:03|zSDESm29VmE|Magic Window|Michaelangelo Matos, Mixmag|https://mixmag.net/feature/brief-history-of-aphex-twin-in-the-mix|Murky audience tape. The upload says 1992, Mixmag guesses 1993.
+Printworks, London|aphex-twin|14 September 2019|2:07:30|5yQRp4j2RQM|Aphex Twin|His own channel|https://www.youtube.com/watch?v=5yQRp4j2RQM|Official upload of the whole show.
+Warehouse Project, Manchester|aphex-twin|20 September 2019|1:37:22|961uG4Ixg_Y|Aphex Twin|His own channel|https://www.youtube.com/watch?v=961uG4Ixg_Y|Official upload, six nights after Printworks.
+With Luke Vibert, Pukkelpop|aphex-twin|22 August 2002|1:09:05|Y6TBf1kEpo0|Holly Hotfoot|||Two friends playing records at a Belgian festival.
+Ebi, live at Love Parade|susumu-yokota|Berlin, 1994|29:08|POo_uSn-dLM|Cosmic Soup|||Yokota in his acid years, under another name.
+All known live sets|boards-of-canada|1999 to 2001|2:22:00|FhFFXYi3EFw|Punchy’s Music Hole|||Three shows from a band that barely played any.
+Disengage, Kiss FM|boards-of-canada|Dated 2000 by the uploader|55:08|Th1OMCKIAVg|MusicBrains|||A radio session, off air.
+Quirky, Brixton|Autechre|16 June 1994|46:47|pU7-yr70ntw|Riot in Lagos|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|A small south London night, the year Amber came out.
+Krakow|Autechre|20 September 2014|57:55|IXFAS6NbJs0|Autechre|Wikipedia on AE_LIVE|https://en.wikipedia.org/wiki/AE_LIVE|From the first run of official live recordings.
+OM, Liège|Autechre|24 September 2026|1:26:42|dDeeHcX8-F8|icari|||Three months old. Where they are now.
+Breezeblock, Radio 1|Autechre|31 March 2003|23:38|AifJuj-uGHY|Ivory Joe From Kokomo|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|A short radio mix of other people’s records.
+Blech, by DJ Food|Warp|December 1996|1:25:00|CfQh3kK9wcg|CoverCDs|||Strictly Kev and PC cut up the Warp catalogue for a magazine cover CD.
+Blech II: Blechsdöttir|Warp|1996|1:09:41|MSJY-wpoDYE|郭隗_kakukai|||The sequel, from the same catalogue.
+Test Transmission 1, Kiss FM|The Future Sound of London|September 1992|3:05:01|MWGEWYwVycY|imogenofa|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|Three hours of pirate-feeling radio collage.
+Test Transmission 2, Kiss FM|The Future Sound of London|26 December 1992|2:10:53|lM1BhV54zdU|imogenofa|MixesDB, IDM archive|https://www.mixesdb.com/w/Category:IDM|The Boxing Day follow-up.
+Telepathic Fish, Brixton|Mixmaster Morris|1993|1:48:55|7rKfXC-_AKU|Magali Dickens|DJ Food, who hosted the party|https://www.djfood.org/?p=37621|An ambient party in early-nineties Brixton.
+God Bless the Chilled|Mixmaster Morris|2003|1:17:47|ZGY5lIMHgAM|maarjaleena|||His ambient mix CD.
+Warp 30|Squarepusher|2019|47:40|nlA7meCjmH8|Squarepusher Central|||A DJ set for the label’s thirtieth birthday.
+Boiler Room, Berlin|Clark|About 2012|31:40|OPlN6mUemow|Boiler Room|||Half an hour, live.
+Boiler Room, Vienna|µ-Ziq|About 2019|58:33|KVa_xXyJ3es|Boiler Room|||Mike Paradinas, who runs Planet Mu.
+Boiler Room, Amsterdam|Luke Vibert|About 2022|55:29|tfFnygroia4|Boiler Room|||Billed under his jungle name, Amen Andrews.
+Dekmantel, Amsterdam|Plaid|3 August 2014|56:36|MuejL14d0xI|Intrinsiq Films|||Plaid, playing with The Bee.
