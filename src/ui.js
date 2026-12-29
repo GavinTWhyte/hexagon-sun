@@ -136,6 +136,7 @@ $('rooms9').innerHTML=[['sets','Sets','Live shows and long mixes, with credits',
 /* playing in the page suits a computer; phones hand over to YouTube Music */
 try{if(!localStorage.getItem('hexagon-sun-play')&&matchMedia('(hover:hover) and (pointer:fine)').matches)PM='page'}catch{}
 for(const v of ['dig-deep','decoder','history','tape-room','versions'])$('v-'+v).classList.add('nite');
+$('v-library').appendChild($('watch'));$('watch').classList.add('nite');
 uiH=h=>{if(h==='old-tapes'){cat='mixtape';history.replaceState(null,'','#records');return 'records'}if(h.startsWith('set-')||h==='set'){const [m,a]=h.slice(4).split('~');setAR(a||'boc');if(!MD9[m]||m==='you'&&!lov().length)return 'home';if(ST9?.m!==m||ST9.ar!==AR)openSet(m);return 'set'}if(ARN.includes(h)){setAR(h==='boards-of-canada'?'boc':h==='everything'?'all':h);return 'home'}return h}
 uiR=(h,r)=>{const c=document.body.classList;c.toggle('live',cur==='home'||cur==='set');c.toggle('inset',cur==='set');c.toggle('nav-n',!r&&$('v-'+cur).classList.contains('nite'));if(cur==='set'){$('back').hidden=true;drawSet()}if($('pd').open)$('pd').close();wake()}
 {const d=document.querySelector('#v-dig-deep .hero');d.insertAdjacentHTML('afterbegin',scn(nv([5,3,7,3,2,9],'dig3'),1.5));d.querySelector('h1').textContent='Rare finds'}
