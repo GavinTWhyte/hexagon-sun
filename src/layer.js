@@ -57,8 +57,8 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-full]');if
 /* switching artist */
 function setAR(a){if(a!=='all'&&!PB[a])a='boc';if(a===AR)return;AR=a;lane=a==='boc'?'all':a==='all'?'mix':a;fmx=false}
 const f0=foryou;foryou=starter=k=>{f0(k);const P=PB[AR],boc=AR==='boc';for(const e of document.querySelectorAll('.boc9'))e.hidden=!boc;$('lanes').hidden=!boc;
- $('ttl9').innerHTML=P?`<h1>${esc(P.name)}</h1><p>${esc(P.line)}</p>`:`<h1>Hexagon Sun</h1><p>${boc?'A Boards of Canada archive':'All artists together'}</p>`;
- for(const b of $('amL').children)b.dataset.ar===AR?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');
+ $('ttl9').innerHTML=P?`<h1>${esc(P.name)}</h1><p>${esc(P.line)}</p>`:boc?`<h1>Hexagon Sun</h1><p>A Boards of Canada archive</p>`:`<h1>All artists</h1><p>Twelve tracks, mixed</p>`;
+ for(const b of $('amL').querySelectorAll('[data-ar]'))b.dataset.ar===AR?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current');
  $('ar9a').hidden=$('ar9b').hidden=boc;const key=AR+PM;if($('ar9a').dataset.k!==key){$('ar9a').dataset.k=key;if(P){const f=byY(P.feature[0],AR),d0=deal;deal=DAY;const l=rares(14,0,new Set([tk(f)])).map(x=>x[0]);deal=d0;
    $('ar9a').innerHTML=`<div class="hd2"><h2>${esc(P.label)}</h2></div><div class="close2">${scn(nvi(f),1.2)}<div><p class="mute">${esc(P.feature[2])}</p><h3>${esc(P.feature[1])}</h3><p style="margin-top:14px">${esc(P.feature[3])}</p><div class="row" style="margin-top:22px">${pb(f,1)}<button data-mood="tapes" style="min-height:50px">Twelve more</button></div></div></div><div class="rail" style="margin-top:28px">${l.map(tapC).join('')}</div>`;
    $('ar9b').innerHTML=`<div class="hd2"><h2>Records</h2></div><div class="rail">${P.records.map(r=>recC(r,P)).join('')}</div><div class="hd2" style="margin-top:clamp(38px,6vw,84px)"><h2>In full</h2></div><div class="rail">${P.long.map(x=>longC(x,P)).join('')}</div>`}else{$('ar9a').innerHTML='';$('ar9b').innerHTML=''}}

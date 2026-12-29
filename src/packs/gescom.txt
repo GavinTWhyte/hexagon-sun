@@ -1,0 +1,94 @@
+name: Gescom
+line: 1 record
+label: Unreleased
+intro: GvmRcmiA-mQ JRWPPXGzzvM 2_IPnlrLk5k VNMA_xUcLpI ffeWkNlp6gU KeOXdhy4iWk i7NAE8V9z7U 5Kcl7XMY0YE MkY_txiMbAk yqs_COaI-nU lNjEyJNRlWA 0CK1P1xpjAo
+feature: GvmRcmiA-mQ | Cut Begin 1 | Mini Disc, 2006 | The opening track of the earliest record here.
+## Mini Disc | 2006 | lYPM9JC5UkdXtDvekHVsx5tI5jam3SKLk
+Cut Begin 1|0:15|GvmRcmiA-mQ|
+Cut Begin 2|0:11|JRWPPXGzzvM|
+Cut Begin 3|0:14|2_IPnlrLk5k|
+Cut Begin 4|0:08|VNMA_xUcLpI|
+Cut Begin 5|0:13|ffeWkNlp6gU|
+Cut Begin 6|0:16|KeOXdhy4iWk|
+Cut Begin 7|0:20|i7NAE8V9z7U|
+Amendment 84|1:06|5Kcl7XMY0YE|
+Helix Shatterproof|1:07|MkY_txiMbAk|
+A Newer Beginning 1|0:07|yqs_COaI-nU|
+A Newer Beginning 2|1:09|lNjEyJNRlWA|
+Polarized Beam Splitter 1|0:38|0CK1P1xpjAo|
+Polarized Beam Splitter 2|0:09|1dNJEDSkROs|
+Polarized Beam Splitter 3|0:44|f0jmvfCRfGo|
+Polarized Beam Splitter 4|1:20|SBQh2Dffqq0|
+Polarized Beam Splitter 5|0:23|K3JHKSfiRog|
+Inter|2:42|5G5I0TJS0tY|
+R M I Corporate ID 1|0:09|3fEn84Hm4MU|
+Pricks 1|0:24|UZJTT4Mfqz0|
+Pricks 2|3:56|ZD6xvk-2go8|
+Pricks 3|0:24|cPv623u_suE|
+Pricks 4|0:06|O89-ZGlnYpQ|
+Devil|0:30|0kHluqk3qw0|
+Is We 1|3:09|Mz17vYysgTk|
+Is We 2|0:52|pKhoQ0atJE4|
+Dan Dan Dan 1|0:28|dmHop9ly-Ro|
+Dan Dan Dan 2|0:15|P-5Rw7OwfRU|
+Dan Dan Dan 3|0:15|XvQzf6m_eO8|
+Dan Dan Dan 4|0:16|CNqvQx0koBI|
+Le Shark 1|0:05|4fkOjDUxE0U|
+Le Shark 2|0:05|Tt19nTUasl8|
+Le Shark 3|0:06|Er8bdHZVB8o|
+Le Shark 4|0:07|LuBYxLRsXic|
+Le Shark 5|0:10|R89kCSnndPc|
+Le Shark 6|0:19|l-7mIX7mgO4|
+Le Shark 7|0:16|hPfhyKZgJPc|
+1D Shapethrower|2:13|aTE7kj3j2Oc|
+Shoegazer|4:15|nEpqzxPwa8c|
+Vermin 1|0:14|d1KHSKPv_ZQ|
+Vermin 2|0:48|7GqbGfESsO4|
+Vermin 3|0:14|JD-Y845yxNc|
+Hemiplegia 1|1:05|OQ7e2QVCjYs|
+MCDCC|1:02|K0KVPqsmT6E|
+Gortex|0:24|7ssHJCFW2DE|
+Alf Sprey|0:14|8isN6IzJqlQ|
+Interchangeable World 1|0:10|Seke-0gdbeI|
+Interchangeable World 2|0:33|YdXEfcldaBQ|
+Interchangeable World 3|1:18|jpdlmzgc6Rs|
+Cranusberg 1|0:49|KMLFhAWovIc|
+Cranusberg 2|4:15|6R1-vX1OT2o|
+Cranusberg 3|2:56|7puJbM77eCY|
+Raindance|0:38|pHX1CY4RhWM|
+Horse|0:05|9vRrlmWRhRY|
+New Contact Lense|1:30|FI1_Duys0c0|
+Of Our Time|1:48|H7S5QUECYgQ|
+Crepe 1|0:05|i0Gw-ZWt_kY|
+Crepe 2|0:28|bui55TAGfJg|
+Crepe 3|0:05|i6p3rxCVNvU|
+Crepe 4|0:23|PKakCqPxL6s|
+Wab Wat|0:50|WfFj4BuuiuA|
+MC|0:14|fCCtigRA62c|
+Peel|1:03|SsizaGqNyaI|
+I G E|0:09|UvOWND-00T8|
+Knutsford Services|0:58|LEN2P9Mse2k|
+Fully 1|2:25|KJXbdwN0-0o|
+Fully 2|1:46|xURFAIo-vX0|
+Squashed To Pureness 1|0:09|m-Ju0jwwtWg|
+Squashed To Pureness 2|0:16|S_g4llk_cc4|
+Squashed To Pureness 3|0:11|gedrkokoASk|
+Squashed To Pureness 4|0:49|fqwpkBqtebw|
+Yo! DMX Crew|2:48|9iNu_vhF3qY|
+Go On|1:37|StQbqiq9bYM|
+Stroyer 2|0:21|sCGbZKccqJ8|
+_ 1|1:06|g5pP8VO7nwA|
+_ 2|0:10|S3j8GZ1r0fk|
+Shep|1:08|zmvUsUZHsoQ|
+Langue|0:09|KmMnLNeowo4|
+Poke 1|0:10|y2aMmSqe__Q|
+Poke 2|0:16|V_T-qEW2tLQ|
+Poke 3|0:31|RfImLbu3qYs|
+Poke 4|0:14|WYdVhp-GVvA|
+Hemiplegia 2|0:17|BWGq1QEA6hE|
+Territory Of Usage 1|0:18|v39TnuW1zLc|
+Territory Of Usage 2|0:37|gc8T8NUykWE|
+Tomo 1|0:16|JYaJQS1_hEY|
+Tomo 2|0:17|iuWzk3UK4Ws|
+R M I Corporate ID 2|0:08|IYttJnCDDqo|
+PT - AF|0:07|YthNjZ76g0E|

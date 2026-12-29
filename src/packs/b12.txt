@@ -1,0 +1,61 @@
+name: B12
+line: Detroit-leaning machine melodies.
+label: Unreleased
+intro: bDxi-axpEvA 2JKoDEvIfbM yZnNGkDK1A8 jTfiAH9ZeBM EwHIBf1mGJg idHD9mBYTKY PtbmosJjdCc TKWFkFNqcZ4 f1WqJEZJPc4 mloHpLx-axQ sfGmZL94ed8 4pr35BwfwEc
+feature: bDxi-axpEvA | Soundtrack Of Space | Electro Soma, 1993 | The opening track of the earliest record here.
+## Electro Soma | 1993 | miZHIQ7r_qu97vri5Wc0E3dVAtRfitvVQ
+Soundtrack Of Space|4:05|bDxi-axpEvA|
+Hall Of Mirrors|6:39|EwHIBf1mGJg|
+Mondrin|6:42|f1WqJEZJPc4|
+Obsessed|5:49|ZhB4-9UqcJA|
+Bio Dimension|5:54|6ID9eRAvn48|
+Basic Emotion|4:52|CYyzEN1rzgA|
+Metropolis|4:57|CCoiiQn9ozU|
+Obtuse|7:23|ttKbrvFHAi0|
+Debris|8:40|ME4_kolH0ok|
+Telefone 529|4:10|6cKQqF4HHK8|
+Satori|5:50|mImucvlEOis|
+Static Emotion|2:29|bhwfs9ZEdC4|
+## Time Tourist | 1996 | nRlPddMYg8L9fb0unPJ4KVvSMsd0jakcw
+Void/Comm|5:50|2JKoDEvIfbM|
+Infinite Lites (Primitives Mix)|5:22|idHD9mBYTKY|
+Cymetry|5:59|mloHpLx-axQ|
+Gimp|7:22|jwjFGSq2c90|
+DB5|1:43|ZTh9uAhjDN8|
+Phettt|5:53|_clQ5_a1Odk|
+Epilion|7:09|7euYWuV21Xw|
+Scriptures|6:59|833lZrp-vhE|
+The Silicon Garden (Flymocut)|3:30|4KUGX533NKk|
+Radiophonic Workshop|6:21|xsCMpllyiX4|
+## Last Days of Silence | 2008 | kBfiZ1HgZ_CgEik6xJMld43v4lsx799WQ
+Hall of Mirrors (Digitonal's Strings in Space Mix)|6:06|yZnNGkDK1A8|
+Magnetic Fields|5:33|PtbmosJjdCc|
+32 Lineup|8:14|sfGmZL94ed8|
+One|2:51|h51a9rav7RQ|
+Don't Be Afraid|6:19|ejo9eGiJ-LQ|
+Static Glitch|6:19|xMgSwJM88dA|
+In Control|4:42|E60VAWeyZow|
+Beyond Reason|3:15|gx3Hp2RKMV4|
+Slope|7:14|6Zbmo-TMckc|
+Omni Therapy|5:45|syN3mq4lX1I|
+Ashamed of Me|4:23|nhS-BTBsqyI|
+More Than One|6:57|Jy_yTGEUVhk|
+Isolation on Demuba|3:55|QCVcUV4TRg0|
+Attempt Too (Live 2006)|5:42|6iynuxB14J8|
+Pursuit (Live 2006)|7:29|F0LC4mnwnj8|
+Zoo Zoo (Live 2006)|6:51|9Cghp-Ua0VQ|
+Particle 3 (Live 2007)|6:39|YIM9MrJ0q6g|
+Twisted Muva (Live 2007)|5:09|70o75Ll0cis|
+## Electro-Soma II | 2017 | nzJuK_9C_lTGHVo3_tlQbRrepFUXa7liQ
+Debris|8:40|jTfiAH9ZeBM|
+Ecliptic|6:38|TKWFkFNqcZ4|
+Ming|2:11|4pr35BwfwEc|
+Bubbles|4:41|3oguUSZG22M|
+Kaxaia-80|5:25|QYp7bxfm9CE|
+Satori|5:50|Dh4LrKn4FLQ|
+Paradroid|4:46|xyUuu5p1puE|
+Transient Pathways|3:58|ExZXvjPs_w8|
+Fear Of Expression|5:18|tEGYQiBC_P4|
+Go With The Hiss|5:51|hR9QdnW5ZdU|
+Eiyla|6:32|7UAnJ6SJVv4|
+Static Emotion|2:29|QPe7DeNfHdE|

@@ -1,0 +1,45 @@
+name: LFO
+line: Bass weight from the early Warp years.
+label: Unreleased
+intro: SRRzmKcpvXc qZxa_k8TPRk l1bU_2Lg27M X7Yba8RAQEY LIYr0FppHkY ImbBYps173E AzTL4sRSSf4 karccMUvzuk UMT9duTxekM WHGfB6UkyD4 NotTfVWg7Xg v3gpK9ZrEVY
+feature: SRRzmKcpvXc | Intro | Frequencies, 1991 | The opening track of the earliest record here.
+## Frequencies | 1991 | nHvuVmEVP_UiKi0-UMl8lmyChr6miFsP4
+Intro|2:24|SRRzmKcpvXc|
+LFO (Leeds Warehouse Mix)|5:19|X7Yba8RAQEY|
+Simon From Sydney|5:06|AzTL4sRSSf4|
+Nurture|4:06|WHGfB6UkyD4|
+Freeze|3:57|CTCQYBD1rRE|
+We Are Back|4:46|xGBM7UzG9Ls|
+Tan Ta Ra|4:30|OmY1mcbaH2s|
+You Have To Understand|4:05|qOR4YyIJz5s|
+El Ef Oh!|3:50|nnWwlWXJvL0|
+Love Is The Message|3:45|ERAH4hMALfg|
+Mentok 1|4:19|eOaRSWNvL6I|
+Think A Moment|3:29|eMZw2sUcEuU|
+Groovy Distortion|3:29|8OCvwT1GhwA|
+Track 14|2:59|989Q7Vsh6fM|
+## Advance | 1996 | mOnnM01Ny2NdkKTGFPQ1_8I4W4b7rE8eo
+Advance|5:31|qZxa_k8TPRk|
+Shut Down|4:51|LIYr0FppHkY|
+Loch ness|4:49|karccMUvzuk|
+Goodnight Vienna|3:52|NotTfVWg7Xg|
+Tied Up|5:23|y8K_qFE7oFY|
+Them|4:11|KJYUJDRo-s4|
+Ultra Schall|4:16|3DJzleD6dfs|
+Shove Piggy Shove|4:20|_44lncznK2o|
+Psycodelik|5:22|Beie64JDvEQ|
+Jason Vorhees|4:34|f3-mCY1YDjA|
+Forever|5:29|oymIP4yyQZg|
+Kombat Drinking|5:13|mR6rPKEpCfI|
+## Sheath | 2003 | mZAn47OlLpaW9djL_LEsjGKI_P2moJWgE
+Blown|6:03|l1bU_2Lg27M|
+Mum-man|3:41|ImbBYps173E|
+Mokeylips|4:03|UMT9duTxekM|
+Snot|2:56|v3gpK9ZrEVY|
+Moistly|4:13|xJb9T7VF_6Y|
+Unafraid To Linger|4:36|nl4eFJc3ask|
+Sleepy Chicken|3:59|JigRU_jApEU|
+Freak|5:04|ubVaw5FXVPM|
+Mummy, I've Had An Accident…|5:03|vPa3kGNua7Y|
+Nevertheless|3:51|xaaFEJrejJU|
+'Premacy|3:23|67b0tRiFt8A|

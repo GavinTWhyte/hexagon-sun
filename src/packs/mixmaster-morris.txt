@@ -1,0 +1,14 @@
+name: Mixmaster Morris
+line: 1 record
+label: Unreleased
+intro: 4AT-nuC5PKs MVl_gu9bMjU jCUGbwV3t7Q dBDunVP7s_c ZA88c4KbRF4 m2wa7msp1bE UR21bCrKWSY -yZN7LMIoec
+feature: 4AT-nuC5PKs | Power | Its Tomorrow Already, 1998 | The opening track of the earliest record here.
+## Its Tomorrow Already | 1998 | kFG6pqceCIV5P6G5aUMhBHIukaiD2KSjc
+Power|8:37|4AT-nuC5PKs|
+The Lie-In King|5:40|MVl_gu9bMjU|
+Nepalese Bliss|7:46|jCUGbwV3t7Q|
+12 O' Clock|8:15|dBDunVP7s_c|
+Another Tomorrow|6:36|ZA88c4KbRF4|
+Fish Dances|9:29|m2wa7msp1bE|
+Playing Around With Sound|6:20|UR21bCrKWSY|
+Its Tomorrow Already|8:51|-yZN7LMIoec|

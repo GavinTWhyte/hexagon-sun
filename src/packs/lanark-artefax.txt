@@ -1,0 +1,22 @@
+name: Lanark Artefax
+line: 3 records
+label: Unreleased
+intro: ni8G5E3Q1os MoMyzFvjyrQ NtyE3itGPrM oFGONjDSLsU 5xSwHtBXY_Q ZYK8HQxGQxU BqRVCPsxDbo Y6af4pHBZfg p3PuGMuq7mc 3LPeONy5d48 prUv53gUVjk 3sKvV4iMfQg
+feature: ni8G5E3Q1os | All That Is Solid Melts Into Air | Glasz E.P., 2016 | The opening track of the earliest record here.
+## Glasz E.P. | 2016 | kjJIAzbbPm5-Bvt97-FxKA3o_2Tyei7j4
+All That Is Solid Melts Into Air|2:26|ni8G5E3Q1os|
+Remainder I|4:28|oFGONjDSLsU|
+Glasz|5:48|BqRVCPsxDbo|
+Phase (s_h_i_f_t)|3:11|3LPeONy5d48|
+Virtual Bodies|3:18|QFf5UlqXofE|
+## Whities 011 | 2017 | neJXWG2wGagKVXXwuYPy5JusxVlYym91M
+Flickering Debris|2:18|MoMyzFvjyrQ|
+Touch Absence|5:52|5xSwHtBXY_Q|
+Hyphen To Splice|4:10|Y6af4pHBZfg|
+Voices Near The Hypocentre|6:11|prUv53gUVjk|
+## Metallur | 2024 | k7KmmdJQ0yWhzCArwZVDp_kOkFNd8Wm6U
+Surface Light|6:58|NtyE3itGPrM|
+Metallur|4:03|ZYK8HQxGQxU|
+Meszthread|4:47|p3PuGMuq7mc|
+Tris|2:23|3sKvV4iMfQg|
+At the Bay|5:25|yqebNDNSDVI|

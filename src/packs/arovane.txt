@@ -1,0 +1,49 @@
+name: Arovane
+line: 4 records
+label: Unreleased
+intro: KqCLoQrkgcE IGCjDHxM-FI 6tQw6RjECl8 ETiH_8rEqek B3DqJjJhaKU -NbV-ku11UI o1YGwSHpXNA vReCjMQzy8A RaIzaX5AxLo 31OjcV-BZHc elPLLFc2eeM bPk0dfLtzgo
+feature: KqCLoQrkgcE | nonlin.r (2021 Remaster) | Atol Scrap (2021 Remaster), 2000 | The opening track of the earliest record here.
+## Atol Scrap (2021 Remaster) | 2000 | lr7BumX5HLqigXJrzHWkFJKkdFHFB0p-s
+nonlin.r (2021 Remaster)|1:32|KqCLoQrkgcE|
+tascel_7 (2021 Remaster)|5:44|B3DqJjJhaKU|
+thaem nue (2021 Remaster)|7:30|RaIzaX5AxLo|
+ambelio (2021 Remaster)|5:50|5poVoypjfnU|
+scapen te (2021 Remaster)|6:17|Ri3EjFMfg8I|
+revart amx (2021 Remaster)|4:54|Jrmc0k3FzpI|
+norvum (2021 Remaster)|7:46|0x6K_B2FT1c|
+failed (2021 Remaster)|5:15|b4LQBQ7moNY|
+amine (2021 Remaster)|5:29|8b2CIb3_ytQ|
+r/elet (2021 Remaster)|6:41|v0aoKPhv0LA|
+atol scrap (2021 Remaster)|7:25|NR8aQ3yk31U|
+## Tides | 2000 | mWXRqoeI_M1ugimeyVme8glw_fzMyizzU
+Theme|3:41|IGCjDHxM-FI|
+Tides|5:33|-NbV-ku11UI|
+Eleventh!|4:46|31OjcV-BZHc|
+Tomorrow Morning|1:52|8eewu1zALgQ|
+Seaside|3:36|Ffo1737LVoo|
+A Secret|4:40|_xL-fIBJrQU|
+The Storm|7:24|SJrV_GtLfAo|
+Deauville|5:44|P7LK7g_rNLc|
+Epilogue|2:44|przFvupYx3w|
+## Lilies | 2004 | mC7ARwdDR9EEUm_-3KrYoFX2P84hOSY9U
+Ten Hours|3:02|6tQw6RjECl8|
+Windy Wish Trees|3:20|o1YGwSHpXNA|
+Passage To Nagoya|2:08|elPLLFc2eeM|
+Cry Osaka Cry|5:09|pE77NgQ9zEc|
+Pink Lilies|4:01|-Zd-fuP6GwE|
+Lilies|5:28|riEUUCnMNGo|
+Tokyo Ghost Stories|5:08|HXL0u3Q3YTU|
+Instant Gods Out Of The Box|4:36|n-seBvNIV2I|
+Good Bye Forever|3:49|jJNghxCk0xk|
+## Svev | 2023 | nombSzS4KZAczCzF4iNe-a-yfCzPcHbL0
+Breathing|7:29|ETiH_8rEqek|
+Circles|1:58|vReCjMQzy8A|
+Open Water|1:33|bPk0dfLtzgo|
+Staro|5:08|augupo57X-k|
+Repro|3:13|x65jBRVlpak|
+Scrutiny|6:37|FGgQakzoqco|
+Svev Theme|2:44|f4q0fTvbxQk|
+Organs|5:01|zpNj4m5UUWk|
+Gaze|6:35|jdmiMd7xjUY|
+Icicle|5:44|wny6NLUn6xk|
+Hover|8:22|1HYNF6JliBQ|

@@ -20,14 +20,14 @@ s=s[:i]+'''<section id="v-home" data-v><div class="hero2"><div class="ttl9" id="
 <div class="w shelf2"><div class="hd2"><h2>Sets</h2><a href="#sets">All</a></div><div class="rail" id="sets9"></div></div></div>
 <div hidden><div id="vc9"></div><div id="rare9"></div><div id="his9"></div><span id="hh"></span><span id="hl"></span><span id="hc"></span><div id="fy"></div><span id="fyn"></span><a id="rrh"></a></div></section>
 <section id="v-set" data-v hidden></section>
-<section id="v-sets" data-v hidden><div class="w sec"><h1 class="h1">Sets</h1><p class="lede">Forty-seven, from the artists themselves, or picked by a label, a station, a critic or a fan. Search every track in them.</p><form class="find" id="sfm" style="margin-top:18px;max-width:none"><input type="search" id="sq" placeholder="Find a track or artist in the sets" aria-label="Find a track or artist in the sets" autocomplete="off"></form><div class="scroll" id="sf9" style="margin-top:12px"></div><div id="sr9" aria-live="polite"></div><div class="wides" id="sl9"></div></div></section><section id="v-mix" data-v hidden></section>
+<section id="v-sets" data-v hidden><div class="w sec"><h1 class="h1">Sets</h1><p class="lede">Forty-seven, from the artists themselves, or picked by a label, a station, a critic or a fan. Search every track in them.</p><form class="find" id="sfm" style="margin-top:18px;max-width:none"><input type="search" id="sq" placeholder="Find a track or artist in the sets" aria-label="Find a track or artist in the sets" autocomplete="off"></form><div class="scroll" id="sf9" style="margin-top:12px"></div><div id="sr9" aria-live="polite"></div><div class="wides" id="sl9"></div></div></section><section id="v-mix" data-v hidden></section><section id="v-artists" data-v hidden><div class="w sec"></div></section>'''+open('crossover.html').read()+'''
 '''+s[j:]
 i=s.index('<div id="hx">');j=s.index('</div></div></section>',i)
 s=s[:i]+'<div id="hx"><h2 style="margin-top:34px">Look around</h2><div class="rooms" id="rooms9"></div><h2 style="margin-top:44px">The albums</h2><div class="recs" id="h-albums"></div>'+s[j:]
 r('<dialog id="tk"','<dialog id="am" aria-label="Artists"><div id="amL"></div><div class="am2"><button data-go="sets">Sets</button><button data-amx>Close</button></div></dialog><dialog id="pd" aria-labelledby="pdt"></dialog><dialog id="tk"')
 r('<nav aria-label="Sections">','<button id="menu9" aria-label="Artists"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button><a class="brand" href="#home">Hexagon Sun</a><nav aria-label="Sections">')
-r("const VIEWS=['ways',","const VIEWS=['set','sets','mix','ways',")
-r("own=h==='ranking'?'home':'library'","own=['ranking','sets','mix'].includes(h)?'home':'library'")
+r("const VIEWS=['ways',","const VIEWS=['set','sets','mix','artists','crossover','ways',")
+r("own=h==='ranking'?'home':'library'","own=['ranking','sets','mix','artists','crossover'].includes(h)?'home':'library'")
 r("$('back').hash=r?'#records':'#'+own;","$('back').hash=r?'#records':h==='mix'?'#sets':'#'+own;");r("textContent=r?'All records':","textContent=r?'All records':h==='mix'?'Sets':")
 r("{yt:i.yt,s:i.s,sp:i.sp?'spotify:track:'+i.sp:null}","{yt:i.yt,s:i.s,e:i.e||0,sp:i.sp?'spotify:track:'+i.sp:null}")
 r("let h=location.hash.slice(1)||'home';const r=BY[h];","let h=uiH(location.hash.slice(1)||'home');const r=BY[h];")
@@ -36,7 +36,7 @@ r("<span>${r.year} · ${r.tracks.length?r.tracks.length+' tracks':r.st==='lost'?
 r("<div class=\"w\">← <span></span></div>","<div class=\"w\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" style=\"vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:2.2\"><path d=\"M15 5l-7 7 7 7\"/></svg> <span></span></div>")
 s=s.replace('<script src="mixes.js"></script>','<script src="mixes.js"></script><script src="packs.js"></script>')
 k=s.rindex('\nroute();\n}')
-s=s[:k]+'\nwindow.SCENE='+json.dumps(U('scene.glsl'))+';\n'+U('ui.js').rstrip()[:-1]+U('layer.js')+'}\n'+s[k:]
+s=s[:k]+'\nwindow.SCENE='+json.dumps(U('scene.glsl'))+';\n'+U('ui.js').rstrip()[:-1]+U('layer.js')+U('roster.js')+'}\n'+s[k:]
 r('</head><body>','<style>\n'+U('ui.css')+'</style></head><body>') if '</head><body>' in s else None
 # styles inside the body come later, so repeat ours last
 s=s.replace('</body></html>','<style>\n'+U('ui.css')+'</style>\n</body></html>')

@@ -1,0 +1,58 @@
+name: Bola
+line: Slow, wide, cinematic electronics.
+label: Unreleased
+intro: KMisXxTBDgA xgY1sio_8WE A-uEdeHOPM8 b58eS4dkP60 gIWKdkV1PIU GMFLzQkHvcU 9BOrN0C__uY ZB0LtEIXZQE RaBVvOE4FvE fOVA-bgYgn0 yqH9rww_EPI bAY6-59UmDA
+feature: KMisXxTBDgA | Glink | Soup, 1998 | The opening track of the earliest record here.
+## Soup | 1998 | n12j7fiyiN7H13bIqLUUeVRGyd3jm2zHk
+Glink|7:06|KMisXxTBDgA|
+Versivo|7:52|GMFLzQkHvcU|
+W.l.K.|5:46|yqH9rww_EPI|
+Forcasa 1|6:30|eJvT0nZdV0Q|
+Forcasa 2|4:50|jI9iBuydEJI|
+Forcasa 3|5:25|XQQpa-djlFk|
+Pendulus|5:45|JmpU9eCkZgI|
+Amnion|9:32|M4RN2IMx1L4|
+Aguilla|6:24|4348DuH-nes|
+Whoblo|13:52|wh8knj93BDE|
+## Fyuti | 2002 | kO201EKezPWFbOLnr2foM7STMTpfOGwDg
+Vertiphon|7:24|xgY1sio_8WE|
+Shoob,e|4:54|9BOrN0C__uY|
+Pae Paoe|5:46|bAY6-59UmDA|
+Tibular Vader|4:47|lYyS9xzvrjI|
+Veronex Cypher|5:21|4lkXhxiWZ-s|
+Magnasushi|7:15|HqKwCF0-glU|
+O, Chuma|5:51|PLM5ZGlLb0w|
+Horizophon|6:19|NK0U0TGlsb8|
+Soleiele|4:29|ftAajlM5fl4|
+VM8|6:27|te24sfigpbM|
+## Gnayse | 2004 | keB3v4lh8OXzkvGHHqCxGjR-ivC989V_Y
+Eluus|9:41|A-uEdeHOPM8|
+Sirasancerre|5:24|ZB0LtEIXZQE|
+Heirairerr|2:26|AZtSksyxek0|
+Effanajor|8:20|07ZarvKe1Jc|
+Opanopono|2:30|kysG2k2SKXE|
+Pfane Pt. 1|3:48|9zN2Rn8fp44|
+Pfane Pt. 2|3:48|imtuvFiS_Wc|
+Vhieneray|5:41|JnFKgCbWTp0|
+Papnwea|7:24|kecUXQ_lBLo|
+Effaninor|11:44|0kKhLe84GFI|
+## Kroungrine | 2007 | mRrQDfXGH3AC0DSPrAi6L7lriar7MWhhI
+Zoft Broiled Ed|5:04|b58eS4dkP60|
+Noop|4:29|RaBVvOE4FvE|
+Waknuts|5:33|Naacf7uDP3E|
+Halyloola|4:55|z-hun3Dpqyc|
+Urenforpuren|6:09|GweF0tZdy-A|
+Phulcra|5:52|3rJiQetdmJQ|
+Rainslaight|6:20|kRvmZrDmW08|
+Diamortem|15:22|-r6mUCUiAvA|
+## D.E.G | 2017 | mGEHarPLcY8Mr3qVhAQwMkKtqWY4fqpBg
+Fhorth|5:35|gIWKdkV1PIU|
+Herzzatzz|6:09|fOVA-bgYgn0|
+Avantual|5:45|XU8uxlaI8ao|
+Evensong|7:49|FdfeVvLPdQQ|
+Landor 50X2|6:35|HqSDM0yBzo4|
+Pelomen Vapour 1|4:29|Rbxx6J5L3qg|
+Pelomen Vapour 2|5:13|Kva6pGKrSe0|
+Pelomen Vapour 3|5:13|8c-iDROMbDg|
+Kappafects|6:20|3W39ScRDzOw|
+Maghellen|6:22|7Y_mrR97aPs|

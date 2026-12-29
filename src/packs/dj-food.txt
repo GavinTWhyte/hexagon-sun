@@ -1,0 +1,47 @@
+name: DJ Food
+line: 3 records
+label: Unreleased
+intro: KfHEJoFY9wQ WvWcltU4aBE 4Py8nYsMxU0 CcpkwJO8ao0 6taFydsnCMo JbFXPZtyNak bIZdsTYTL4Q FPfkK0Jl2Wo pd3CuT5j8xU wJj2nShhgJM kBL4C5F7Nj0 wTJ3B8dTBr8
+feature: KfHEJoFY9wQ | Fungle Junk (Lemon D Jazz Excursion Remix) | Refried Food, 1996 | The opening track of the earliest record here.
+## Refried Food | 1996 | lv9VPavaj9M3oj-JtSZ9bmd4XbRcweJXk
+Fungle Junk (Lemon D Jazz Excursion Remix)|7:50|KfHEJoFY9wQ|
+Valves (Journeyman mix)|3:14|CcpkwJO8ao0|
+Stop Phink (Hidden Chipsters mix)|4:32|bIZdsTYTL4Q|
+Inosan (Neotropic Neohead Phone Head Fuck)|7:33|wJj2nShhgJM|
+Inosan (Black Devil Mix Pt. 2)|3:57|FuB6fDjYe2U|
+Mr. Scruff's Ninja Tune megamix|12:12|T_PJWVVOBjI|
+Spiral (Tongue & Groove Mix)|8:03|Zp-qZ-BdAFw|
+Dark Lady (Skint Mix)|7:03|5hy0T_h2eW8|
+Dark River (The Angel Mix)|4:07|L3yAMsUxOAI|
+Taste Strange|1:16|1e6MbXDJGZs|
+Half Step (Dr. Rockit Mix)|5:12|ZWwisx1GZlU|
+Inosan (Black Devil Mix Pt. 1)|2:54|Ef8QNJ9qcdU|
+Scratch Yer Hed (Squarepusher mix)|7:19|qN_hfKWCf8M|
+Spiral (Dub)|5:25|d8FsLNuDzS0|
+Strange Taste|1:35|EVHuxbPF65k|
+## Kaleidoscope | 2000 | mP0gejTF2ABoQ-MMhs91o0QvJz_SeYHnI
+Full Bleed|6:03|WvWcltU4aBE|
+Cookin'|3:44|6taFydsnCMo|
+Break|2:21|FPfkK0Jl2Wo|
+The Riff|4:13|kBL4C5F7Nj0|
+The Ageing Young Rebel (feat. Ken Nordine)|6:04|zUW-BC499e8|
+The Crow|6:14|SpteQvZRAvQ|
+Nocturne (sleep dyad 1)|7:17|limfPq4Mv1I|
+Nevermore (sleep dyad 2)|8:39|iTYbSUOfIbQ|
+The Sky At Night|5:15|s2fUXMEijU8|
+...You|2:47|ZDslAaGAvYo|
+Minitoka|9:25|nfmKN-WTVvY|
+Reprise (a splash of debussy)|1:09|gOj4j59ZSqU|
+## The Search Engine | 2012 | kOnfgyUZ1mk910UAVCeh2QajE9eFtYgl0
+All Covered in Darkness (Pt. 1)|4:24|4Py8nYsMxU0|
+GIANT (feat. Matt Johnson)|8:31|JbFXPZtyNak|
+intermission: a new language|1:00|pd3CuT5j8xU|
+The Illectrik Hoax (feat. Natural Self)|3:43|wTJ3B8dTBr8|
+Sentinel (Shadow Guard) (feat. DK)|3:27|FZHzI878fcc|
+Prey (feat. J.G. Thirlwell)|4:05|BWryKzEr78g|
+In Orbit Every Monday|2:58|XvDFO6jXrVc|
+outermission: sheer fiction|0:53|ZjWa9Pe90qY|
+Percussion Map (Pt. 1)|3:19|D0XKoR0-yuM|
+Magpie Music (feat. 2econd Class Citizen)|11:19|TBx4jgcxhR8|
+A Trick of the Ear (Album Edit)|9:03|KAw4MCOQ0_U|
+Colours Beyond Colours|2:54|LK_ZynZJkFA|

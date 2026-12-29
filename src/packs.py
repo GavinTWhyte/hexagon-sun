@@ -52,5 +52,6 @@ for n,l in enumerate(open('packs/sets.txt'),1):
 if len({s['id'] for s in S})!=len(S):bad.append('two sets share a name')
 print(len(S),'sets',sum(len(s['tr']) for s in S),'tracks listed',sum(x[0] is not None for s in S for x in s['tr']),'timed')
 if bad:print('\n'.join(['PROBLEMS']+bad));sys.exit(1)
-out.sort(key=lambda p:['aphex-twin','susumu-yokota'].index(p['slug']) if p['slug'] in ['aphex-twin','susumu-yokota'] else 9)
+ORDER='aphex-twin autechre squarepusher mu-ziq susumu-yokota plaid the-black-dog luke-vibert global-communication the-future-sound-of-london seefeel lfo clark venetian-snares b12 bola speedy-j arovane gescom brainwaltzera lanark-artefax proem cim mixmaster-morris floating-points jon-hopkins andy-stott dj-food'.split()
+out.sort(key=lambda p:ORDER.index(p['slug']) if p['slug'] in ORDER else 99)
 open('site/packs.js','w').write('// Built by packs.py from packs/*.txt. Traits are Claude’s judgement, not audio analysis.\nwindow.PACKS='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\nwindow.SETS='+json.dumps(S,ensure_ascii=False,separators=(',',':'))+';\n')
