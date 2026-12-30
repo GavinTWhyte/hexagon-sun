@@ -9,7 +9,13 @@ const upU=(id,u)=>u?.sc?`https://soundcloud.com/${id}`:`https://www.youtube.com/
 /* in the player */
 $('pm').insertAdjacentHTML('beforebegin','<p id="pcr" class="sm"></p>');
 const cr9=()=>{const x=Q[qi],id=x?.snd||x?.yt;if(!id||on==='sp'){$('pcr').innerHTML='';return}let n=UP[id]?.n;if(on==='yt')try{const v=yp.getVideoData();if(v?.video_id===id&&v.author)n=v.author}catch{}const u=on==='sn'?`https://soundcloud.com/${id}`:`https://www.youtube.com/watch?v=${id}`;$('pcr').innerHTML=!n?ol(u,'Open on YouTube'):/ [-–] Topic$/.test(n)?`Official audio from ${ol(u,'YouTube')}`:`Uploaded by ${ol(u,n)}`};
-{const g1=go,p1=setP;go=i=>{const r=g1(i);cr9();return r};setP=v=>{p1(v);if(v)cr9();window.TLN?.()}}
+{const g1=go,p1=setP;go=i=>{const r=g1(i);cr9();keep9();return r};setP=v=>{p1(v);if(v)cr9();window.TLN?.()}}
+/* the page falls silent when a phone locks, so the player can hand its queue to the app from the track it is on */
+$('pcr').insertAdjacentHTML('afterend','<a id="pym" class="btn" data-ym data-out target="_blank" rel="noopener" hidden></a>');
+keep9=()=>{const b=$('pym'),x=Q[qi];b.hidden=!PG()||!x||!(x.yt||x.snd);if(b.hidden)return;if(x.snd){b.href='https://soundcloud.com/'+x.snd;b.textContent='Play with screen locked, in SoundCloud';return}
+ const pl=Q.map(y=>IT[y.ik]?.pl),l=Q.l||(pl[0]&&pl.every(y=>y===pl[0])?pl[0]:''),ids=[...new Set(Q.slice(qi).map(y=>y.yt).filter(Boolean))].slice(0,50);
+ b.href=l?`https://music.youtube.com/watch?v=${x.yt}&list=${l}`:x.set||ids.length<2?'https://music.youtube.com/watch?v='+x.yt:'https://www.youtube.com/watch_videos?video_ids='+ids.join(',');b.textContent='Play with screen locked, in '+(b.href.includes('watch_videos')?'YouTube':'YouTube Music')};
+$('pym').addEventListener('click',()=>{try{if(st)$('pp').click()}catch{}});
 /* on a track's sheet */
 const sh1=sheet;sheet=k=>{sh1(k);const i=IT[k],u=i&&UP[i.yt];if(u)$('tk').querySelector('.in .row p')?.insertAdjacentHTML('afterend',`<p class="mute sm">Uploaded by ${ol(upU(i.yt,u),u.n)}</p>`)};
 
