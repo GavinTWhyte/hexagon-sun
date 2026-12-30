@@ -16,6 +16,7 @@ s=s[:i]+'''<section id="v-home" data-v><div class="hero2 tl2"><div class="ttl9" 
 <details class="opt"><summary>Change what gets picked</summary><div class="scroll" id="lanes" role="group" aria-label="Where to look"></div><div class="dial"><label><span>Close to home</span><span>Further out</span><input type="range" id="dfar" min="0" max="1" step=".05" aria-label="How far to look"></label><label><span>Accessible</span><span>Obscure</span><input type="range" id="dobs" min="0" max="1" step=".05" aria-label="Accessible to obscure"></label></div><button id="fysp">Find more artists on Spotify</button></details></div>
 <div class="w shelf2 boc9"><div class="hd2"><h2>Artists</h2><a href="#artists">How they connect</a></div><div class="rail" id="art9"></div></div>
 <div class="w shelf2 boc9"><div class="hd2"><h2>Playlists</h2><a href="#playlists">All</a></div><div class="rail" id="pls9"></div></div>
+<div class="w shelf2 boc9"><div class="hd2"><h2>Documentaries</h2><a href="#films">The music in them</a></div><div class="wides" id="flm9"></div></div>
 <div class="w shelf2 boc9"><div class="hd2"><h2>Records</h2><a href="#records">All</a></div><div class="rail" id="alb9"></div></div>
 <div class="w shelf2" id="ar9b"></div>
 <div class="w shelf2"><div class="hd2"><h2>Sets</h2><a href="#sets">All</a></div><div class="rail" id="sets9"></div></div></div>

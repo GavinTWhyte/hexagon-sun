@@ -211,6 +211,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}#pl,#bar{bottom
 <details class="opt"><summary>Change what gets picked</summary><div class="scroll" id="lanes" role="group" aria-label="Where to look"></div><div class="dial"><label><span>Close to home</span><span>Further out</span><input type="range" id="dfar" min="0" max="1" step=".05" aria-label="How far to look"></label><label><span>Accessible</span><span>Obscure</span><input type="range" id="dobs" min="0" max="1" step=".05" aria-label="Accessible to obscure"></label></div><button id="fysp">Find more artists on Spotify</button></details></div>
 <div class="w shelf2 boc9"><div class="hd2"><h2>Artists</h2><a href="#artists">How they connect</a></div><div class="rail" id="art9"></div></div>
 <div class="w shelf2 boc9"><div class="hd2"><h2>Playlists</h2><a href="#playlists">All</a></div><div class="rail" id="pls9"></div></div>
+<div class="w shelf2 boc9"><div class="hd2"><h2>Documentaries</h2><a href="#films">The music in them</a></div><div class="wides" id="flm9"></div></div>
 <div class="w shelf2 boc9"><div class="hd2"><h2>Records</h2><a href="#records">All</a></div><div class="rail" id="alb9"></div></div>
 <div class="w shelf2" id="ar9b"></div>
 <div class="w shelf2"><div class="hd2"><h2>Sets</h2><a href="#sets">All</a></div><div class="rail" id="sets9"></div></div></div>
@@ -1515,6 +1516,13 @@ const fy3=foryou;foryou=starter=k=>{fy3(k);const h=$('k16h');if(!h)return;const 
 $('tap9').insertAdjacentHTML('beforebegin','<p class="mute sm" style="margin-top:22px">Fan uploads, most of them by LostArchive. <a href="#credits">Everyone credited</a></p>');
 $('rooms9').insertAdjacentHTML('afterbegin',`<a class="wide" href="#sixteen">${scn(nv([8,4,2,8,3,5],'k16'),1.6)}<b>Sixteen</b><small>Two at a time until one is left</small></a>`);
 $('rooms9').insertAdjacentHTML('beforeend',`<a class="wide" href="#credits">${scn(nv([6,2,2,7,2,6],'crd'),1.6)}<b>Credits</b><small>Whose uploads and research these are</small></a>`);
+/* the two documentaries, up front */
+const flW=(f,c,h)=>`<a class="${c}" href="${YW+f[1]}" data-out target="_blank" rel="noopener" data-full="${f[1]}" data-ft="${esc(f[0])}" data-fb="${esc(UP[f[1]].n)}">${h}</a>`;
+$('flm9').innerHTML=FILM.map((f,i)=>flW(f,'wide',`${scn(nv([[7,3,3,7,4,9],[4,5,7,3,3,7]][i],'film'+f[1]),1.8)}<span class="pp" aria-hidden="true">${I.play}</span><b>${esc(f[0])}</b><small>By ${esc(f[2].split(',').slice(0,2).join(','))}. ${f[2].match(/\d:\d\d/)[0].replace(':',' hr ')} min</small>`)).join('');
+[...$('films').querySelectorAll('a[href*="youtu"]')].forEach((a,i)=>a.outerHTML=flW(FILM[i],'btn','Watch'));
+$('rooms9').insertAdjacentHTML('beforeend',`<a class="wide" href="#films">${scn(nv([7,3,3,7,4,9],'flm'),1.6)}<b>Documentaries</b><small>Two films by listeners, and the music in them</small></a>`);
+$('am').querySelector('.am2').insertAdjacentHTML('beforeend','<button data-go="films"><b>Documentaries</b><small>Two films by listeners</small></button>');
+{const uh4=uiH;uiH=h=>{if(h==='films'){setTimeout(()=>$('watch').scrollIntoView(),60);return 'library'}return uh4(h)}}
 {const a=$('rooms9').querySelector('[href="#artists"]');if(a){a.querySelector('b').textContent='Artists';a.querySelector('small').textContent='Who’s connected to whom'}}
 $('am').querySelector('.am2').insertAdjacentHTML('afterbegin','<button data-go="sixteen"><b>Sixteen</b><small>Two at a time until one is left</small></button>');$('am').querySelector('.am2').insertAdjacentHTML('beforeend','<button data-go="credits"><b>Credits</b><small>Whose uploads and research these are</small></button>');
 const uh3=uiH;uiH=h=>{if(/^sixteen(-\d+)?$/.test(h)){const n=+h.slice(8);if(n)kN(n);else if(K.n<1e5&&K.n!==DAY)kN(DAY);return 'sixteen'}return uh3(h)};
@@ -1652,4 +1660,4 @@ body.pls #v-sixteen .k2{grid-template-columns:1fr 1fr}body.pls #v-sixteen .kc b{
 footer a{color:inherit}
 </style>
 <script>/* fetch the newest version when an old copy is open */
-{const V='1798660490';let busy=0;const chk=async()=>{if(busy||document.hidden)return;const p=document.getElementById('pl');if((p&&!p.hidden)||document.querySelector('dialog[open]'))return;busy=1;try{const n=(await (await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();let t='';try{t=sessionStorage.getItem('hexagon-sun-v')}catch{}if(/^\d+$/.test(n)&&+n>+V&&t!==n){try{sessionStorage.setItem('hexagon-sun-v',n)}catch{}location.replace(location.pathname+'?v='+n+location.hash)}}catch{}busy=0};chk();document.addEventListener('visibilitychange',chk)}</script></body></html>
+{const V='1798661168';let busy=0;const chk=async()=>{if(busy||document.hidden)return;const p=document.getElementById('pl');if((p&&!p.hidden)||document.querySelector('dialog[open]'))return;busy=1;try{const n=(await (await fetch('version.txt?t='+Date.now(),{cache:'no-store'})).text()).trim();let t='';try{t=sessionStorage.getItem('hexagon-sun-v')}catch{}if(/^\d+$/.test(n)&&+n>+V&&t!==n){try{sessionStorage.setItem('hexagon-sun-v',n)}catch{}location.replace(location.pathname+'?v='+n+location.hash)}}catch{}busy=0};chk();document.addEventListener('visibilitychange',chk)}</script></body></html>

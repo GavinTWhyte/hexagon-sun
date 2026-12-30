@@ -77,6 +77,13 @@ const fy3=foryou;foryou=starter=k=>{fy3(k);const h=$('k16h');if(!h)return;const 
 $('tap9').insertAdjacentHTML('beforebegin','<p class="mute sm" style="margin-top:22px">Fan uploads, most of them by LostArchive. <a href="#credits">Everyone credited</a></p>');
 $('rooms9').insertAdjacentHTML('afterbegin',`<a class="wide" href="#sixteen">${scn(nv([8,4,2,8,3,5],'k16'),1.6)}<b>Sixteen</b><small>Two at a time until one is left</small></a>`);
 $('rooms9').insertAdjacentHTML('beforeend',`<a class="wide" href="#credits">${scn(nv([6,2,2,7,2,6],'crd'),1.6)}<b>Credits</b><small>Whose uploads and research these are</small></a>`);
+/* the two documentaries, up front */
+const flW=(f,c,h)=>`<a class="${c}" href="${YW+f[1]}" data-out target="_blank" rel="noopener" data-full="${f[1]}" data-ft="${esc(f[0])}" data-fb="${esc(UP[f[1]].n)}">${h}</a>`;
+$('flm9').innerHTML=FILM.map((f,i)=>flW(f,'wide',`${scn(nv([[7,3,3,7,4,9],[4,5,7,3,3,7]][i],'film'+f[1]),1.8)}<span class="pp" aria-hidden="true">${I.play}</span><b>${esc(f[0])}</b><small>By ${esc(f[2].split(',').slice(0,2).join(','))}. ${f[2].match(/\d:\d\d/)[0].replace(':',' hr ')} min</small>`)).join('');
+[...$('films').querySelectorAll('a[href*="youtu"]')].forEach((a,i)=>a.outerHTML=flW(FILM[i],'btn','Watch'));
+$('rooms9').insertAdjacentHTML('beforeend',`<a class="wide" href="#films">${scn(nv([7,3,3,7,4,9],'flm'),1.6)}<b>Documentaries</b><small>Two films by listeners, and the music in them</small></a>`);
+$('am').querySelector('.am2').insertAdjacentHTML('beforeend','<button data-go="films"><b>Documentaries</b><small>Two films by listeners</small></button>');
+{const uh4=uiH;uiH=h=>{if(h==='films'){setTimeout(()=>$('watch').scrollIntoView(),60);return 'library'}return uh4(h)}}
 {const a=$('rooms9').querySelector('[href="#artists"]');if(a){a.querySelector('b').textContent='Artists';a.querySelector('small').textContent='Who’s connected to whom'}}
 $('am').querySelector('.am2').insertAdjacentHTML('afterbegin','<button data-go="sixteen"><b>Sixteen</b><small>Two at a time until one is left</small></button>');$('am').querySelector('.am2').insertAdjacentHTML('beforeend','<button data-go="credits"><b>Credits</b><small>Whose uploads and research these are</small></button>');
 const uh3=uiH;uiH=h=>{if(/^sixteen(-\d+)?$/.test(h)){const n=+h.slice(8);if(n)kN(n);else if(K.n<1e5&&K.n!==DAY)kN(DAY);return 'sixteen'}return uh3(h)};
