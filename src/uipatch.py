@@ -56,4 +56,4 @@ r('<div id="sw"><div id="ssl"></div></div>','<div id="sw"><div id="ssl"></div></
 r('Listen</a><a href="#playlists">','Listen</a><a href="#artists"><svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="12" cy="18" r="2.6"/><path d="M8.6 7l6.800-.700M7.200 9.300l3.600 6.400M16.900 8.300l-3.700 7.300"/></svg>Artists</a><a href="#playlists">')
 r("['playlists','home','library'].includes(h)&&!r,own=['ranking','sets','mix','artists','crossover','sixteen','credits'].includes(h)?'home':'library'","['playlists','home','library','artists'].includes(h)&&!r,own=['ranking','sets','mix','crossover','sixteen','credits'].includes(h)?'home':'library'")
 
-r('Tapes and rarities are fan uploads. Checked','Tapes and rarities are fan uploads, all named in the <a href="#credits">credits</a>. Checked')
+r('Tapes and rarities are fan uploads. Checked','Tapes and rarities are fan uploads. Every uploader is named in the <a href="#credits">credits</a>. Checked')

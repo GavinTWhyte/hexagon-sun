@@ -20,3 +20,4 @@ body.pls #v-sixteen .k2{grid-template-columns:1fr 1fr}body.pls #v-sixteen .kc b{
 /* over to the app */
 #pym{width:100%;justify-content:center;margin:0 0 10px;min-height:44px;font-size:15px;background:#ffffff14;border-color:#ffffff00;color:#eef4ee}#pym[hidden]{display:none}
 .ymc{display:inline-flex;align-items:center;min-height:44px;color:var(--acc);font-size:15px;font-weight:480;text-decoration:none}
+footer a{color:inherit}
