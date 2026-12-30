@@ -5,12 +5,12 @@ An unofficial Boards of Canada listening companion. Tell it what you already lov
 **Open it:** https://gavintwhyte.github.io/hexagon-sun/
 
 - Every visitor starts fresh. Your ranking stays in your own browser and nobody else can see it.
-- It hosts no audio. Play opens YouTube Music by default, or plays in the page through YouTube's and Spotify's own players.
+- It hosts no audio. Music plays in the page through YouTube's and SoundCloud's own players.
 - Many tapes and rarities are fan uploads, so some links may disappear. A few collections include unproven or fake tracks, and the page says which.
 - Listening notes were written by Claude and are opinions.
-- Three tabs: Listen for suggestions, Playlists, and Explore for search, records, rare finds and a preview of other artists.
+- Four tabs: Listen for the timeline and suggestions, Artists, Playlists, and Explore for search, records and rare finds.
 
-One HTML page, no build step.
+One HTML page, built from `src/`.
 
 ## Adding artists
 
