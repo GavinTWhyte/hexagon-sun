@@ -18,7 +18,7 @@ const pl1=playlists;playlists=()=>{pl1();[...$('rrp').querySelectorAll('a.wide')
 const CRV=()=>{const P={};for(const [id,u] of Object.entries(UP))(P[u.n]??=[]).push([id,u]);const L=Object.entries(P).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0])),N=n=>n+(n===1?' upload':' uploads');
  const who=([n,l])=>l.length===1?`<li>${ol(upU(...l[0]),n)}<small>${esc(l[0][1].t)}</small></li>`:`<li><details><summary>${esc(n)}<small>${N(l.length)}</small></summary><p>${l.map(x=>ol(upU(...x),x[1].t||'Video')).join('<br>')}</p></details></li>`;
  const cur={};for(const x of window.RAREP)(cur[x[1]]??=[]).push([x[0],x[3]]);for(const x of window.READY){const n=plc(x[2]);if(n)(cur[n]??=[]).push([x[0],x[2]])}
- const rd={};for(const s of SETS){const m=(s.why.match(/u\/[\w-]+/)||(s.link.match(/reddit\.com\/user\/([\w-]+)/)||[]).slice(1).map(x=>'u/'+x))[0];if(m)(rd[m]??=[]).push(s)}
+ const rd={};for(const s of SETS)for(const m of s.why.match(/u\/[\w-]+/g)||[])(rd[m]??=[]).push(s);
  const la=Object.values(IT).filter(i=>UP[i.yt]?.n==='LostArchive').length;
  $('v-credits').innerHTML=`<div class="w sec crd"><h1 class="h1">Credits</h1><p class="lede">This page only points. The music, the uploads and the digging are other people’s work.</p>
 <h2>The music</h2><p>Boards of Canada are Mike Sandison and Marcus Eoin. If you like what you hear, buy it: ${ol('https://boardsofcanada.bandcamp.com/','their Bandcamp')} has the Warp records.</p>
