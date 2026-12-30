@@ -12,6 +12,12 @@ An unofficial Boards of Canada listening companion. Tell it what you already lov
 
 One HTML page, built from `src/`.
 
+## Credits
+
+The music is by Boards of Canada and the other artists named on the page. Please buy it: https://boardsofcanada.bandcamp.com/. Most of the tape tracks play from LostArchive's YouTube channel. Every uploader, playlist maker and source is named at https://gavintwhyte.github.io/hexagon-sun/#credits.
+
+If something here is yours and you want it credited differently or removed, open an issue.
+
 ## Adding artists
 
 Each artist beyond Boards of Canada is one text file in `src/packs/`. The format and the steps are in [src/packs/README.md](src/packs/README.md). Run `src/build.sh` to rebuild the page.
