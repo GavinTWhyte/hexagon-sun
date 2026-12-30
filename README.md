@@ -15,3 +15,5 @@ One HTML page, no build step.
 ## Adding artists
 
 Each artist beyond Boards of Canada is one text file in `src/packs/`. The format and the steps are in [src/packs/README.md](src/packs/README.md). Run `src/build.sh` to rebuild the page.
+
+The opening screen is a timeline of every record, tape and set (`src/timeline.js`). It builds itself from the artist and set files, so new entries appear on it without extra work. Music plays in the page by default; the YouTube Music app is optional because it needs an account.
